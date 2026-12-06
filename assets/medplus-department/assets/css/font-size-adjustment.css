@@ -1,0 +1,73 @@
+/* Every explicit text size increases by 3px from its baseline. */
+body { font-size:19px; }
+.background-word { font-size:calc(var(--font-size, 13px) + 3px); }
+.background-bit { font-size:calc(10px + 3px); }
+.satellite-label { font-size:calc(clamp(9px, 0.9vw, 11px) + 3px); }
+.orbit-copy { font-size:calc(14px + 3px); }
+.portrait.is-expanded .section-copy { font-size:calc(15px + 3px); }
+.popup-content { font-size:calc(14px + 3px); }
+.popup-brand { font-size:calc(10px + 3px); }
+.popup-kicker { font-size:calc(10px + 3px); }
+.popup-title { font-size:calc(clamp(38px, 8vw, 54px) + 3px); }
+.popup-note { font-size:calc(12px + 3px); }
+.popup-title { font-size:calc(clamp(26px, 3.6vw, 40px) + 3px); }
+.popup-description { font-size:calc(13px + 3px); }
+.content-heading { font-size:calc(24px + 3px); }
+.eyebrow { font-size:calc(10px + 3px); }
+.about-caption { font-size:calc(11px + 3px); }
+.about-facts strong { font-size:calc(30px + 3px); }
+.about-facts span { font-size:calc(10px + 3px); }
+.skill-intro span { font-size:calc(10px + 3px); }
+.skill-group h2 { font-size:calc(21px + 3px); }
+.skill-label { font-size:calc(12px + 3px); }
+.skill-footer { font-size:calc(12px + 3px); }
+.contact-info dt { font-size:calc(10px + 3px); }
+.contact-info dd { font-size:calc(13px + 3px); }
+.contact-availability { font-size:calc(12px + 3px); }
+.contact-form label { font-size:calc(11px + 3px); }
+.contact-form input,
+.contact-form textarea,
+.contact-form select { font-size:calc(13px + 3px); }
+.submit-button { font-size:calc(11px + 3px); }
+.form-status { font-size:calc(12px + 3px); }
+.form-help { font-size:calc(11px + 3px); }
+.project-toolbar p { font-size:calc(11px + 3px); }
+.icon-button { font-size:calc(20px + 3px); }
+.project-number { font-size:calc(10px + 3px); }
+.project-card h2 { font-size:calc(20px + 3px); }
+.project-card p:last-child { font-size:calc(10px + 3px); }
+.project-counter { font-size:calc(11px + 3px); }
+.gallery-filter { font-size:calc(11px + 3px); }
+.photo-tile span { font-size:calc(10px + 3px); }
+.lightbox-toolbar p { font-size:calc(12px + 3px); }
+.lightbox-footer { font-size:calc(11px + 3px); }
+.journal-list small { font-size:calc(10px + 3px); }
+.journal-list h3 { font-size:calc(20px + 3px); }
+.journal-list p { font-size:calc(12px + 3px); }
+.about-facts strong { font-size:calc(27px + 3px); }
+.about-facts span { font-size:calc(9px + 3px); }
+.skill-group h2 { font-size:calc(19px + 3px); }
+.skill-group h2::before { font-size:calc(9px + 3px); }
+.project-number { font-size:calc(9px + 3px); }
+.photo-tile small { font-size:calc(8px + 3px); }
+.demo-note { font-size:calc(10px + 3px); }
+@media (max-width: 650px) {
+.popup-brand { font-size:calc(9px + 3px); }
+.popup-title { font-size:calc(25px + 3px); }
+}
+#startup-status { font-size:calc(14px + 3px); }
+
+.department-summary span { font-size:calc(9px + 3px); }
+.department-summary .department-count { font-size:calc(27px + 3px); }
+.department-heading { font-size:calc(24px + 3px); }
+.leader-copy h3 { font-size:calc(20px + 3px); }
+.leader-copy .leader-role { font-size:calc(10px + 3px); }
+.leader-copy .leader-degree { font-size:calc(11px + 3px); }
+.direction-grid h2 { font-size:calc(24px + 3px); }
+.direction-number { font-size:calc(27px + 3px); }
+
+/* Additional 1px applies only to the outside menu, never detail dialogs. */
+main .satellite-label { font-size:calc(clamp(9px,.9vw,11px) + 4px); }
+main .orbit-copy { font-size:calc(14px + 4px); }
+main .portrait.is-expanded .section-copy { font-size:calc(15px + 4px); }
+main #startup-status { font-size:calc(14px + 4px); }

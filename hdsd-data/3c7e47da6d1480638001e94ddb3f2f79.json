@@ -1,0 +1,4345 @@
+{
+  "page": {
+    "object": "page",
+    "id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79",
+    "created_time": "2026-08-25T08:34:00.000Z",
+    "last_edited_time": "2026-08-25T08:48:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "21be47da-6d14-8116-8431-000b9a5b10cb",
+      "database_id": "21be47da-6d14-8185-8715-cda724accac6"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "L",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "L",
+            "href": null
+          }
+        ]
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1MmzA2LHOPID5pjE2DLESpVIy1IQFjleW/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "kali losartan",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "kali losartan",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": " 50,0 mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 50,0 mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén bao phim",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén bao phim",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lorista 50",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lorista 50",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/Lorista-50-3c7e47da6d1480638001e94ddb3f2f79",
+    "public_url": "https://deep-cathedral-d4a.notion.site/Lorista-50-3c7e47da6d1480638001e94ddb3f2f79",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-805c-b876-d54b17bac25b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:41:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-08-25T10:05:04.138Z"
+        },
+        "_proxy": true,
+        "_blockId": "3c7e47da-6d14-805c-b876-d54b17bac25b"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-801e-9e13-fb6a9643cde6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8025-adb4-c46a4312373f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_2",
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lorista 50",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lorista 50",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8035-9721-ce6c56002d28",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:36:00.000Z",
+      "last_edited_time": "2026-08-25T08:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "gray_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8012-b974-cae82e350034",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8035-9721-ce6c56002d28"
+          },
+          "created_time": "2026-08-25T08:36:00.000Z",
+          "last_edited_time": "2026-08-25T08:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ hoặc dược sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ hoặc dược sĩ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8038-9cd3-e1e9e62b1fee",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thành phần:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thành phần:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-804b-b286-ef0d3d417220",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8038-9cd3-e1e9e62b1fee"
+          },
+          "created_time": "2026-08-25T08:36:00.000Z",
+          "last_edited_time": "2026-08-25T08:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi viên chứa 50,0 mg kali losartan",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi viên chứa 50,0 mg kali losartan",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8069-8565-f59addaaf187",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8038-9cd3-e1e9e62b1fee"
+          },
+          "created_time": "2026-08-25T08:36:00.000Z",
+          "last_edited_time": "2026-08-25T08:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cellactose, tinh bột biến tính, tinh bột ngô, cellulose vi tinh thể, silica colloidal anhydrous, magnesi stearat, hypromellose, talc, propylen glycol, titan dioxid E 171.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cellactose, tinh bột biến tính, tinh bột ngô, cellulose vi tinh thể, silica colloidal anhydrous, magnesi stearat, hypromellose, talc, propylen glycol, titan dioxid E 171.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8086-b0da-eb674c397167",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dạng bào chế:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dạng bào chế:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8007-9eac-c602e305419b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8086-b0da-eb674c397167"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viên nén bao phim",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viên nén bao phim",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8050-b161-fce102a20b4b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quy cách đóng gói:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quy cách đóng gói:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803b-a764-f7edf304f660",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8050-b161-fce102a20b4b"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "14 viên x 2 vỉ/hộp",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "14 viên x 2 vỉ/hộp",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-801c-a9c9-cb6ce14afb57",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chỉ định:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chỉ định:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8076-817e-c9f08cae93c3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-801c-a9c9-cb6ce14afb57"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị tăng huyết áp: Có thể dùng đơn độc hoặc phối hợp với các thuốc chống tăng huyết áp khác (thí dụ thuốc lợi tiểu thiazid). Nên dùng losartan cho người bệnh không dung nạp được các chất ức chế ACE. Losartan đang được thử nghiệm trong điều trị suy tim. Đây là lợi điểm lớn của các loại đối kháng thụ thể angiotensin, nên cũng có thể dùng điều trị suy tim giống như các chỉ định của thuốc ức chế ACE.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị tăng huyết áp: Có thể dùng đơn độc hoặc phối hợp với các thuốc chống tăng huyết áp khác (thí dụ thuốc lợi tiểu thiazid). Nên dùng losartan cho người bệnh không dung nạp được các chất ức chế ACE. Losartan đang được thử nghiệm trong điều trị suy tim. Đây là lợi điểm lớn của các loại đối kháng thụ thể angiotensin, nên cũng có thể dùng điều trị suy tim giống như các chỉ định của thuốc ức chế ACE.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8049-a0f8-eb1529198730",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Liều dùng và cách sử dụng:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Liều dùng và cách sử dụng:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8040-ace2-f3ea242e22eb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng tùy thuộc từng người bệnh và phải điều chỉnh theo đáp ứng huyết áp. Liều khởi đầu của losartan thường dùng cho người lớn là 50 mg mỗi ngày; có thể dùng liều khởi đầu thấp hơn (thí dụ 25 mg mỗi ngày) cho người bệnh có khả năng mất dịch trong lòng mạch, kể cả người đang dùng thuốc lợi tiểu, hoặc suy gan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng tùy thuộc từng người bệnh và phải điều chỉnh theo đáp ứng huyết áp. Liều khởi đầu của losartan thường dùng cho người lớn là 50 mg mỗi ngày; có thể dùng liều khởi đầu thấp hơn (thí dụ 25 mg mỗi ngày) cho người bệnh có khả năng mất dịch trong lòng mạch, kể cả người đang dùng thuốc lợi tiểu, hoặc suy gan.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80e1-8621-cd1d55116c71",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều duy trì thông thường là 25 - 100 mg, uống một lần hoặc chia làm 2 lần mỗi ngày. Không cần phải thay đổi liều cho người bệnh cao tuổi hoặc người suy thận, kể cả người đang thẩm phân máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều duy trì thông thường là 25 - 100 mg, uống một lần hoặc chia làm 2 lần mỗi ngày. Không cần phải thay đổi liều cho người bệnh cao tuổi hoặc người suy thận, kể cả người đang thẩm phân máu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8078-a6a1-f49424b66712",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nói chung, nếu không kiểm soát được huyết áp với liều đã dùng, thì cách 1 - 2 tháng một lần phải điều chỉnh liều lượng thuốc chống tăng huyết áp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nói chung, nếu không kiểm soát được huyết áp với liều đã dùng, thì cách 1 - 2 tháng một lần phải điều chỉnh liều lượng thuốc chống tăng huyết áp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80c4-8caf-e091081f51fc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu dùng losartan đơn độc mà không kiểm soát được huyết áp, có thể thêm thuốc lợi tiểu liều thấp, như hydroclorothiazid. Có thể dùng losartan cùng với các thuốc chống tăng huyết áp khác. Không được phối hợp losartan với các thuốc lợi tiểu giữ kali, do nguy cơ tăng kali huyết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu dùng losartan đơn độc mà không kiểm soát được huyết áp, có thể thêm thuốc lợi tiểu liều thấp, như hydroclorothiazid. Có thể dùng losartan cùng với các thuốc chống tăng huyết áp khác. Không được phối hợp losartan với các thuốc lợi tiểu giữ kali, do nguy cơ tăng kali huyết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8022-9a74-dd5323879977",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Có thể uống losartan khi đói hay no.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Có thể uống losartan khi đói hay no.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8059-b1fd-d58e5d0d04f7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8049-a0f8-eb1529198730"
+          },
+          "created_time": "2026-08-25T08:37:00.000Z",
+          "last_edited_time": "2026-08-25T08:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này chỉ được dùng theo đơn của bác sỹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này chỉ được dùng theo đơn của bác sỹ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-802f-86d4-f9df9f113132",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:38:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chống chỉ định:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chống chỉ định:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80b7-9cea-cfead93edb85",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-802f-86d4-f9df9f113132"
+          },
+          "created_time": "2026-08-25T08:38:00.000Z",
+          "last_edited_time": "2026-08-25T08:38:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chống chỉ định dùng thuốc cho người mẫn cảm với kali losartan và các thành phần khác của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chống chỉ định dùng thuốc cho người mẫn cảm với kali losartan và các thành phần khác của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-800d-a3dc-d93c68cee938",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:38:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thận trọng:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thận trọng:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8059-ad9b-dc49142cdaee",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-800d-a3dc-d93c68cee938"
+          },
+          "created_time": "2026-08-25T08:38:00.000Z",
+          "last_edited_time": "2026-08-25T08:38:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cần phải giám sát đặc biệt và/hoặc giảm liều ở người bệnh mất nước, điều trị bằng thuốc lợi tiểu và người bệnh có những yếu tố khác dễ dẫn đến hạ huyết áp. Người bệnh hẹp động mạch thận hai bên hoặc một bên, người chỉ còn một thận cũng có nguy cơ cao mắc tác dụng không mong muốn (tăng creatinin và urê huyết) và cần được giám sát chặt chẽ trong điều trị.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cần phải giám sát đặc biệt và/hoặc giảm liều ở người bệnh mất nước, điều trị bằng thuốc lợi tiểu và người bệnh có những yếu tố khác dễ dẫn đến hạ huyết áp. Người bệnh hẹp động mạch thận hai bên hoặc một bên, người chỉ còn một thận cũng có nguy cơ cao mắc tác dụng không mong muốn (tăng creatinin và urê huyết) và cần được giám sát chặt chẽ trong điều trị.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8082-83f0-e10fa3f65d73",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-800d-a3dc-d93c68cee938"
+          },
+          "created_time": "2026-08-25T08:38:00.000Z",
+          "last_edited_time": "2026-08-25T08:38:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người bệnh suy gan phải dùng liều thấp hơn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người bệnh suy gan phải dùng liều thấp hơn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-807f-aa10-fbc772fb9789",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:39:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tác dụng phụ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tác dụng phụ:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8032-9bbc-d0d5540b1a47",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phần lớn các tác dụng không mong muốn đều nhẹ và mất dần với thời gian.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phần lớn các tác dụng không mong muốn đều nhẹ và mất dần với thời gian.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80fe-bbf2-fd690a12925d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp, ADR > 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp, ADR > 1/100",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80ec-8f36-dd972794cdb8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tim mạch: Hạ huyết áp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tim mạch: Hạ huyết áp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-802a-afc6-da656278e1b5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh trung ương: Mất ngủ, choáng váng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh trung ương: Mất ngủ, choáng váng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8077-812f-cbb84c6b81fa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nội tiết - chuyển hóa: Tăng kali huyết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nội tiết - chuyển hóa: Tăng kali huyết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8072-bdcb-fec7bde58bb2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu hóa: Ỉa chảy, khó tiêu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu hóa: Ỉa chảy, khó tiêu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80b2-b8e2-ec2c8312dd43",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Huyết học: Hạ nhẹ hemoglobin và hematocrit.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Huyết học: Hạ nhẹ hemoglobin và hematocrit.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80bf-9064-fc429eaaf255",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh cơ - xương: Đau lưng, đau chân, đau cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh cơ - xương: Đau lưng, đau chân, đau cơ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80ee-866f-d6ed8d1ec687",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận: Hạ acid uric huyết (khi dùng liều cao).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận: Hạ acid uric huyết (khi dùng liều cao).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-805d-9145-e78374b37782",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hô hấp: Ho (ít hơn khi dùng các chất ức chế ACE), sung huyết mũi, viêm xoang.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hô hấp: Ho (ít hơn khi dùng các chất ức chế ACE), sung huyết mũi, viêm xoang.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8023-be21-cdf68be928e2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp, 1/1000 < ADR < 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp, 1/1000 < ADR < 1/100",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8096-8b57-c22f08099d71",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tim mạch: Hạ huyết áp thế đứng, đau ngực, blốc A - V độ II, trống ngực, nhịp chậm xoang, nhịp tim nhanh, phù mặt, đỏ mặt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tim mạch: Hạ huyết áp thế đứng, đau ngực, blốc A - V độ II, trống ngực, nhịp chậm xoang, nhịp tim nhanh, phù mặt, đỏ mặt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8091-82f6-d69490b1ef7b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh trung ương: Lo âu, mất điều hoà, lú lẫn, trầm cảm, đau nửa đầu, đau đầu, rối loạn giấc ngủ, sốt, chóng mặt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh trung ương: Lo âu, mất điều hoà, lú lẫn, trầm cảm, đau nửa đầu, đau đầu, rối loạn giấc ngủ, sốt, chóng mặt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8005-aa32-f7c0be40de92",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Da: Rụng tóc, viêm da, da khô, ban đỏ, nhạy cảm ánh sáng, ngứa, mày đay, vết bầm, ngoại ban.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Da: Rụng tóc, viêm da, da khô, ban đỏ, nhạy cảm ánh sáng, ngứa, mày đay, vết bầm, ngoại ban.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8049-899c-ec98022d16cd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nội tiết - chuyển hóa: Bệnh gút.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nội tiết - chuyển hóa: Bệnh gút.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-802f-84a8-dd6d3c76e5eb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu hóa: Chán ăn, táo bón, đầy hơi, nôn, mất vị giác, viêm dạ dày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu hóa: Chán ăn, táo bón, đầy hơi, nôn, mất vị giác, viêm dạ dày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8086-97ea-f245a19c61a4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sinh dục - tiết niệu: Bất lực, giảm tình dục, đái nhiều, đái đêm.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sinh dục - tiết niệu: Bất lực, giảm tình dục, đái nhiều, đái đêm.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8003-9a7a-da5d8fc04206",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gan: Tăng nhẹ các thử nghiệm về chức năng gan và tăng nhẹ bilirubin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gan: Tăng nhẹ các thử nghiệm về chức năng gan và tăng nhẹ bilirubin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8054-9031-d653d7aef414",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh cơ xương: Dị cảm, run, đau xương, yếu cơ, phù khớp, đau xơ cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh cơ xương: Dị cảm, run, đau xương, yếu cơ, phù khớp, đau xơ cơ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80f1-a5b7-f56e8cb5f494",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mắt: Nhìn mờ, viêm kết mạc, giảm thị lực, nóng rát và nhức mắt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mắt: Nhìn mờ, viêm kết mạc, giảm thị lực, nóng rát và nhức mắt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80c8-a502-e8e07b4df9ca",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tai: Ù tai.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tai: Ù tai.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80a1-a56c-c517916fd79f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận: Nhiễm khuẩn đường niệu, tăng nhẹ creatinin hoặc urê.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận: Nhiễm khuẩn đường niệu, tăng nhẹ creatinin hoặc urê.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80d4-aaff-e1961d6725fd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hô hấp: Khó thở, viêm phế quản, chảy máu cam, viêm mũi, sung huyết đường thở, khó chịu ở họng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hô hấp: Khó thở, viêm phế quản, chảy máu cam, viêm mũi, sung huyết đường thở, khó chịu ở họng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8038-a408-e63bdeb63296",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Các tác dụng khác: Toát mồ hôi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Các tác dụng khác: Toát mồ hôi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-806b-b9cf-fcb599887601",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-807f-aa10-fbc772fb9789"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8040-9fac-f272260e5423",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:39:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tương tác với thuốc khác:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tương tác với thuốc khác:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-809c-8403-e812140c48a7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tác dụng chống tăng huyết áp của losartan được tăng cường khi dùng đồng thời với các thuốc làm hạ huyết áp khác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tác dụng chống tăng huyết áp của losartan được tăng cường khi dùng đồng thời với các thuốc làm hạ huyết áp khác.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8092-ab64-c24a6cc8aa8c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng losartan đồng thời với các thuốc làm tăng kali huyết như thuốc lợi tiểu giữ kali, các chế phẩm bổ sung kali hoặc muối chứa kali có thể gây tăng kali huyết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng losartan đồng thời với các thuốc làm tăng kali huyết như thuốc lợi tiểu giữ kali, các chế phẩm bổ sung kali hoặc muối chứa kali có thể gây tăng kali huyết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803c-a722-da6e9031a3e7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Losartan được chuyển hóa bởi hệ enzym cytochrom P450 và có thể ảnh hưởng đến chuyển hóa của một vài thuốc bị chuyển hóa bởi các enzym này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Losartan được chuyển hóa bởi hệ enzym cytochrom P450 và có thể ảnh hưởng đến chuyển hóa của một vài thuốc bị chuyển hóa bởi các enzym này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803b-b180-edd3c3909b4f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cimetidin làm tăng diện tích dưới đường cong (AUC) của losartan khoảng 18%.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cimetidin làm tăng diện tích dưới đường cong (AUC) của losartan khoảng 18%.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80a4-ae74-edd3b1077570",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phenobarbital làm giảm nồng độ losartan và chất chuyển hóa có hoạt tính.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phenobarbital làm giảm nồng độ losartan và chất chuyển hóa có hoạt tính.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8006-8d63-e749a3ab13f3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ketoconazol ức chế quá trình chuyển losartan thành các chất chuyển hóa có hoạt tính.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ketoconazol ức chế quá trình chuyển losartan thành các chất chuyển hóa có hoạt tính.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-807e-8546-c8646c7ce526",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng losartan đồng thời với hydroclorothiazid và digoxin không cho thấy tương tác nào có ý nghĩa lâm sàng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng losartan đồng thời với hydroclorothiazid và digoxin không cho thấy tương tác nào có ý nghĩa lâm sàng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8019-bfcc-c711e543dda8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Fluconazol là chất ức chế P450 2C9, do đó có thể làm tăng nồng độ và tác dụng của losartan. Ngược lại, rifampin là chất cảm ứng men gan, do đó làm giảm nồng độ của losartan khi dùng đồng thời.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Fluconazol là chất ức chế P450 2C9, do đó có thể làm tăng nồng độ và tác dụng của losartan. Ngược lại, rifampin là chất cảm ứng men gan, do đó làm giảm nồng độ của losartan khi dùng đồng thời.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-808a-8ba8-c4c0537771f6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Losartan đường uống có thể làm tăng nồng độ của lithi bởi cơ chế chưa xác định. Kết quả là làm tăng tác dụng dược lý và tác dụng phụ, độc tính của lithi. Cần phải giám sát chặt chẽ nồng độ lithi trong quá trình bắt buộc phải sử dụng đồng thời.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Losartan đường uống có thể làm tăng nồng độ của lithi bởi cơ chế chưa xác định. Kết quả là làm tăng tác dụng dược lý và tác dụng phụ, độc tính của lithi. Cần phải giám sát chặt chẽ nồng độ lithi trong quá trình bắt buộc phải sử dụng đồng thời.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80a5-bf77-d5e4bf1d20bc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8040-9fac-f272260e5423"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khi sử dụng đồng thời NSAIDs với losartan có thể dẫn đến sự suy giảm chức năng thận, bao gồm suy thận cấp có thể xảy ra đặc biệt ở đối tượng người cao tuổi. Cần theo dõi chức năng thận định kỳ ở bệnh nhân dùng đồng thời NSAIDs và losartan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khi sử dụng đồng thời NSAIDs với losartan có thể dẫn đến sự suy giảm chức năng thận, bao gồm suy thận cấp có thể xảy ra đặc biệt ở đối tượng người cao tuổi. Cần theo dõi chức năng thận định kỳ ở bệnh nhân dùng đồng thời NSAIDs và losartan.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8058-b717-d66482ebc65b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:39:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sử dụng cho phụ nữ có thai và cho con bú:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sử dụng cho phụ nữ có thai và cho con bú:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8043-8b9f-ec3aa4374600",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8058-b717-d66482ebc65b"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng trên phụ nữ có thai: các nghiên cứu trên động vật với losartan đã cho thấy có tổn thương và tử vong trên thai và trẻ sơ sinh, cơ chế tác động được cho là do tác dụng trên hệ thống renin-angiotensin. Losartan chống chỉ định trong thai kỳ, nên ngừng dùng losartan nếu phát hiện có thai.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng trên phụ nữ có thai: các nghiên cứu trên động vật với losartan đã cho thấy có tổn thương và tử vong trên thai và trẻ sơ sinh, cơ chế tác động được cho là do tác dụng trên hệ thống renin-angiotensin. Losartan chống chỉ định trong thai kỳ, nên ngừng dùng losartan nếu phát hiện có thai.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8016-ae90-ff87778a7fc1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8058-b717-d66482ebc65b"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng trên phụ nữ cho con bú: chưa được biết rõ losartan có bài tiết trong sữa mẹ hay không. Do nhiều thuốc được bài tiết trong sữa và do khả năng xảy ra tác dụng ngoại ý của losartan trên trẻ bú mẹ, nên quyết định ngừng cho trẻ bú hoặc ngừng thuốc tùy vào tầm quan trọng của thuốc đối với người mẹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng trên phụ nữ cho con bú: chưa được biết rõ losartan có bài tiết trong sữa mẹ hay không. Do nhiều thuốc được bài tiết trong sữa và do khả năng xảy ra tác dụng ngoại ý của losartan trên trẻ bú mẹ, nên quyết định ngừng cho trẻ bú hoặc ngừng thuốc tùy vào tầm quan trọng của thuốc đối với người mẹ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8016-84da-d9f2316b9980",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:39:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-809f-b836-f5e7b6c8dcdb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-8016-84da-d9f2316b9980"
+          },
+          "created_time": "2026-08-25T08:39:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng cho người lái xe và vận hành máy móc do thuốc có các tác dụng trên thần kinh trung ương.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng cho người lái xe và vận hành máy móc do thuốc có các tác dụng trên thần kinh trung ương.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-806f-8941-f9982ba2d934",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:40:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược lực học:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược lực học:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803a-be6d-e932a6044280",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-806f-8941-f9982ba2d934"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Kali losartan chất đầu tiên của một loại thuốc mới dùng cho điều trị tăng huyết áp, là chất đối kháng tại thụ thể (týp AT1) angiotensin II. Kali losartan cũng làm giảm các nguy cơ phối hợp của tử vong do bệnh lý tim mạch, đột quỵ, và nhồi máu cơ tim trên các người bệnh tăng huyết áp có phì đại thất trái và bảo vệ thận cho người bệnh đái tháo đường týp 2 có protein niệu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Kali losartan chất đầu tiên của một loại thuốc mới dùng cho điều trị tăng huyết áp, là chất đối kháng tại thụ thể (týp AT1) angiotensin II. Kali losartan cũng làm giảm các nguy cơ phối hợp của tử vong do bệnh lý tim mạch, đột quỵ, và nhồi máu cơ tim trên các người bệnh tăng huyết áp có phì đại thất trái và bảo vệ thận cho người bệnh đái tháo đường týp 2 có protein niệu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-80fb-92cf-f7591e78e616",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:40:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược động học:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược động học:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-802c-a587-f8b6109d96ac",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80fb-92cf-f7591e78e616"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Kali losartan",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Kali losartan",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8004-98c4-ce3054af3707",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80fb-92cf-f7591e78e616"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hấp thu: Sau khi uống, losartan hấp thu tốt. Sinh khả dụng của losartan xấp xỉ 33%.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hấp thu: Sau khi uống, losartan hấp thu tốt. Sinh khả dụng của losartan xấp xỉ 33%.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-800c-b250-e4f79ba9f403",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80fb-92cf-f7591e78e616"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phân bố: Cả losartan và chất chuyển hoá có hoạt tính đều liên kết nhiều với protein huyết tương, chủ yếu là albumin và chúng không qua hàng rào máu não. Thể tích phân bố của losartan khoảng 34 L và chất chuyển hoá có hoạt tính khoảng 12 L.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phân bố: Cả losartan và chất chuyển hoá có hoạt tính đều liên kết nhiều với protein huyết tương, chủ yếu là albumin và chúng không qua hàng rào máu não. Thể tích phân bố của losartan khoảng 34 L và chất chuyển hoá có hoạt tính khoảng 12 L.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8054-9222-ff7e23d04c79",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80fb-92cf-f7591e78e616"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chuyển hóa: Losartan chuyển hoá bước đầu nhiều qua gan nhờ các enzym cytocrom P450. Khoảng 14% liều losartan uống chuyển hoá thành chất chuyển hoá có hoạt tính, chất này đảm nhiệm phần lớn tính đối kháng thụ thể angiotensin II.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chuyển hóa: Losartan chuyển hoá bước đầu nhiều qua gan nhờ các enzym cytocrom P450. Khoảng 14% liều losartan uống chuyển hoá thành chất chuyển hoá có hoạt tính, chất này đảm nhiệm phần lớn tính đối kháng thụ thể angiotensin II.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803f-af8c-edf44ff6f522",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80fb-92cf-f7591e78e616"
+          },
+          "created_time": "2026-08-25T08:40:00.000Z",
+          "last_edited_time": "2026-08-25T08:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thải trừ: qua nước tiểu. Độ thanh thải của thuốc qua thận tương ứng với khoảng 75 ml/phút và với chất chuyển hoá khoảng 25 ml/phút.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thải trừ: qua nước tiểu. Độ thanh thải của thuốc qua thận tương ứng với khoảng 75 ml/phút và với chất chuyển hoá khoảng 25 ml/phút.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-80bb-be69-d766ae784c35",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:41:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quá liều:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quá liều:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80e0-84ca-d13006ba85f8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80bb-be69-d766ae784c35"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Triệu chứng: Hạ huyết áp và nhịp tim nhanh hay chậm bất thường.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Triệu chứng: Hạ huyết áp và nhịp tim nhanh hay chậm bất thường.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80b3-ab80-f1b818164136",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80bb-be69-d766ae784c35"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Xử trí:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Xử trí:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8068-9185-f08b62faae63",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80bb-be69-d766ae784c35"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ngừng điều trị và theo dõi người bệnh chặt chẽ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ngừng điều trị và theo dõi người bệnh chặt chẽ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80d7-a8a8-d4ef09688b2b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80bb-be69-d766ae784c35"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu có quá liều xảy ra, chủ yếu điều trị triệu chứng và hỗ trợ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu có quá liều xảy ra, chủ yếu điều trị triệu chứng và hỗ trợ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80bb-befd-eda694055c6e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80bb-be69-d766ae784c35"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thẩm phân máu không thể loại bỏ losartan và chất chuyển hóa có hoạt tính ra khỏi vòng tuần hoàn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thẩm phân máu không thể loại bỏ losartan và chất chuyển hóa có hoạt tính ra khỏi vòng tuần hoàn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-80d2-8614-f4d6ff519710",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:41:00.000Z",
+      "last_edited_time": "2026-08-25T08:41:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thông tin thêm:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thông tin thêm:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-809d-aaa1-cc98e34100d1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "BẢO QUẢN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "BẢO QUẢN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-802f-b31f-cc35835bca61",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 60 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 60 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-803b-9e8a-f176b18bee8b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ em",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ em",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-805d-93c6-e67156653335",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhà sản xuất:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhà sản xuất:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8023-9595-f47b8a078c5b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Krka, d. d., Novo mesto",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Krka, d. d., Novo mesto",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-8064-86d5-f8e1111dc0e7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Šmarješka cesta 6, 8501 Novo mesto,",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Šmarješka cesta 6, 8501 Novo mesto,",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3c7e47da-6d14-80b0-aa79-c1b4d3c69fd3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3c7e47da-6d14-80d2-8614-f4d6ff519710"
+          },
+          "created_time": "2026-08-25T08:41:00.000Z",
+          "last_edited_time": "2026-08-25T08:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Slovenia.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Slovenia.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3c7e47da-6d14-8092-8e3a-e9eae3bd7771",
+      "parent": {
+        "type": "page_id",
+        "page_id": "3c7e47da-6d14-8063-8001-e94ddb3f2f79"
+      },
+      "created_time": "2026-08-25T08:34:00.000Z",
+      "last_edited_time": "2026-08-25T08:41:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-08-25T09:05:11.000Z"
+}

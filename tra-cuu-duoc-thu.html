@@ -1,0 +1,3900 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1810" media="(prefers-color-scheme: dark)">
+<title>Tra cứu Dược thư Quốc gia Việt Nam</title>
+<meta name="medplus-duoc-thu-version" content="v10.4.5.18-pdf-source-link">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════
+   DESIGN TOKENS — MedPlus Dược Thư v9
+   Palette: Clinical Green — deep forest tones, 
+   warm white surfaces, precise type
+═══════════════════════════════════════════════════ */
+:root {
+  /* Primary palette */
+  --mp-900: #1b5e20;
+  --mp-800: #1b5e20;
+  --mp-700: #2e7d32;
+  --mp-600: #2e7d32;
+  --mp-500: #388e3c;
+  --mp-400: #43a047;
+  --mp-300: #66bb6a;
+  --mp-200: #a5d6a7;
+  --mp-100: #c8e6c9;
+  --mp-50:  #e8f5e9;
+
+  /* Neutrals */
+  --n-900: #111815;
+  --n-800: #1e2721;
+  --n-700: #2e3c34;
+  --n-500: #566860;
+  --n-400: #7a9188;
+  --n-300: #aec2b8;
+  --n-200: #d4e4da;
+  --n-100: #eaf2ed;
+  --n-50:  #f5faf7;
+  --n-0:   #ffffff;
+
+  /* Semantic */
+  --color-bg:         #f4f9f6;
+  --color-surface:    #ffffff;
+  --color-surface-2:  #f8fcfa;
+  --color-border:     rgba(30,107,64,.15);
+  --color-border-strong: rgba(30,107,64,.30);
+  --color-text:       #183126;
+  --color-text-mid:   #476052;
+  --color-text-muted: #607066;
+  --color-accent:     #2e7d32;
+  --color-accent-h:   #1b5e20;
+  --color-accent-s:   #43a047;
+
+  /* UI tokens */
+  --rad-sm:  8px;
+  --rad-md:  12px;
+  --rad-lg:  16px;
+  --rad-xl:  20px;
+  --rad-full: 9999px;
+  --shadow-xs: 0 1px 3px rgba(13,35,24,.06);
+  --shadow-sm: 0 2px 8px rgba(13,35,24,.08);
+  --shadow-md: 0 6px 24px rgba(13,35,24,.10);
+  --shadow-lg: 0 16px 48px rgba(13,35,24,.14);
+  --trans: 180ms cubic-bezier(.16,1,.3,1);
+
+  /* Typography */
+  --font-display: 'Nunito Sans', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-body:    'Inter', 'Segoe UI', system-ui, sans-serif;
+
+  /* Fluid type */
+  --text-xs:   clamp(0.875rem, 0.82rem + 0.25vw, 0.9375rem);
+  --text-sm:   clamp(0.9375rem,0.90rem + 0.2vw,  1.0625rem);
+  --text-base: clamp(1.0625rem,1.02rem + 0.2vw,  1.125rem);
+  --text-lg:   clamp(1.1875rem,1.12rem + 0.3vw,  1.3125rem);
+  --text-xl:   clamp(1.375rem, 1.22rem + 0.7vw,  1.625rem);
+  --text-2xl:  clamp(1.5rem,   1.2rem  + 1.5vw,  2rem);
+}
+
+/* DARK MODE */
+body.dark-mode {
+  --color-bg:         #0a1810;
+  --color-surface:    #0e2018;
+  --color-surface-2:  #122518;
+  --color-border:     rgba(74,170,114,.18);
+  --color-border-strong: rgba(74,170,114,.32);
+  --color-text:       #dff0e6;
+  --color-text-mid:   #a8ccb7;
+  --color-text-muted: #7aaa8f;
+  --color-accent:     #4aaa72;
+  --color-accent-h:   #2e9158;
+  --color-accent-s:   #60bc85;
+  --shadow-xs: 0 1px 3px rgba(0,0,0,.20);
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.28);
+  --shadow-md: 0 6px 24px rgba(0,0,0,.36);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,.48);
+}
+
+/* ═══════════════════════════════
+   BASE RESET
+═══════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+  transition: background var(--trans), color var(--trans);
+  overflow-x: hidden;
+}
+html.duoc-scroll-locked-root,
+body.duoc-scroll-locked {
+  overflow: hidden !important;
+  overscroll-behavior: contain;
+}
+body.duoc-scroll-locked {
+  width: 100%;
+  touch-action: none;
+}
+body.duoc-scroll-locked .duoc-modal,
+body.duoc-scroll-locked .duoc-modal-box {
+  touch-action: auto;
+}
+button, input { font: inherit; color: inherit; cursor: pointer; }
+button { border: none; background: none; }
+img { display: block; max-width: 100%; height: auto; }
+mark {
+  background: rgba(255,204,0,.40);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* Scrollbar matches the home surface: 7px, transparent track, 10px thumb. */
+html, body { scrollbar-width: auto; scrollbar-color: auto; }
+html::-webkit-scrollbar,
+body::-webkit-scrollbar { width: 7px; height: 7px; }
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track { background: transparent; }
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0);
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.35); }
+html.dark-mode::-webkit-scrollbar-thumb,
+html:has(body.dark-mode)::-webkit-scrollbar-thumb,
+body.dark-mode::-webkit-scrollbar-thumb {
+  background: rgba(80,220,180,0.25) !important;
+  border-radius: 10px;
+}
+html.dark-mode::-webkit-scrollbar-thumb:hover,
+html:has(body.dark-mode)::-webkit-scrollbar-thumb:hover,
+body.dark-mode::-webkit-scrollbar-thumb:hover { background: rgba(80,220,180,0.5) !important; }
+
+/* ═══════════════════════════════
+   PAGE WRAPPER
+═══════════════════════════════ */
+.duoc-page {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2px 20px 56px;
+}
+
+/* ═══════════════════════════════
+   HEADER — New design
+═══════════════════════════════ */
+.duoc-header-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 14px 16px;
+  margin: 0 0 16px;
+  background: linear-gradient(135deg, rgba(232,245,233,.96), rgba(255,255,255,.90));
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--rad-xl);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+
+/* Subtle background watermark */
+.duoc-header-main::after {
+  content: '';
+  position: absolute;
+  right: -20px; top: -20px;
+  width: 180px; height: 180px;
+  background: radial-gradient(circle, rgba(46,125,50,.10) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.duoc-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+
+
+/* Header text block */
+.duoc-header-content {
+  flex: 0 1 auto;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.duoc-header-eyebrow {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  opacity: .80;
+  margin-bottom: 3px;
+}
+
+.duoc-header-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 900;
+  color: var(--color-text);
+  line-height: 1.2;
+  margin: 0 0 4px;
+  text-align: center;
+  letter-spacing: -.02em;
+  text-shadow: none;
+}
+
+.duoc-header-title strong {
+  color: var(--color-accent);
+  font-style: normal;
+}
+
+.duoc-header-subtitle {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-weight: 400;
+  text-align: center;
+}
+
+/* Right side of header: badge + dark toggle */
+.duoc-header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.duoc-logo-btn {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: transform var(--trans), box-shadow var(--trans), filter var(--trans);
+}
+.duoc-logo-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+.duoc-logo-btn:active { transform: scale(.97); }
+.duoc-logo-svg {
+  width: 143px;
+  height: 41px;
+  border-radius: 12px;
+  box-shadow: none;
+  display: block;
+}
+
+
+
+/* ═══════════════════════════════
+   SEARCH TOOLBAR
+═══════════════════════════════ */
+.duoc-search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  overflow: visible;
+  padding-right: 280px;
+  min-height: 40px;
+}
+.duoc-search-wrapper > * { flex-shrink: 0; }
+.duoc-search-wrapper > * {
+  flex-shrink: 0;
+}
+.duoc-count-below {
+  display: inline-flex;
+  width: fit-content;
+  margin: 6px 0 18px 0;
+  text-align: left;
+  padding-left: 0;
+  white-space: nowrap;
+}
+
+
+/* Count pill */
+.duoc-count {
+  background: var(--color-accent);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: var(--rad-full);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  white-space: nowrap;
+  order: 0;
+  margin-right: auto;
+  box-shadow: var(--shadow-xs);
+  letter-spacing: .01em;
+}
+
+/* ABC Toggle */
+.duoc-abc-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  gap: 5px;
+  height: 40px;
+  width: 58px;
+  min-width: 58px;
+  padding: 0;
+  border-radius: var(--rad-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  transition: right var(--trans), background var(--trans), color var(--trans), border-color var(--trans), box-shadow var(--trans);
+  position: absolute;
+  right: 218px;
+  top: 0;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.duoc-abc-toggle svg { width: 16px; height: 16px; }
+.duoc-abc-toggle:hover {
+  background: var(--mp-50);
+  border-color: var(--color-accent);
+}
+.duoc-abc-toggle.active {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 3px 12px rgba(30,107,64,.28);
+}
+body.dark-mode .duoc-abc-toggle.active { background: var(--color-accent); }
+
+/* Alphabet bar */
+.duoc-alphabet {
+  display: none;
+  gap: 4px;
+  align-items: center;
+  align-content: center;
+  order: 1;
+  animation: duocFade .22s ease;
+  position: absolute;
+  right: 284px;
+  top: 0;
+  left: 0;
+  max-width: none;
+  overflow-x: visible;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  padding-bottom: 0;
+  height: 40px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.duoc-alphabet.show { display: flex; flex-wrap: nowrap; }
+.duoc-alphabet::-webkit-scrollbar { width: 0; height: 0; }
+
+@keyframes duocFade {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.duoc-letter {
+  width: 30px; height: 30px;
+  flex: 0 0 30px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--rad-sm);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-accent);
+  transition: background var(--trans), color var(--trans), border-color var(--trans), box-shadow var(--trans);
+}
+.duoc-letter:first-child {
+  width: auto; flex-basis: auto; padding: 0 10px;
+  font-size: 12px; letter-spacing: .04em;
+}
+.duoc-letter:hover { background: var(--mp-50); border-color: var(--color-accent); }
+.duoc-letter.active {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 2px 8px rgba(30,107,64,.30);
+}
+
+/* Search box */
+.duoc-search-box {
+  display: flex;
+  align-items: center;
+  padding: 0 4px 0 12px;
+  height: 40px;
+  width: 210px;
+  min-width: 210px;
+  max-width: 210px;
+  flex: 0 0 210px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  border-radius: var(--rad-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface-2);
+  transition: width var(--trans), min-width var(--trans), max-width var(--trans), flex-basis var(--trans), border-color var(--trans), box-shadow var(--trans), background var(--trans), transform var(--trans);
+  box-shadow: var(--shadow-xs);
+}
+.duoc-search-box:focus-within {
+  width: 260px;
+  min-width: 260px;
+  max-width: 260px;
+  flex: 0 0 260px;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(46,125,50,.12), var(--shadow-sm);
+  background: var(--color-surface);
+}
+.duoc-search-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  font-weight: 500;
+  min-width: 0;
+}
+.duoc-search-box input::placeholder { color: var(--color-text-muted); font-weight: 400; }
+.duoc-search-box input::-ms-clear,
+.duoc-search-box input::-ms-reveal { display: none; width: 0; height: 0; }
+.duoc-search-box input::-webkit-search-decoration,
+.duoc-search-box input::-webkit-search-cancel-button,
+.duoc-search-box input::-webkit-search-results-button,
+.duoc-search-box input::-webkit-search-results-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.duoc-search-icon-btn {
+  flex-shrink: 0;
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: var(--rad-sm);
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  transition: color var(--trans), background var(--trans);
+  cursor: pointer;
+}
+.duoc-search-icon-btn:hover { color: var(--color-accent); background: var(--mp-50); }
+.duoc-search-box:focus-within .duoc-search-icon-btn { color: var(--color-accent); }
+.duoc-search-icon-btn svg { width: 17px; height: 17px; pointer-events: none; }
+
+/* ═══════════════════════════════
+   TIP TEXT
+═══════════════════════════════ */
+.duoc-tip {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.duoc-tip svg { width: 13px; height: 13px; opacity: .6; }
+
+/* ═══════════════════════════════
+   RESULTS GRID
+═══════════════════════════════ */
+.duoc-results {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* ═══════════════════════════════
+   CARD
+═══════════════════════════════ */
+.duoc-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  background: rgba(248,255,247,0.82);
+  backdrop-filter: blur(12px) saturate(145%);
+  -webkit-backdrop-filter: blur(12px) saturate(145%);
+  border: 1px solid rgba(46,125,50,0.28);
+  border-radius: var(--rad-lg);
+  box-shadow: 0 8px 28px rgba(27,94,32,0.14);
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(16px) scale(.97);
+  transition:
+    opacity .38s ease,
+    transform .38s cubic-bezier(.4,0,.2,1),
+    box-shadow .22s ease,
+    border-color .22s ease;
+  contain: content;
+}
+.duoc-card.is-visible { opacity: 1; transform: translateY(0) scale(1); }
+.duoc-card:hover {
+  transform: translateY(-6px) scale(1.005);
+  box-shadow: 0 18px 42px rgba(27,94,32,.23), 0 0 0 1px rgba(255,255,255,.72);
+  border-color: rgba(46,125,50,.42);
+  z-index: 2;
+}
+.duoc-card:active { transform: scale(.97) !important; transition: .08s; }
+
+/* Book cover area */
+.duoc-card .img-wrap {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff, #f7fbf8);
+  border-bottom: 1px solid rgba(27,94,32,.14);
+  flex-shrink: 0;
+}
+
+.duoc-book-cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 12px;
+  color: var(--color-accent);
+}
+
+/* Subtle crosshatch pattern on book covers */
+.duoc-book-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(27,94,32,.035) 0px, rgba(27,94,32,.035) 1px, transparent 1px, transparent 16px),
+    repeating-linear-gradient(-45deg, rgba(27,94,32,.03) 0px, rgba(27,94,32,.03) 1px, transparent 1px, transparent 16px);
+  pointer-events: none;
+}
+
+.duoc-book-emblem {
+  width: 52px; height: 52px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: var(--rad-md);
+  background: rgba(46,125,50,.08);
+  border: 1px solid rgba(27,94,32,.28);
+  font-size: 26px;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(4px);
+  color: var(--color-accent);
+}
+
+.duoc-book-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  opacity: .80;
+  position: relative; z-index: 1;
+}
+.duoc-book-year {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: .65;
+  margin-top: 2px;
+  position: relative; z-index: 1;
+}
+
+/* Card body */
+.duoc-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 14px;
+  min-width: 0;
+}
+
+.duoc-card .p-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 6px;
+  line-height: 1.35;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  word-break: break-word;
+}
+.duoc-card:hover .p-title { color: var(--color-accent); }
+
+.duoc-card .card-info { flex: 1; margin-bottom: 10px; }
+.duoc-card .p-info {
+  margin: 0 0 3px;
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: var(--color-text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.duoc-card .p-info b { color: var(--color-accent); font-weight: 700; }
+
+/* CTA button */
+.duoc-open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--color-surface-2);
+  color: var(--color-accent);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--rad-sm);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  transition: background var(--trans), color var(--trans), border-color var(--trans), box-shadow var(--trans);
+  margin-top: auto;
+  flex-shrink: 0;
+}
+.duoc-open svg { width: 14px; height: 14px; }
+.duoc-open:hover {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(30,107,64,.28);
+}
+
+/* Dark mode card overrides */
+body.dark-mode .duoc-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+body.dark-mode .duoc-card .img-wrap {
+  background: linear-gradient(145deg, #0c2e1c, #061408);
+}
+body.dark-mode .duoc-open {
+  background: rgba(74,170,114,.08);
+  border-color: var(--color-border-strong);
+  color: var(--color-accent);
+}
+body.dark-mode .duoc-open:hover {
+  background: var(--color-accent);
+  color: #0a1810;
+}
+
+/* ═══════════════════════════════
+   LOADING / EMPTY / PROGRESS
+═══════════════════════════════ */
+.duoc-loading, .duoc-empty {
+  grid-column: 1 / -1;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--rad-lg);
+  padding: 28px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  font-size: var(--text-sm);
+}
+.duoc-sentinel { height: 1px; grid-column: 1 / -1; }
+.duoc-progress {
+  grid-column: 1 / -1;
+  min-height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  gap: 6px;
+}
+
+/* ═══════════════════════════════
+   FOOTER
+═══════════════════════════════ */
+.duoc-footer { margin: 32px 0 0; text-align: center; }
+.duoc-footer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: var(--rad-full);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  box-shadow: var(--shadow-xs);
+}
+.duoc-footer-badge svg { width: 14px; height: 14px; color: var(--color-accent); }
+
+
+/* ═══════════════════════════════
+   BACK TO TOP — đồng bộ trang tra cứu thuốc MedPlus
+═══════════════════════════════ */
+.duoc-back-top {
+  position: fixed;
+  left: 25px;
+  bottom: 25px;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2e7d32, #1b5e20);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,.40);
+  box-shadow: 0 4px 15px rgba(0,0,0,.20);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity .3s ease, transform .3s ease, visibility .3s ease, box-shadow .3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.duoc-back-top.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.duoc-back-top:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,.30);
+}
+.duoc-back-top:focus-visible {
+  outline: 3px solid rgba(67,160,71,.35);
+  outline-offset: 3px;
+}
+.duoc-back-top svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+body.dark-mode .duoc-back-top {
+  background: linear-gradient(135deg, #0d4a32, #062a1c);
+  border-color: rgba(80,220,180,.40);
+  color: #4df5c0;
+  box-shadow: 0 4px 18px rgba(0,0,0,.40), 0 0 12px rgba(80,220,180,.20);
+}
+body.dark-mode .duoc-back-top:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,.50), 0 0 22px rgba(80,220,180,.40);
+}
+body.duoc-scroll-locked .duoc-back-top {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+@media (max-width: 600px) {
+  .duoc-back-top {
+    left: 8px;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    width: 38px;
+    height: 38px;
+  }
+  .duoc-back-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ═══════════════════════════════
+   MODAL
+═══════════════════════════════ */
+.duoc-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  background: rgba(5,15,10,.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  padding: 16px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+.duoc-modal.show { display: flex; }
+
+.duoc-modal-box {
+  width: 100%;
+  max-width: 684.25px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 24px;
+  box-shadow: var(--shadow-lg);
+  animation: duocModalIn .38s cubic-bezier(.25,1,.5,1) forwards;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  -webkit-font-smoothing: antialiased;
+  touch-action: auto;
+}
+.duoc-modal-box::-webkit-scrollbar { width: 0; height: 0; }
+.duoc-modal-box { scrollbar-width: none; -ms-overflow-style: none; }
+
+@keyframes duocModalIn {
+  0%   { opacity: 0; transform: translateY(32px) scale(.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.duoc-close {
+  position: absolute;
+  top: 12px; right: 12px;
+  width: 34px; height: 34px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 18px;
+  font-weight: 800;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1;
+  padding: 0;
+  text-align: center;
+  z-index: 20;
+  transition: background var(--trans), color var(--trans), border-color var(--trans), transform var(--trans);
+}
+.duoc-close:hover {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: rgba(220,38,38,.25);
+}
+
+/* Modal drug header */
+.duoc-modal-drug-header {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 14px 46px 14px 16px;
+  border-radius: 18px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-modal-drug-header {
+  background: linear-gradient(135deg, rgba(74,170,114,.10), rgba(30,107,64,.08));
+}
+
+.duoc-modal-book {
+  width: 88px; height: 88px;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; flex-shrink: 0;
+  background: linear-gradient(145deg, var(--mp-700), var(--mp-900));
+  border-radius: var(--rad-lg);
+  color: rgba(255,255,255,.9);
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(13,51,32,.25);
+}
+.duoc-modal-book .duoc-book-emblem {
+  width: 42px; height: 42px;
+  font-size: 21px; margin-bottom: 4px;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.18);
+}
+.duoc-modal-book .duoc-book-kicker { font-size: 8px; }
+.duoc-modal-book .duoc-book-year   { font-size: 9px; }
+
+.duoc-modal-head { min-width: 0; flex: 1; }
+.duoc-modal-head h2 {
+  font-family: var(--font-display);
+  color: var(--color-text);
+  font-size: var(--text-2xl);
+  font-weight: 900;
+  margin: 0 0 4px;
+  line-height: 1.18;
+  letter-spacing: -.02em;
+}
+.duoc-modal-head p { margin: 0; color: var(--color-text-muted); font-size: var(--text-xs); }
+
+.duoc-modal-body { padding: 0; }
+
+/* Modal sections (accordions) */
+.duoc-section {
+  border: 1px solid var(--color-border);
+  border-radius: var(--rad-md);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.duoc-section > summary {
+  padding: 13px 18px;
+  background: var(--color-surface-2);
+  cursor: pointer;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background var(--trans), color var(--trans);
+}
+.duoc-section > summary::after {
+  content: '';
+  width: 18px; height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e6b40' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform .22s ease;
+  flex-shrink: 0;
+}
+.duoc-section[open] > summary::after { transform: rotate(180deg); }
+.duoc-section > summary::-webkit-details-marker { display: none; }
+.duoc-section > summary:hover { background: var(--mp-50); color: var(--color-accent); }
+.duoc-section[open] > summary { background: var(--mp-50); color: var(--color-accent); }
+
+.duoc-section-body, .duoc-subsection {
+  padding: 16px 18px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--text-base);
+  line-height: 1.75;
+  color: var(--color-text-mid);
+}
+.duoc-subsection { border-top: 1px dashed var(--color-border); }
+.duoc-subsection > b {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: 6px;
+}
+.duoc-paragraph { margin: 0 0 10px; }
+.duoc-paragraph:last-child { margin-bottom: 0; }
+
+/* Tables */
+.duoc-table-figure {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--rad-md);
+  padding: 12px;
+  margin: 14px 0;
+  overflow: hidden;
+}
+.duoc-table-figure figcaption {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.duoc-table-image {
+  max-width: 100%;
+  border-radius: var(--rad-sm);
+  border: 1px solid var(--color-border);
+  background: #fff;
+}
+.duoc-table-figure.duoc-table-image-error .duoc-table-image-error-text {
+  display: block;
+  padding: 10px;
+  color: #dc2626;
+  font-size: var(--text-xs);
+}
+.duoc-table-image-error-text { display: none; }
+
+/* Dark modal */
+body.dark-mode .duoc-modal-box {
+  background: var(--color-surface);
+  border-color: var(--color-border-strong);
+  color: var(--color-text);
+}
+body.dark-mode .duoc-close:hover { background: rgba(220,38,38,.15); color: #f87171; }
+body.dark-mode .duoc-section > summary { background: rgba(255,255,255,.03); }
+body.dark-mode .duoc-section[open] > summary,
+body.dark-mode .duoc-section > summary:hover {
+  background: rgba(74,170,114,.08);
+  color: var(--color-accent);
+}
+body.dark-mode .duoc-section > summary::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234aaa72' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+}
+body.dark-mode .duoc-section-body,
+body.dark-mode .duoc-subsection { background: var(--color-surface); color: var(--color-text-mid); }
+body.dark-mode .duoc-table-figure { background: rgba(74,170,114,.05); border-color: var(--color-border); }
+body.dark-mode .duoc-table-image { background: #fff; }
+body.dark-mode .duoc-modal-head h2 { color: var(--color-accent); }
+
+
+/* ═══════════════════════════════
+   v10.4.10 — Clean pill logo + adjacent A-Z + full desktop alphabet
+════════════════════════════════ */
+body.dark-mode .duoc-header-main {
+  background: var(--color-surface);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+}
+body.dark-mode .duoc-header-main::after {
+  background: radial-gradient(circle, rgba(74,170,114,.10) 0%, transparent 70%);
+}
+body.dark-mode .duoc-header-title { color: var(--color-text); }
+body.dark-mode .duoc-header-title strong { color: var(--color-accent); }
+body.dark-mode .duoc-header-subtitle { color: var(--color-text-muted); }
+body.dark-mode .duoc-search-box,
+body.dark-mode .duoc-abc-toggle,
+body.dark-mode .duoc-letter,
+body.dark-mode .duoc-footer-badge {
+  background: var(--color-surface-2);
+  border-color: var(--color-border-strong);
+  color: var(--color-accent);
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-search-box:focus-within {
+  background: var(--color-surface);
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(74,170,114,.16), var(--shadow-sm);
+}
+body.dark-mode .duoc-search-box input { color: var(--color-text); }
+body.dark-mode .duoc-search-box input::placeholder { color: var(--color-text-muted); }
+body.dark-mode .duoc-search-icon-btn:hover,
+body.dark-mode .duoc-abc-toggle:hover,
+body.dark-mode .duoc-letter:hover {
+  background: rgba(74,170,114,.10);
+  border-color: var(--color-accent);
+}
+body.dark-mode .duoc-count {
+  background: var(--color-accent);
+  color: #061408;
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-card:hover {
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-lg);
+}
+body.dark-mode .duoc-card .img-wrap {
+  background: var(--color-surface-2);
+  border-bottom-color: var(--color-border);
+}
+body.dark-mode .duoc-book-emblem {
+  background: rgba(74,170,114,.10);
+  border-color: var(--color-border-strong);
+}
+body.dark-mode .duoc-book-kicker,
+body.dark-mode .duoc-book-year { color: var(--color-text-muted); }
+body.dark-mode .duoc-loading,
+body.dark-mode .duoc-empty,
+body.dark-mode .duoc-empty-inline {
+  background: var(--color-surface);
+  border-color: var(--color-border-strong);
+  color: var(--color-text-muted);
+}
+body.dark-mode .duoc-close {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+  color: var(--color-text-muted);
+}
+body.dark-mode .duoc-modal-book {
+  background: linear-gradient(145deg, #2e9158, #0c2e1c);
+  box-shadow: none;
+}
+body.dark-mode .duoc-brand-open-btn,
+body.dark-mode .duoc-hdsd-source-btn,
+body.dark-mode .duoc-hdsd-back-btn {
+  background: var(--color-accent);
+  color: #061408;
+  border-color: rgba(255,255,255,.12);
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-brand-count {
+  background: rgba(6,20,8,.18);
+  color: #061408;
+}
+body.dark-mode .duoc-brand-panel-title,
+body.dark-mode .duoc-hdsd-head h2,
+body.dark-mode .duoc-modal-head h2,
+body.dark-mode .duoc-brand-title,
+body.dark-mode .duoc-hdsd-section-title,
+body.dark-mode .duoc-hdsd-pill {
+  color: var(--color-text);
+}
+body.dark-mode .duoc-brand-panel-sub,
+body.dark-mode .duoc-brand-desc,
+body.dark-mode .duoc-hdsd-head p,
+body.dark-mode .duoc-hdsd-section-body {
+  color: var(--color-text-mid);
+}
+body.dark-mode .duoc-brand-card,
+body.dark-mode .duoc-hdsd-header,
+body.dark-mode .duoc-hdsd-section {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+body.dark-mode .duoc-hdsd-pill {
+  background: rgba(74,170,114,.10);
+  border-color: var(--color-border-strong);
+}
+body.dark-mode .duoc-section > summary {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+body.dark-mode .duoc-section[open] > summary,
+body.dark-mode .duoc-section > summary:hover {
+  background: rgba(74,170,114,.10);
+  color: var(--color-accent);
+}
+body.dark-mode .duoc-section-body,
+body.dark-mode .duoc-subsection {
+  background: var(--color-surface);
+  color: var(--color-text-mid);
+}
+
+/* ═══════════════════════════════
+   RESPONSIVE
+═══════════════════════════════ */
+@media (max-width: 1100px) {
+  .duoc-results { grid-template-columns: repeat(4, 1fr); }
+  .duoc-alphabet { max-width: calc(100% - 340px); }
+}
+@media (max-width: 900px) {
+  .duoc-results { grid-template-columns: repeat(3, 1fr); }
+  .duoc-search-wrapper { flex-wrap: nowrap; }
+  .duoc-abc-toggle { order: 1; }
+  .duoc-search-box { order: 2; }
+  .duoc-alphabet { order: 3; max-width: 100%; width: 100%; }
+}
+@media (max-width: 650px) {
+  .duoc-page { padding: 8px 12px 32px; }
+  .duoc-header-main {
+    flex-wrap: wrap;
+    padding: 16px 18px 16px 22px;
+    margin: 12px 0 20px;
+    gap: 14px;
+  }
+  .duoc-header-right { width: 100%; justify-content: flex-end; }
+  .duoc-logo-svg { width: 117px; height: 34px; }
+  .duoc-header-title { font-size: clamp(1rem, 4vw, 1.25rem); }
+  .duoc-header-subtitle { font-size: 12px; }
+  .duoc-results { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .duoc-card .img-wrap { height: 110px; }
+  .duoc-card-content { padding: 10px; }
+  .duoc-card .p-title { font-size: var(--text-xs); }
+  .duoc-card .p-info  { font-size: 13px; }
+  .duoc-open { font-size: 13px; padding: 6px 8px; }
+  .duoc-search-box { max-width: 100%; width: 100%; order: 4; }
+  .duoc-search-box:focus-within { max-width: 100%; transform: none; }
+  .duoc-abc-toggle { height: 38px; font-size: var(--text-xs); }
+  .duoc-modal { padding: 10px; }
+  .duoc-modal-box { max-height: 88dvh; padding: 18px; border-radius: var(--rad-xl); }
+  .duoc-modal-drug-header { flex-direction: row; text-align: left; padding: 12px 42px 12px 12px; gap: 10px; }
+  .duoc-modal-book { width: 70px; height: 70px; }
+  .duoc-modal-head h2 { font-size: var(--text-xl); }
+  .duoc-section > summary { padding: 11px 14px; font-size: var(--text-xs); }
+  .duoc-section-body, .duoc-subsection { padding: 12px 14px; font-size: 17px; }
+  .duoc-paragraph { font-size: 17px; }
+}
+
+@media (min-width: 1024px) {
+  .duoc-search-wrapper { padding-right: 334px; }
+  .duoc-search-box { right: 0; left: auto; width: 210px; min-width: 210px; max-width: 210px; flex: 0 0 210px; }
+  .duoc-search-box:focus-within { width: 260px; min-width: 260px; max-width: 260px; flex: 0 0 260px; }
+  .duoc-abc-toggle { right: 218px; }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-abc-toggle { right: 268px; }
+  .duoc-alphabet {
+    left: 0;
+    right: 284px;
+    max-width: none;
+    overflow: visible;
+    justify-content: flex-end;
+    gap: clamp(1px, .22vw, 4px);
+  }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-alphabet { right: 334px; }
+  .duoc-alphabet.show { display: flex; flex-wrap: nowrap; }
+  .duoc-letter,
+  .duoc-letter:first-child {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 18px;
+    max-width: 28px;
+    height: 30px;
+    padding: 0;
+    font-size: clamp(10px, .86vw, 12px);
+    letter-spacing: 0;
+  }
+}
+
+
+
+/* ═══════════════════════════════
+   MedPlus sync: Dược thư → Biệt dược/HDSD
+   v10.4.14: danh sách dọc + HDSD modal kiểu MedPlus
+════════════════════════════════ */
+.duoc-modal-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.duoc-brand-open-btn,.duoc-hdsd-source-btn,.duoc-hdsd-back-btn,.hdsd-orig-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  min-height:36px;padding:8px 12px;border-radius:999px;
+  background:linear-gradient(135deg,#43a047,#1b5e20);color:#fff!important;
+  border:1px solid rgba(255,255,255,.35);box-shadow:0 6px 18px rgba(27,94,32,.22);
+  font-weight:900;font-size:12px;letter-spacing:.04em;text-transform:uppercase;
+  text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+.duoc-brand-open-btn:hover,.duoc-hdsd-source-btn:hover,.duoc-hdsd-back-btn:hover,.hdsd-orig-btn:hover{transform:translateY(-1px);filter:brightness(1.05);box-shadow:0 9px 24px rgba(27,94,32,.28)}
+.duoc-brand-open-btn[disabled]{opacity:.60;cursor:not-allowed;filter:grayscale(.2)}
+.duoc-brand-count{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.22);font-size:11px}
+.duoc-section > summary{font-weight:900;letter-spacing:.025em;text-transform:uppercase;color:var(--color-text)}
+.duoc-section[open] > summary{color:var(--color-accent);background:var(--mp-50)}
+
+/* Modal danh sách biệt dược: dọc, gọn, không chừa khoảng trống phải */
+.duoc-brand-modal-box{max-width:560px;width:min(560px,calc(100vw - 24px));padding:22px}
+.duoc-brand-modal-box.duoc-hdsd-modal-box{max-width:684.25px;width:min(684.25px,calc(100vw - 24px));padding:22px;background:var(--color-surface)}
+.duoc-brand-panel-title{font-family:var(--font-body);font-weight:900;color:#1b5e20;font-size:clamp(1.12rem,1rem + .6vw,1.48rem);line-height:1.18;margin:0 42px 4px 0;letter-spacing:-.02em}
+.duoc-brand-panel-sub{font-size:13px;color:#476052;margin:0 42px 14px 0}
+.duoc-brand-grid{display:flex;flex-direction:column;gap:9px;margin-top:10px;width:100%}
+.duoc-brand-card{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:11px 12px;border-radius:15px;background:rgba(248,255,247,.88);border:1px solid rgba(46,125,50,.22);box-shadow:0 5px 18px rgba(27,94,32,.10);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.duoc-brand-card:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(27,94,32,.16);border-color:rgba(46,125,50,.38)}
+.duoc-brand-thumb{width:50px;height:50px;border-radius:14px;object-fit:contain;background:#fff;border:1px solid rgba(46,125,50,.18);flex-shrink:0;padding:3px;display:flex;align-items:center;justify-content:center;color:#1b5e20;font-size:20px}
+.duoc-brand-meta{min-width:0;flex:1}.duoc-brand-title{display:block;font-weight:900;color:#1b5e20;font-size:15px;line-height:1.25;margin-bottom:3px}.duoc-brand-desc{display:block;font-size:13px;color:#476052;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.duoc-empty-inline{padding:18px;border:1px dashed rgba(46,125,50,.28);border-radius:16px;color:#476052;background:rgba(248,255,247,.76);font-weight:800;text-align:center}
+
+/* HDSD modal dựng theo phong cách modal MedPlus */
+.duoc-hdsd-back-row{display:flex;align-items:center;gap:8px;margin:0 42px 10px 0}
+#hdsd-content{background:var(--color-surface)!important;color:var(--color-text)!important;font-family:'Inter','Nunito Sans','Segoe UI',sans-serif!important;font-size:16px;line-height:1.72;max-height:calc(88dvh - 86px);overflow:auto;border-radius:18px;padding:2px 2px 8px;scrollbar-width:none;-ms-overflow-style:none}
+#hdsd-content::-webkit-scrollbar{width:0;height:0}
+#hdsd-content h1,#hdsd-content h2,#hdsd-content h3{color:#2e7d32!important;font-weight:900;margin-top:14px;margin-bottom:10px;line-height:1.28;font-family:'Inter','Nunito Sans','Segoe UI',sans-serif!important}
+#hdsd-content h1{font-size:25px;border-bottom:2px solid #c8e6c9;padding:0 0 8px;margin-top:0}
+#hdsd-content h2{font-size:21px}#hdsd-content h3{font-size:17px}
+#hdsd-content p,#hdsd-content li{color:inherit;line-height:1.75;margin:6px 0;font-size:16px}
+#hdsd-content ul{padding-left:22px;margin:8px 0}#hdsd-content ol{padding-left:24px;margin:8px 0}
+#hdsd-content details{border:1px solid rgba(76,175,80,.30)!important;border-radius:8px;margin:6px 0;overflow:hidden;background:#fff;box-shadow:none!important}
+#hdsd-content details > summary{background:rgba(76,175,80,.07)!important;color:#2e7d32!important;padding:10px 14px;font-weight:800;font-size:14px;letter-spacing:.5px;cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;text-transform:uppercase;font-family:'Inter','Nunito Sans','Segoe UI',sans-serif!important}
+#hdsd-content details > summary::-webkit-details-marker{display:none}
+#hdsd-content details > summary::before{content:'▸';font-size:14px;transition:transform .2s ease-in-out;flex-shrink:0}
+#hdsd-content details[open] > summary::before{transform:rotate(90deg)}
+#hdsd-content details[open] > summary{background:rgba(76,175,80,.15)!important}
+#hdsd-content details .content,#hdsd-content details > div:not(summary){background:#fafafa!important;color:inherit!important;padding:10px 16px 10px 20px;border-top:1px solid #eee}
+#hdsd-content blockquote{background:rgba(76,175,80,.07)!important;border-left:4px solid #2e7d32!important;color:#555!important;margin:10px 0;padding:8px 14px;font-style:italic;border-radius:0 8px 8px 0}
+#hdsd-content table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}#hdsd-content table td,#hdsd-content table th{border:1px solid rgba(76,175,80,.3)!important;padding:8px 12px;text-align:left}#hdsd-content table tr:first-child{background:rgba(76,175,80,.12)!important;font-weight:bold}
+#hdsd-content hr{border:none;border-top:1.5px solid rgba(128,128,128,.2)!important;margin:14px 0}#hdsd-content img{max-width:100%;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,.1);display:block;margin:14px auto}#hdsd-content a{color:#2e7d32;text-decoration:none;font-weight:700}
+#hdsd-content sup,#hdsd-content sub{font-size:.78em;line-height:0;position:relative;vertical-align:baseline}#hdsd-content sup{top:-.45em}#hdsd-content sub{bottom:-.22em}
+.basic-info-box{background:rgba(76,175,80,.06);border:1px solid rgba(76,175,80,.22);border-radius:14px;padding:12px 14px;margin:10px 0 12px}.info-row{display:flex;gap:10px;align-items:flex-start;border-bottom:1px dashed rgba(76,175,80,.18);padding:7px 0;font-size:15px}.info-row:last-child{border-bottom:none}.info-label{width:118px;min-width:108px;color:#2e7d32;font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.04em}.info-value{flex:1;color:var(--color-text-mid);font-weight:650}.hdsd-action-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 10px}.hdsd-primary-actions{display:flex;gap:8px;flex-wrap:wrap}.hdsd-fallback-note{border:1px dashed rgba(76,175,80,.25);background:rgba(76,175,80,.06);border-radius:14px;padding:10px 12px;color:#476052;font-size:14px;margin:10px 0;font-weight:650}
+.hdsd-callout{display:flex;gap:10px;align-items:flex-start;background:rgba(76,175,80,.09);border:1px solid rgba(76,175,80,.18);border-radius:12px;padding:10px 12px;margin:8px 0}.hdsd-callout-icon{flex-shrink:0}.hdsd-callout-text{flex:1}.hdsd-simple-equation{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(76,175,80,.06);border-radius:8px;padding:8px 10px}
+
+body.dark-mode .duoc-modal-box{background:rgba(14,32,24,.98);border-color:rgba(74,170,114,.32)}
+body.dark-mode .duoc-modal-drug-header{background:rgba(74,170,114,.10);border-color:rgba(74,170,114,.28)}
+body.dark-mode .duoc-modal-head h2,body.dark-mode .duoc-brand-panel-title{color:#dff0e6}
+body.dark-mode .duoc-brand-card{background:rgba(255,255,255,.035);border-color:rgba(74,170,114,.18)}body.dark-mode .duoc-brand-title{color:#dff0e6}body.dark-mode .duoc-brand-desc,body.dark-mode .duoc-brand-panel-sub{color:#a8ccb7}
+body.dark-mode .duoc-empty-inline{background:rgba(74,170,114,.06);border-color:rgba(74,170,114,.24);color:#a8ccb7}
+body.dark-mode #hdsd-content{background:rgba(14,32,24,.98)!important;color:#e8f2ec!important}body.dark-mode #hdsd-content h1{border-bottom-color:rgba(74,170,114,.30)}body.dark-mode #hdsd-content h1,body.dark-mode #hdsd-content h2,body.dark-mode #hdsd-content h3{color:#66d28c!important}body.dark-mode #hdsd-content details{background:rgba(255,255,255,.025);border-color:rgba(74,170,114,.34)!important}body.dark-mode #hdsd-content details > summary{background:rgba(74,170,114,.10)!important;color:#66d28c!important}body.dark-mode #hdsd-content details[open] > summary{background:rgba(74,170,114,.18)!important}body.dark-mode #hdsd-content details .content,body.dark-mode #hdsd-content details > div:not(summary){background:rgba(255,255,255,.028)!important;border-top-color:rgba(255,255,255,.08);color:#dbece2!important}body.dark-mode .basic-info-box,body.dark-mode .hdsd-fallback-note,body.dark-mode .hdsd-callout{background:rgba(74,170,114,.08);border-color:rgba(74,170,114,.22);color:#cfe6d8}body.dark-mode .info-value{color:#dbece2}body.dark-mode .info-label{color:#66d28c}body.dark-mode #hdsd-content blockquote{background:rgba(74,170,114,.08)!important;color:#c4d7cb!important;border-left-color:#66d28c!important}
+@media(max-width:650px){
+  .duoc-empty-inline{font-size:calc(var(--text-sm) - 2px);line-height:1.45;padding:14px 12px}
+}
+
+@media(max-width:650px){.duoc-brand-modal-box{width:calc(100vw - 20px);padding:18px}.duoc-brand-modal-box.duoc-hdsd-modal-box{padding:16px}.duoc-modal-actions{margin-top:8px}.duoc-brand-open-btn{min-height:34px;padding:7px 10px}.duoc-brand-card{padding:10px}.duoc-brand-thumb{width:46px;height:46px}.duoc-brand-desc{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.duoc-hdsd-back-row{margin-right:42px}#hdsd-content{max-height:calc(88dvh - 78px);font-size:16px}#hdsd-content h1{font-size:21px}.info-row{flex-wrap:wrap;gap:4px}.info-label{width:100%;min-width:0}.hdsd-action-row{align-items:flex-start}.hdsd-primary-actions{width:100%}}
+
+
+
+/* v10.4.19 — MedPlus-like HDSD product image size + Google Drive source button */
+#hdsd-content .hdsd-img-container{
+  text-align:center!important;
+  margin:8px 0 12px!important;
+  padding:0!important;
+  line-height:0;
+}
+#hdsd-content .hdsd-img-container img,
+#hdsd-content img.hdsd-product-image{
+  display:block!important;
+  width:auto!important;
+  height:auto!important;
+  max-width:min(520px,100%)!important;
+  max-height:420px!important;
+  object-fit:contain!important;
+  margin:0 auto!important;
+  border-radius:12px!important;
+  box-shadow:none!important;
+  background:#fff;
+}
+#hdsd-content .hdsd-img-container:first-child{margin-top:0!important;}
+#hdsd-content .hdsd-img-container small{display:block;line-height:1.35;margin-top:6px;}
+body.dark-mode #hdsd-content .hdsd-img-container img,
+body.dark-mode #hdsd-content img.hdsd-product-image{background:#fff;}
+@media (max-width:650px){
+  #hdsd-content .hdsd-img-container img,
+  #hdsd-content img.hdsd-product-image{max-width:min(92vw,100%)!important;max-height:320px!important;}
+}
+
+/* ═══════════════════════════════
+   v10.4.12 final — logo pill + inline mobile A-Z arrows, no strip border
+════════════════════════════════ */
+.duoc-logo-svg { box-shadow: none !important; filter: none !important; }
+.duoc-alphabet-shell {
+  display: none;
+  align-items: center;
+  position: absolute;
+  right: 272px;
+  top: 0;
+  height: 40px;
+  max-width: calc(100% - 340px);
+  min-width: 0;
+  z-index: 2;
+}
+.duoc-alphabet-shell.show { display: flex; }
+.duoc-alphabet-shell .duoc-alphabet {
+  position: static !important;
+  right: auto !important;
+  top: auto !important;
+  display: flex;
+  width: 100%;
+  max-width: none !important;
+  height: 40px;
+  min-width: 0;
+  align-items: center;
+  flex-wrap: nowrap !important;
+  overflow: hidden;
+}
+.duoc-alpha-arrow { display: none; }
+
+@media (min-width: 1024px) {
+  .duoc-search-wrapper { padding-right: 334px; }
+  .duoc-search-box {
+    right: 0;
+    left: auto;
+    width: 210px;
+    min-width: 210px;
+    max-width: 210px;
+    flex: 0 0 210px;
+    transition: width var(--trans), min-width var(--trans), max-width var(--trans), border-color var(--trans), box-shadow var(--trans), background var(--trans);
+  }
+  .duoc-search-box:focus-within {
+    width: 260px;
+    min-width: 260px;
+    max-width: 260px;
+    flex: 0 0 260px;
+  }
+  .duoc-abc-toggle { right: 218px; }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-abc-toggle { right: 268px; }
+  .duoc-alphabet-shell {
+    left: 0;
+    right: 284px;
+    max-width: none;
+    overflow: visible;
+  }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-alphabet-shell { right: 334px; }
+  .duoc-alphabet-shell .duoc-alphabet {
+    justify-content: flex-end;
+    gap: clamp(1px, .22vw, 4px);
+    overflow: visible;
+  }
+  .duoc-alphabet-shell .duoc-letter,
+  .duoc-alphabet-shell .duoc-letter:first-child {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 18px;
+    max-width: 28px;
+    height: 30px;
+    padding: 0;
+    font-size: clamp(10px, .86vw, 12px);
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .duoc-count { font-size: calc(var(--text-sm) - 2px); }
+  .duoc-search-wrapper {
+    display: grid;
+    grid-template-columns: 54px minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+    padding-right: 0 !important;
+    min-height: 40px;
+    overflow: visible;
+  }
+  .duoc-abc-toggle {
+    position: static !important;
+    right: auto !important;
+    top: auto !important;
+    grid-column: 1;
+    grid-row: 1;
+    order: initial;
+    width: 54px;
+    min-width: 54px;
+    height: 40px;
+  }
+  .duoc-search-box {
+    position: static !important;
+    right: auto !important;
+    top: auto !important;
+    grid-column: 2;
+    grid-row: 1;
+    order: initial;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    flex: none;
+  }
+  .duoc-search-box:focus-within { width: 100%; max-width: none; transform: none; }
+  .duoc-alphabet-shell {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    order: initial;
+    position: relative !important;
+    right: auto !important;
+    top: auto !important;
+    width: 100%;
+    max-width: 100%;
+    height: 40px;
+    margin-top: 0;
+    overflow: visible;
+    display: none;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+  }
+  .duoc-alphabet-shell.show { display: flex; }
+  .duoc-alphabet-shell .duoc-alphabet {
+    position: static !important;
+    display: flex;
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+    height: 40px;
+    max-width: none !important;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap !important;
+    gap: 6px;
+    padding: 2px 0;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  .duoc-alphabet-shell .duoc-alphabet::-webkit-scrollbar { width: 0; height: 0; }
+  .duoc-alphabet-shell .duoc-letter,
+  .duoc-alphabet-shell .duoc-letter:first-child {
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    max-width: 34px;
+    padding: 0;
+    scroll-snap-align: start;
+    font-size: 12px;
+  }
+  .duoc-alpha-arrow {
+    display: flex;
+    flex: 0 0 18px;
+    width: 18px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    z-index: 4;
+    background: transparent !important;
+    border: 0 !important;
+    color: var(--color-accent);
+    box-shadow: none !important;
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--trans), transform var(--trans), color var(--trans);
+  }
+  .duoc-alpha-arrow-left { order: 1; }
+  .duoc-alphabet-shell .duoc-alphabet { order: 2; }
+  .duoc-alpha-arrow-right { order: 3; }
+  .duoc-alphabet-shell.can-left .duoc-alpha-arrow-left,
+  .duoc-alphabet-shell.can-right .duoc-alpha-arrow-right {
+    opacity: .92;
+    pointer-events: auto;
+  }
+  .duoc-alphabet-shell.can-left .duoc-alpha-arrow-left { transform: translateX(-1px); }
+  .duoc-alphabet-shell.can-right .duoc-alpha-arrow-right { transform: translateX(1px); }
+  .duoc-alphabet-shell::before,
+  .duoc-alphabet-shell::after { display: none; }
+  body.dark-mode .duoc-alphabet-shell .duoc-alphabet {
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+  body.dark-mode .duoc-alpha-arrow { color: var(--color-accent); }
+}
+
+
+
+/* ═══════════════════════════════
+   v10.4.13 — Mobile header/card/search refinements; v10.4.26 logo/search landscape fix
+════════════════════════════════ */
+:root {
+  --mp-search-default: 330px;
+  --mp-search-focus: 390px;
+  --mp-az-gap: 8px;
+  --mp-az-w: 58px;
+}
+.duoc-logo-btn,
+.duoc-logo-svg { display: block; }
+.duoc-logo-btn { line-height: 0; }
+.duoc-header-main,
+.duoc-header-brand,
+.duoc-header-content { align-items: center; }
+.duoc-header-content { display: flex; flex-direction: column; justify-content: center; }
+.duoc-header-title,
+.duoc-header-subtitle { width: 100%; }
+.duoc-card .duoc-book-kicker,
+.duoc-card .duoc-book-year {
+  color: #145a23;
+  opacity: .98;
+  line-height: 1.12;
+  text-shadow: 0 1px 0 rgba(255,255,255,.25);
+}
+.duoc-open {
+  background: linear-gradient(135deg, var(--mp-500), var(--mp-700));
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(27,94,32,.22);
+}
+.duoc-open:hover {
+  background: linear-gradient(135deg, var(--mp-600), var(--mp-900));
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 9px 22px rgba(27,94,32,.30);
+}
+body.dark-mode .duoc-card .duoc-book-kicker,
+body.dark-mode .duoc-card .duoc-book-year {
+  color: #a5d6a7;
+  opacity: .98;
+  text-shadow: none;
+}
+body.dark-mode .duoc-open {
+  background: linear-gradient(135deg, #43a047, #1b5e20);
+  color: #fff;
+  border-color: rgba(165,214,167,.25);
+  box-shadow: 0 7px 18px rgba(0,0,0,.26);
+}
+body.dark-mode .duoc-open:hover {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+}
+.duoc-modal-book {
+  justify-content: center;
+  padding: 6px;
+  gap: 1px;
+}
+.duoc-modal-book .duoc-book-emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.duoc-modal-book .duoc-book-kicker,
+.duoc-modal-book .duoc-book-year { line-height: 1.08; }
+@media (min-width: 1024px) {
+  .duoc-search-wrapper { padding-right: calc(var(--mp-search-default) + var(--mp-az-w) + 66px) !important; }
+  .duoc-search-box {
+    width: var(--mp-search-default) !important;
+    min-width: var(--mp-search-default) !important;
+    max-width: var(--mp-search-default) !important;
+    flex-basis: var(--mp-search-default) !important;
+  }
+  .duoc-search-box:focus-within {
+    width: var(--mp-search-focus) !important;
+    min-width: var(--mp-search-focus) !important;
+    max-width: var(--mp-search-focus) !important;
+    flex-basis: var(--mp-search-focus) !important;
+  }
+  .duoc-abc-toggle { right: calc(var(--mp-search-default) + var(--mp-az-gap)) !important; }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-abc-toggle { right: calc(var(--mp-search-focus) + var(--mp-az-gap)) !important; }
+  .duoc-alphabet-shell { right: calc(var(--mp-search-default) + var(--mp-az-w) + 16px) !important; }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-alphabet-shell { right: calc(var(--mp-search-focus) + var(--mp-az-w) + 16px) !important; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .duoc-search-wrapper {
+    padding-right: 396px !important;
+  }
+  .duoc-search-box {
+    right: 0 !important;
+    left: auto !important;
+    width: 260px !important;
+    min-width: 260px !important;
+    max-width: 260px !important;
+    flex-basis: 260px !important;
+  }
+  .duoc-search-box:focus-within {
+    width: 330px !important;
+    min-width: 330px !important;
+    max-width: 330px !important;
+    flex-basis: 330px !important;
+  }
+  .duoc-abc-toggle {
+    position: absolute !important;
+    right: 268px !important;
+    top: 0 !important;
+    width: 58px;
+    min-width: 58px;
+  }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-abc-toggle {
+    right: 338px !important;
+  }
+  .duoc-alphabet-shell {
+    left: 0 !important;
+    right: 342px !important;
+    max-width: none !important;
+    overflow: visible;
+  }
+  .duoc-search-wrapper:has(.duoc-search-box:focus-within) .duoc-alphabet-shell {
+    right: 412px !important;
+  }
+  .duoc-alphabet-shell .duoc-alphabet {
+    justify-content: flex-end;
+    gap: clamp(1px, .18vw, 3px);
+    overflow: visible;
+  }
+  .duoc-alphabet-shell .duoc-letter,
+  .duoc-alphabet-shell .duoc-letter:first-child {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 16px;
+    max-width: 25px;
+    height: 30px;
+    padding: 0;
+    font-size: clamp(9px, .9vw, 11px);
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .duoc-header-main {
+    min-height: 76px;
+    padding: 14px 12px 10px !important;
+    display: flex;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .duoc-header-brand {
+    width: 100%;
+    display: flex;
+    align-items: center !important;
+    justify-content: center;
+    gap: 8px;
+    transform: translateY(8px);
+  }
+  .duoc-logo-btn { display: flex; align-items: center; justify-content: center; }
+  .duoc-logo-svg { width: 117px !important; height: 34px !important; }
+  .duoc-header-content {
+    align-self: center;
+    justify-content: center;
+    transform: none !important;
+  }
+  .duoc-header-title { line-height: 1.16; margin: 0 0 2px !important; }
+  .duoc-header-subtitle { line-height: 1.18; margin: 0; }
+  .duoc-card .img-wrap { height: 118px; }
+  .duoc-card .duoc-book-cover { justify-content: center; padding-top: 8px; padding-bottom: 8px; }
+  .duoc-card .duoc-book-emblem { width: 44px; height: 44px; font-size: 22px; margin-bottom: 6px; }
+  .duoc-card .duoc-book-kicker { font-size: 14px; line-height: 1.1; }
+  .duoc-card .duoc-book-year { font-size: 15px; line-height: 1.1; margin-top: 2px; }
+  .duoc-card .p-title { font-size: calc(var(--text-xs) + 3px) !important; }
+  .duoc-card .p-info { font-size: 16px !important; }
+  .duoc-modal-book {
+    width: 70px;
+    height: 70px;
+    padding: 6px 5px;
+    justify-content: center;
+    gap: 1px;
+  }
+  .duoc-modal-book .duoc-book-emblem {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+    margin: 0 0 2px 0;
+  }
+  .duoc-modal-book .duoc-book-kicker { font-size: 7px; line-height: 1.05; }
+  .duoc-modal-book .duoc-book-year { font-size: 8px; line-height: 1.05; margin-top: 1px; }
+  .duoc-search-box input { font-size: 16px; }
+  .duoc-search-icon-btn { width: 30px; height: 30px; }
+}
+
+
+/* ═══════════════════════════════
+   v10.4.16 — Logo clean-up + desktop typography tuning
+════════════════════════════════ */
+@media (min-width: 768px) {
+  /* Trang chủ: giảm 2px, giữ nguyên header */
+  .duoc-abc-toggle,
+  .duoc-letter,
+  .duoc-count,
+  .duoc-open,
+  .duoc-progress,
+  .duoc-loading,
+  .duoc-empty,
+  .duoc-footer-badge {
+    font-size: calc(var(--text-xs) - 2px);
+  }
+  .duoc-search-box input {
+    font-size: var(--text-xs);
+  }
+  .duoc-search-box input::placeholder {
+    font-size: var(--text-xs);
+  }
+  .duoc-card .p-title {
+    font-size: var(--text-sm);
+  }
+  .duoc-card .p-info {
+    font-size: var(--text-xs);
+  }
+  .duoc-card .duoc-book-kicker {
+    font-size: 12px;
+  }
+  .duoc-card .duoc-book-year {
+    font-size: 13px;
+  }
+
+  /* Chi tiết chuyên luận Dược thư: giảm 2px chỉ trên PC */
+  #duoc-modal .duoc-modal-box {
+    font-size: calc(var(--text-base) - 2px);
+  }
+  #duoc-modal .duoc-modal-head h2 {
+    font-size: calc(var(--text-2xl) - 2px);
+  }
+  #duoc-modal .duoc-modal-head p,
+  #duoc-modal .duoc-section > summary,
+  #duoc-modal .duoc-subsection > b,
+  #duoc-modal .duoc-table-figure figcaption {
+    font-size: calc(var(--text-sm) - 2px);
+  }
+  #duoc-modal .duoc-section-body,
+  #duoc-modal .duoc-subsection,
+  #duoc-modal .duoc-paragraph {
+    font-size: calc(var(--text-base) - 2px);
+  }
+}
+
+/* v10.4.27 — A-Z active state remains readable in dark mode */
+body.dark-mode .duoc-abc-toggle.active,
+body.dark-mode .duoc-abc-toggle.active:hover,
+body.dark-mode .duoc-abc-toggle.active:focus-visible {
+  background: #2e7d32 !important;
+  color: #ffffff !important;
+  border-color: rgba(165,214,167,.38) !important;
+  box-shadow: 0 3px 12px rgba(0,0,0,.26) !important;
+}
+body.dark-mode .duoc-abc-toggle.active * { color: #ffffff !important; }
+
+
+
+/* v10.4.5.7 — giữ dấu chọn vần rõ trong dark mode */
+body.dark-mode .duoc-letter.active,
+body.dark-mode .duoc-letter.active:hover,
+body.dark-mode .duoc-alphabet-shell .duoc-letter.active,
+body.dark-mode .duoc-alphabet-shell .duoc-letter.active:hover {
+  background: linear-gradient(135deg,#3fbf75,#1f7a46) !important;
+  color: #ffffff !important;
+  border-color: #60f0a0 !important;
+  box-shadow: 0 0 0 1px rgba(96,240,160,.28), 0 4px 14px rgba(63,191,117,.30) !important;
+  font-weight: 900 !important;
+}
+body.dark-mode .duoc-abc-toggle.active,
+body.dark-mode .duoc-abc-toggle.active:hover {
+  background: linear-gradient(135deg,#1f7a46,#0c3a24) !important;
+  color: #ffffff !important;
+  border-color: #60f0a0 !important;
+  box-shadow: 0 0 0 1px rgba(96,240,160,.22), 0 4px 14px rgba(63,191,117,.24) !important;
+}
+
+
+/* v10.4.5.18 — logo nguồn PDF chuyên luận */
+.duoc-modal-book.duoc-pdf-source-btn{border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;}
+.duoc-modal-book.duoc-pdf-source-btn:hover{transform:translateY(-1px);filter:brightness(1.05);box-shadow:0 8px 22px rgba(13,51,32,.28);}
+.duoc-modal-book.duoc-pdf-source-btn:focus-visible{outline:3px solid rgba(46,125,50,.35);outline-offset:3px;}
+body.dark-mode .duoc-modal-book.duoc-pdf-source-btn:focus-visible{outline-color:rgba(96,188,133,.45);}
+
+
+/* v10.4.5.19 — Interactive zoom/pan for Dược thư modal images */
+#duoc-modal .duoc-table-image{cursor:zoom-in}
+.duoc-image-zoom-backdrop{position:fixed;inset:0;z-index:2147483100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);touch-action:none;overscroll-behavior:contain}
+.duoc-image-zoom-backdrop.show{display:flex}
+.duoc-image-zoom-stage{position:relative;overflow:hidden;border-radius:16px;background:#fff;border:1px solid rgba(46,125,50,.30);box-shadow:0 18px 58px rgba(0,0,0,.34);touch-action:none}
+.duoc-image-zoom-img{position:absolute;left:0;top:0;display:block;max-width:none!important;max-height:none!important;margin:0!important;border-radius:0!important;box-shadow:none!important;user-select:none;-webkit-user-drag:none;touch-action:none;cursor:grab;transform-origin:0 0;will-change:transform;background:#fff}
+.duoc-image-zoom-img.dragging{cursor:grabbing}
+.duoc-image-zoom-close{position:absolute;top:12px;right:12px;z-index:3;width:34px;height:34px;border-radius:999px;border:1px solid rgba(46,125,50,.32);background:rgba(255,255,255,.96);color:#1b5e20;font-size:0;line-height:0;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 5px 16px rgba(0,0,0,.24)}
+.duoc-image-zoom-close::before{content:'×';font-family:Arial,'Helvetica Neue',sans-serif;font-size:24px;font-weight:500;line-height:1;transform:translateY(-1px)}
+.duoc-image-zoom-hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:2;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.52);color:#fff;font-size:12px;font-weight:700;pointer-events:none;opacity:.86;white-space:nowrap}
+body.dark-mode .duoc-image-zoom-stage{background:#071623;border-color:rgba(80,220,180,.38)}
+body.dark-mode .duoc-image-zoom-close{background:#10284b;color:#72e0aa;border-color:rgba(80,220,180,.42)}
+@media (max-width:767px){
+  .duoc-image-zoom-backdrop{padding:12px}
+  .duoc-image-zoom-close{top:9px;right:9px;width:32px;height:32px}
+  .duoc-image-zoom-hint{font-size:11px;bottom:10px;max-width:78vw;overflow:hidden;text-overflow:ellipsis}
+}
+
+
+/* v10.4.5.20 — PC only: đẩy giao diện tra cứu Dược thư xuống 1cm */
+@media (min-width: 768px) {
+  .duoc-page {
+    padding-top: calc(22px + 0.5cm) !important;
+  }
+}
+
+
+
+/* v10.4.5.22 — bảng dễ đọc hơn + ảnh Dược thư phóng to tự do */
+#hdsd-content .hdsd-table-scroll{
+  display:block!important;
+  max-width:100%!important;
+  overflow-x:auto!important;
+  overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch!important;
+  touch-action:pan-x pan-y!important;
+  scrollbar-gutter:stable both-edges;
+}
+#hdsd-content .hdsd-table-scroll table,
+#hdsd-content table.hdsd-table{
+  width:100%!important;
+  min-width:100%!important;
+  max-width:none!important;
+  table-layout:fixed!important;
+  border-collapse:collapse!important;
+}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-5 table{min-width:650px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-6 table{min-width:760px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-7 table{min-width:880px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-8 table{min-width:1000px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-many table{min-width:1120px!important}
+#hdsd-content .hdsd-table-scroll table th,
+#hdsd-content .hdsd-table-scroll table td,
+#hdsd-content table.hdsd-table th,
+#hdsd-content table.hdsd-table td{
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+  hyphens:auto!important;
+  max-width:280px;
+}
+.duoc-image-zoom-stage{
+  overflow:visible!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  resize:none!important;
+}
+.duoc-image-zoom-img{
+  border-radius:10px!important;
+  box-shadow:0 10px 38px rgba(0,0,0,.45)!important;
+}
+.duoc-image-resize-handle{position:absolute;z-index:4;display:block;background:transparent;touch-action:none}
+.duoc-image-resize-handle[data-duoc-resize="n"],
+.duoc-image-resize-handle[data-duoc-resize="s"]{left:18px;right:18px;height:14px;cursor:ns-resize}
+.duoc-image-resize-handle[data-duoc-resize="n"]{top:-7px}
+.duoc-image-resize-handle[data-duoc-resize="s"]{bottom:-7px}
+.duoc-image-resize-handle[data-duoc-resize="e"],
+.duoc-image-resize-handle[data-duoc-resize="w"]{top:18px;bottom:18px;width:14px;cursor:ew-resize}
+.duoc-image-resize-handle[data-duoc-resize="e"]{right:-7px}
+.duoc-image-resize-handle[data-duoc-resize="w"]{left:-7px}
+.duoc-image-resize-handle[data-duoc-resize="ne"],
+.duoc-image-resize-handle[data-duoc-resize="sw"]{width:22px;height:22px;cursor:nesw-resize}
+.duoc-image-resize-handle[data-duoc-resize="nw"],
+.duoc-image-resize-handle[data-duoc-resize="se"]{width:22px;height:22px;cursor:nwse-resize}
+.duoc-image-resize-handle[data-duoc-resize="ne"]{right:-11px;top:-11px}
+.duoc-image-resize-handle[data-duoc-resize="nw"]{left:-11px;top:-11px}
+.duoc-image-resize-handle[data-duoc-resize="se"]{right:-11px;bottom:-11px}
+.duoc-image-resize-handle[data-duoc-resize="sw"]{left:-11px;bottom:-11px}
+.duoc-image-resize-handle:hover::after{content:'';position:absolute;inset:5px;border-radius:999px;background:rgba(255,255,255,.35);box-shadow:0 0 0 1px rgba(46,125,50,.28)}
+@media (max-width:767px){
+  #hdsd-content .hdsd-table-scroll table th,
+  #hdsd-content .hdsd-table-scroll table td{max-width:190px}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-4 table{min-width:540px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-5 table{min-width:660px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-6 table{min-width:780px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-7 table{min-width:900px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-8 table{min-width:1020px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-many table{min-width:1140px!important}
+  .duoc-image-resize-handle{display:none}
+}
+
+
+
+/* v10.4.5.23 — sửa bảng HDSD: có thanh cuộn ngang rõ, đóng viền phải, xuống dòng đẹp hơn */
+#hdsd-content .hdsd-table-scroll,
+#hdsd-content .medplus-hdsd-table-scroll,
+#hdsd-content div[style*="overflow-x:auto"],
+#hdsd-content div[style*="overflow-x: auto"] {
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  overflow-x:scroll!important;
+  overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch!important;
+  touch-action:pan-x pan-y!important;
+  overscroll-behavior:contain!important;
+  scrollbar-gutter:stable both-edges!important;
+  padding:0 0 10px 0!important;
+  margin:12px 0 16px 0!important;
+  border:1px solid rgba(76,175,80,.35)!important;
+  border-radius:10px!important;
+  background:#fff!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar {
+  height:12px!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-thumb {
+  background:rgba(46,125,50,.42)!important;
+  border-radius:999px!important;
+  border:3px solid rgba(255,255,255,.92)!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-track {
+  background:rgba(46,125,50,.08)!important;
+  border-radius:999px!important;
+}
+#hdsd-content .hdsd-table-scroll > table,
+#hdsd-content .medplus-hdsd-table-scroll > table,
+#hdsd-content div[style*="overflow-x:auto"] > table,
+#hdsd-content div[style*="overflow-x: auto"] > table,
+#hdsd-content table.hdsd-table {
+  width:100%!important;
+  min-width:100%!important;
+  max-width:none!important;
+  table-layout:fixed!important;
+  border-collapse:separate!important;
+  border-spacing:0!important;
+  border:1px solid rgba(76,175,80,.34)!important;
+  border-right:1px solid rgba(76,175,80,.48)!important;
+  box-shadow:inset -1px 0 0 rgba(76,175,80,.48)!important;
+  background:#fff!important;
+  margin:0!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-5 > table,
+#hdsd-content .hdsd-table-scroll.hdsd-cols-5 table,
+#hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-5 > table {min-width:680px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-6 > table,
+#hdsd-content .hdsd-table-scroll.hdsd-cols-6 table,
+#hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-6 > table {min-width:780px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-7 > table,
+#hdsd-content .hdsd-table-scroll.hdsd-cols-7 table,
+#hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-7 > table {min-width:900px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-8 > table,
+#hdsd-content .hdsd-table-scroll.hdsd-cols-8 table,
+#hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-8 > table {min-width:1040px!important}
+#hdsd-content .hdsd-table-scroll.hdsd-cols-many > table,
+#hdsd-content .hdsd-table-scroll.hdsd-cols-many table,
+#hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-many > table {min-width:1160px!important}
+#hdsd-content table th,
+#hdsd-content table td {
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-wrap:break-word!important;
+  word-break:break-word!important;
+  line-break:anywhere!important;
+  hyphens:auto!important;
+  vertical-align:top!important;
+  min-width:86px!important;
+  max-width:250px!important;
+  border-right:1px solid rgba(76,175,80,.32)!important;
+  border-bottom:1px solid rgba(76,175,80,.32)!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content table tr > th:last-child,
+#hdsd-content table tr > td:last-child {
+  border-right:1px solid rgba(76,175,80,.50)!important;
+}
+#hdsd-content table tr:last-child > th,
+#hdsd-content table tr:last-child > td {
+  border-bottom:1px solid rgba(76,175,80,.38)!important;
+}
+body.dark-mode #hdsd-content .hdsd-table-scroll,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll,
+body.dark-mode #hdsd-content div[style*="overflow-x:auto"],
+body.dark-mode #hdsd-content div[style*="overflow-x: auto"] {
+  background:#0b1d38!important;
+  border-color:rgba(80,220,180,.42)!important;
+}
+body.dark-mode #hdsd-content table {
+  background:#0b1d38!important;
+  border-color:rgba(80,220,180,.42)!important;
+  box-shadow:inset -1px 0 0 rgba(80,220,180,.48)!important;
+}
+body.dark-mode #hdsd-content table th,
+body.dark-mode #hdsd-content table td {
+  border-color:rgba(80,220,180,.34)!important;
+}
+@media(max-width:767px){
+  #hdsd-content table th,
+  #hdsd-content table td {
+    min-width:82px!important;
+    max-width:190px!important;
+  }
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-4 > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-4 table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-4 > table {min-width:540px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-5 > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-5 table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-5 > table {min-width:660px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-6 > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-6 table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-6 > table {min-width:780px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-7 > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-7 table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-7 > table {min-width:900px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-8 > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-8 table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-8 > table {min-width:1020px!important}
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-many > table,
+  #hdsd-content .hdsd-table-scroll.hdsd-cols-many table,
+  #hdsd-content .medplus-hdsd-table-scroll.hdsd-cols-many > table {min-width:1140px!important}
+}
+
+
+.duoc-v11-intro{margin-bottom:12px;border-radius:12px;background:rgba(232,245,233,.35)}.duoc-v11-list{margin:0 0 10px 1.2em;line-height:1.7}.duoc-note{border-left:4px solid var(--color-accent);padding-left:12px;background:rgba(232,245,233,.35);border-radius:8px}
+</style>
+
+
+<style id="medplus-hdsd-table-direct-scroll-v10-4-5-24">
+/* v10.4.5.24 — HDSD table: bỏ khung bo ngoài, hiện cuộn ngang, đóng viền phải, không cắt giữa từ */
+#hdsd-content .hdsd-table-scroll,
+#hdsd-content .medplus-hdsd-table-scroll,
+#hdsd-content .hdsd-table-scroll-force,
+#hdsd-content div[style*="overflow-x:auto"],
+#hdsd-content div[style*="overflow-x: auto"] {
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  overflow-x:auto!important;
+  overflow-y:visible!important;
+  -webkit-overflow-scrolling:touch!important;
+  touch-action:pan-x pan-y!important;
+  overscroll-behavior-x:contain!important;
+  scrollbar-gutter:stable!important;
+  padding:0 0 12px 0!important;
+  margin:12px 0 18px 0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar {
+  height:12px!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-thumb {
+  background:rgba(46,125,50,.48)!important;
+  border-radius:999px!important;
+  border:3px solid rgba(255,255,255,.95)!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-track {
+  background:rgba(46,125,50,.10)!important;
+  border-radius:999px!important;
+}
+#hdsd-content .hdsd-table-scroll,
+#hdsd-content .medplus-hdsd-table-scroll,
+#hdsd-content .hdsd-table-scroll-force,
+#hdsd-content div[style*="overflow-x:auto"],
+#hdsd-content div[style*="overflow-x: auto"] {
+  scrollbar-width:thin!important;
+  scrollbar-color:rgba(46,125,50,.55) rgba(46,125,50,.10)!important;
+}
+#hdsd-content table.hdsd-table-fixed,
+#hdsd-content .hdsd-table-scroll > table,
+#hdsd-content .medplus-hdsd-table-scroll > table,
+#hdsd-content .hdsd-table-scroll-force > table,
+#hdsd-content div[style*="overflow-x:auto"] > table,
+#hdsd-content div[style*="overflow-x: auto"] > table {
+  width:auto!important;
+  max-width:none!important;
+  table-layout:fixed!important;
+  border-collapse:separate!important;
+  border-spacing:0!important;
+  border:1px solid rgba(76,175,80,.42)!important;
+  border-right:1.5px solid rgba(76,175,80,.70)!important;
+  box-shadow:inset -1px 0 0 rgba(76,175,80,.70)!important;
+  margin:0!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-cols-1 > table,
+#hdsd-content .hdsd-cols-2 > table,
+#hdsd-content .hdsd-cols-3 > table {
+  min-width:100%!important;
+}
+#hdsd-content .hdsd-cols-4 > table {min-width:max(100%,680px)!important}
+#hdsd-content .hdsd-cols-5 > table {min-width:max(100%,820px)!important}
+#hdsd-content .hdsd-cols-6 > table {min-width:max(100%,960px)!important}
+#hdsd-content .hdsd-cols-7 > table {min-width:max(100%,1100px)!important}
+#hdsd-content .hdsd-cols-8 > table {min-width:max(100%,1240px)!important}
+#hdsd-content .hdsd-cols-many > table {min-width:max(100%,1380px)!important}
+#hdsd-content table.hdsd-table-fixed th,
+#hdsd-content table.hdsd-table-fixed td,
+#hdsd-content .hdsd-table-scroll th,
+#hdsd-content .hdsd-table-scroll td,
+#hdsd-content .medplus-hdsd-table-scroll th,
+#hdsd-content .medplus-hdsd-table-scroll td,
+#hdsd-content .hdsd-table-scroll-force th,
+#hdsd-content .hdsd-table-scroll-force td {
+  white-space:normal!important;
+  overflow-wrap:normal!important;
+  word-wrap:normal!important;
+  word-break:normal!important;
+  line-break:auto!important;
+  hyphens:manual!important;
+  vertical-align:top!important;
+  min-width:112px!important;
+  max-width:280px!important;
+  border-right:1px solid rgba(76,175,80,.36)!important;
+  border-bottom:1px solid rgba(76,175,80,.36)!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content table.hdsd-table-fixed tr > th:last-child,
+#hdsd-content table.hdsd-table-fixed tr > td:last-child,
+#hdsd-content .hdsd-table-scroll tr > th:last-child,
+#hdsd-content .hdsd-table-scroll tr > td:last-child,
+#hdsd-content .medplus-hdsd-table-scroll tr > th:last-child,
+#hdsd-content .medplus-hdsd-table-scroll tr > td:last-child,
+#hdsd-content .hdsd-table-scroll-force tr > th:last-child,
+#hdsd-content .hdsd-table-scroll-force tr > td:last-child {
+  border-right:1.5px solid rgba(76,175,80,.70)!important;
+}
+body.dark-mode #hdsd-content .hdsd-table-scroll,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force,
+body.dark-mode #hdsd-content div[style*="overflow-x:auto"],
+body.dark-mode #hdsd-content div[style*="overflow-x: auto"] {
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  scrollbar-color:rgba(80,220,180,.55) rgba(80,220,180,.12)!important;
+}
+body.dark-mode #hdsd-content table.hdsd-table-fixed,
+body.dark-mode #hdsd-content .hdsd-table-scroll > table,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll > table,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force > table {
+  border-color:rgba(80,220,180,.46)!important;
+  border-right-color:rgba(80,220,180,.72)!important;
+  box-shadow:inset -1px 0 0 rgba(80,220,180,.72)!important;
+}
+body.dark-mode #hdsd-content table.hdsd-table-fixed th,
+body.dark-mode #hdsd-content table.hdsd-table-fixed td,
+body.dark-mode #hdsd-content .hdsd-table-scroll th,
+body.dark-mode #hdsd-content .hdsd-table-scroll td,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll th,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll td,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force th,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force td {
+  border-color:rgba(80,220,180,.36)!important;
+}
+@media(max-width:767px){
+  #hdsd-content table.hdsd-table-fixed th,
+  #hdsd-content table.hdsd-table-fixed td,
+  #hdsd-content .hdsd-table-scroll th,
+  #hdsd-content .hdsd-table-scroll td,
+  #hdsd-content .medplus-hdsd-table-scroll th,
+  #hdsd-content .medplus-hdsd-table-scroll td,
+  #hdsd-content .hdsd-table-scroll-force th,
+  #hdsd-content .hdsd-table-scroll-force td {
+    min-width:96px!important;
+    max-width:210px!important;
+  }
+  #hdsd-content .hdsd-cols-3 > table {min-width:100%!important}
+  #hdsd-content .hdsd-cols-4 > table {min-width:620px!important}
+  #hdsd-content .hdsd-cols-5 > table {min-width:760px!important}
+  #hdsd-content .hdsd-cols-6 > table {min-width:900px!important}
+  #hdsd-content .hdsd-cols-7 > table {min-width:1040px!important}
+  #hdsd-content .hdsd-cols-8 > table {min-width:1180px!important}
+  #hdsd-content .hdsd-cols-many > table {min-width:1320px!important}
+}
+</style>
+
+
+
+<style id="medplus-hdsd-table-image-polish-v10-4-5-25">
+/* v10.4.5.25 — bảng HDSD: bỏ khung ngoài, scrollbar ngang rõ, viền phải đồng bộ, không cắt giữa từ */
+#hdsd-content .hdsd-table-scroll,
+#hdsd-content .medplus-hdsd-table-scroll,
+#hdsd-content .hdsd-table-scroll-force,
+#hdsd-content div[style*="overflow-x:auto"],
+#hdsd-content div[style*="overflow-x: auto"]{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  overflow-x:scroll!important;
+  overflow-y:visible!important;
+  -webkit-overflow-scrolling:touch!important;
+  touch-action:pan-x pan-y!important;
+  overscroll-behavior-y:auto!important;
+  overscroll-behavior-x:contain!important;
+  scrollbar-gutter:stable!important;
+  padding:0 0 14px 0!important;
+  margin:12px 0 18px 0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar{
+  height:12px!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-thumb,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-thumb,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-thumb{
+  background:rgba(46,125,50,.46)!important;
+  border-radius:999px!important;
+  border:3px solid rgba(255,255,255,.96)!important;
+}
+#hdsd-content .hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content .medplus-hdsd-table-scroll::-webkit-scrollbar-track,
+#hdsd-content .hdsd-table-scroll-force::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x:auto"]::-webkit-scrollbar-track,
+#hdsd-content div[style*="overflow-x: auto"]::-webkit-scrollbar-track{
+  background:rgba(46,125,50,.10)!important;
+  border-radius:999px!important;
+}
+#hdsd-content .hdsd-table-scroll,
+#hdsd-content .medplus-hdsd-table-scroll,
+#hdsd-content .hdsd-table-scroll-force,
+#hdsd-content div[style*="overflow-x:auto"],
+#hdsd-content div[style*="overflow-x: auto"]{
+  scrollbar-width:thin!important;
+  scrollbar-color:rgba(46,125,50,.55) rgba(46,125,50,.10)!important;
+}
+#hdsd-content table.hdsd-table-fixed,
+#hdsd-content .hdsd-table-scroll > table,
+#hdsd-content .medplus-hdsd-table-scroll > table,
+#hdsd-content .hdsd-table-scroll-force > table,
+#hdsd-content div[style*="overflow-x:auto"] > table,
+#hdsd-content div[style*="overflow-x: auto"] > table{
+  width:auto!important;
+  max-width:none!important;
+  table-layout:fixed!important;
+  border-collapse:collapse!important;
+  border-spacing:0!important;
+  border:1px solid rgba(76,175,80,.36)!important;
+  border-right:1px solid rgba(76,175,80,.36)!important;
+  box-shadow:none!important;
+  margin:0!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content .hdsd-cols-1 > table,
+#hdsd-content .hdsd-cols-2 > table,
+#hdsd-content .hdsd-cols-3 > table{min-width:100%!important}
+#hdsd-content .hdsd-cols-4 > table{min-width:max(100%,720px)!important}
+#hdsd-content .hdsd-cols-5 > table{min-width:max(100%,860px)!important}
+#hdsd-content .hdsd-cols-6 > table{min-width:max(100%,1000px)!important}
+#hdsd-content .hdsd-cols-7 > table{min-width:max(100%,1140px)!important}
+#hdsd-content .hdsd-cols-8 > table{min-width:max(100%,1280px)!important}
+#hdsd-content .hdsd-cols-many > table{min-width:max(100%,1420px)!important}
+#hdsd-content table.hdsd-table-fixed th,
+#hdsd-content table.hdsd-table-fixed td,
+#hdsd-content .hdsd-table-scroll th,
+#hdsd-content .hdsd-table-scroll td,
+#hdsd-content .medplus-hdsd-table-scroll th,
+#hdsd-content .medplus-hdsd-table-scroll td,
+#hdsd-content .hdsd-table-scroll-force th,
+#hdsd-content .hdsd-table-scroll-force td{
+  white-space:normal!important;
+  overflow-wrap:normal!important;
+  word-wrap:normal!important;
+  word-break:normal!important;
+  line-break:auto!important;
+  hyphens:none!important;
+  vertical-align:top!important;
+  min-width:118px!important;
+  max-width:300px!important;
+  border:1px solid rgba(76,175,80,.36)!important;
+  box-sizing:border-box!important;
+}
+#hdsd-content table.hdsd-table-fixed tr > th:last-child,
+#hdsd-content table.hdsd-table-fixed tr > td:last-child,
+#hdsd-content .hdsd-table-scroll tr > th:last-child,
+#hdsd-content .hdsd-table-scroll tr > td:last-child,
+#hdsd-content .medplus-hdsd-table-scroll tr > th:last-child,
+#hdsd-content .medplus-hdsd-table-scroll tr > td:last-child,
+#hdsd-content .hdsd-table-scroll-force tr > th:last-child,
+#hdsd-content .hdsd-table-scroll-force tr > td:last-child{
+  border-right:1px solid rgba(76,175,80,.36)!important;
+}
+body.dark-mode #hdsd-content .hdsd-table-scroll,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force,
+body.dark-mode #hdsd-content div[style*="overflow-x:auto"],
+body.dark-mode #hdsd-content div[style*="overflow-x: auto"]{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  scrollbar-color:rgba(80,220,180,.55) rgba(80,220,180,.12)!important;
+}
+body.dark-mode #hdsd-content table.hdsd-table-fixed,
+body.dark-mode #hdsd-content .hdsd-table-scroll > table,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll > table,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force > table{
+  border-color:rgba(80,220,180,.36)!important;
+  border-right-color:rgba(80,220,180,.36)!important;
+  box-shadow:none!important;
+}
+body.dark-mode #hdsd-content table.hdsd-table-fixed th,
+body.dark-mode #hdsd-content table.hdsd-table-fixed td,
+body.dark-mode #hdsd-content .hdsd-table-scroll th,
+body.dark-mode #hdsd-content .hdsd-table-scroll td,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll th,
+body.dark-mode #hdsd-content .medplus-hdsd-table-scroll td,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force th,
+body.dark-mode #hdsd-content .hdsd-table-scroll-force td{
+  border-color:rgba(80,220,180,.36)!important;
+}
+/* Ảnh/bảng ảnh Dược thư căn giữa khi xem chuyên luận */
+#medplus-duoc-thu-modal .medplus-duoc-thu-table-image,
+.medplus-duoc-thu-table-image,
+#duoc-modal .duoc-table-image,
+.duoc-table-image{
+  display:block!important;
+  width:auto!important;
+  max-width:100%!important;
+  height:auto!important;
+  margin:10px auto 2px!important;
+}
+/* Không hiện hướng dẫn và nút X trong lớp phóng to ảnh */
+.medplus-hdsd-image-zoom-close,
+.medplus-hdsd-image-zoom-hint,
+.duoc-image-zoom-close,
+.duoc-image-zoom-hint{
+  display:none!important;
+}
+@media(max-width:767px){
+  #hdsd-content table.hdsd-table-fixed th,
+  #hdsd-content table.hdsd-table-fixed td,
+  #hdsd-content .hdsd-table-scroll th,
+  #hdsd-content .hdsd-table-scroll td,
+  #hdsd-content .medplus-hdsd-table-scroll th,
+  #hdsd-content .medplus-hdsd-table-scroll td,
+  #hdsd-content .hdsd-table-scroll-force th,
+  #hdsd-content .hdsd-table-scroll-force td{
+    min-width:104px!important;
+    max-width:220px!important;
+  }
+  #hdsd-content .hdsd-cols-3 > table{min-width:100%!important}
+  #hdsd-content .hdsd-cols-4 > table{min-width:660px!important}
+  #hdsd-content .hdsd-cols-5 > table{min-width:800px!important}
+  #hdsd-content .hdsd-cols-6 > table{min-width:940px!important}
+  #hdsd-content .hdsd-cols-7 > table{min-width:1080px!important}
+  #hdsd-content .hdsd-cols-8 > table{min-width:1220px!important}
+  #hdsd-content .hdsd-cols-many > table{min-width:1360px!important}
+}
+</style>
+
+
+<style id="duoc-hdsd-table-header-center-v10-4-5-36">
+#hdsd-content th,
+#hdsd-content .hdsd-table-scroll th,
+#hdsd-content .medplus-hdsd-table-scroll th,
+#hdsd-content .hdsd-table-scroll-force th{
+  text-align:center!important;
+  vertical-align:middle!important;
+}
+</style>
+
+
+<style id="medplus-duoc-thu-v11-inner-layout-only-style">
+/* v11.0.4: giữ style cũ; chỉ chỉnh bố cục chữ trong nội dung Dược thư */
+#medplus-duoc-thu-modal .medplus-duoc-thu-section > summary,
+#duoc-modal .duoc-section > summary {
+  text-transform: uppercase !important;
+}
+
+#medplus-duoc-thu-modal .medplus-duoc-thu-subsection > b,
+#duoc-modal .duoc-subsection > b {
+  text-transform: none !important;
+}
+
+#medplus-duoc-thu-modal .medplus-duoc-thu-intro .medplus-duoc-thu-text,
+#medplus-duoc-thu-modal .medplus-duoc-thu-intro .medplus-duoc-thu-text *,
+#duoc-modal .duoc-v11-intro .duoc-text,
+#duoc-modal .duoc-v11-intro .duoc-text * {
+  font-weight: 700 !important;
+}
+</style>
+
+
+<style id="duoc-thu-half-life-display-style">
+/* v11.0.60 — display-only half-life rendering.
+   Use one inline-block wrapper for the whole 1/2 group so the slash moves down
+   together with both digits on Safari/iPhone and desktop browsers. JSON stays unchanged. */
+#duoc-modal .duoc-thu-half-life-frac,
+.duoc-text .duoc-thu-half-life-frac,
+.duoc-v11-list .duoc-thu-half-life-frac{
+  display:inline-block!important;
+  font-size:.74em!important;
+  line-height:1!important;
+  vertical-align:baseline!important;
+  position:static!important;
+  bottom:auto!important;
+  transform:translateY(.28em)!important;
+  transform-origin:center!important;
+  white-space:nowrap!important;
+  letter-spacing:normal!important;
+  font-kerning:normal!important;
+  font-family:inherit!important;
+}
+</style>
+
+<style id="medplus-duoc-thu-v11-modal-reading-rhythm-style">
+/* v11.0.19 — Modal xem chuyên luận trên trang tra cứu: giãn đoạn giống modal Dược thư trong tờ HDSD. */
+#duoc-modal .duoc-section-body{
+  padding:10px 16px 10px 20px!important;
+}
+#duoc-modal .duoc-text{
+  margin:0!important;
+  line-height:1.75!important;
+}
+#duoc-modal .duoc-paragraph{
+  font-size:16px!important;
+  line-height:1.75!important;
+  margin:6px 0 11px!important;
+  white-space:normal!important;
+}
+#duoc-modal .duoc-paragraph:last-child{
+  margin-bottom:4px!important;
+}
+#duoc-modal .duoc-subsection{
+  padding:14px 16px!important;
+  line-height:1.75!important;
+}
+#duoc-modal .duoc-subsection > b{
+  margin:0 0 7px!important;
+}
+#duoc-modal .duoc-v11-list{
+  margin:6px 0 11px 1.2em!important;
+  line-height:1.75!important;
+}
+#duoc-modal .duoc-v11-list li{
+  margin:5px 0!important;
+}
+@media(max-width:650px){
+  #duoc-modal .duoc-section-body{padding:10px 12px!important}
+  #duoc-modal .duoc-subsection{padding:12px!important}
+  #duoc-modal .duoc-paragraph{font-size:16px!important;line-height:1.65!important}
+}
+</style>
+
+
+
+<style id="medplus-duoc-thu-v11-modal-backdrop-stability-style">
+/* v11.0.43 — PC modal backdrop stability: avoid intermittent bright flash caused by backdrop-filter repaint while reading. */
+#duoc-modal.duoc-modal{
+  background:rgba(5,15,10,.78)!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  transform:translateZ(0);
+  isolation:isolate;
+}
+#duoc-modal .duoc-modal-box{
+  backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;
+  transform:translateZ(0);
+}
+</style>
+
+
+<style id="medplus-duoc-thu-v11-table-note-style">
+#duoc-modal .duoc-table-note{margin:6px 0 12px;color:var(--color-text,#1f2933);font-weight:700;line-height:1.55;border:0;background:transparent}
+#duoc-modal .duoc-table-figure + .duoc-table-note{margin-top:6px}
+body.dark-mode #duoc-modal .duoc-table-note{color:var(--color-text,#e5e7eb)}
+</style>
+
+<style id="duoc-table-note-inline-v46-style">
+#duoc-modal .duoc-table-figure .duoc-table-note{margin:8px 0 0;padding-top:7px;border-top:1px dashed rgba(31,41,55,.22);color:var(--color-text,#1f2933);background:transparent;font-weight:700;line-height:1.55}
+#duoc-modal .duoc-table-figure .duoc-table-note b{font-weight:700}
+body.dark-mode #duoc-modal .duoc-table-figure .duoc-table-note{color:var(--color-text,#e5e7eb);border-top-color:rgba(229,231,235,.25)}
+</style>
+<style id="medplus-green-brand-motion-style">
+/* MedPlus: closed books with a gentle vertical lift and centered wordmark. */
+.mp-brand-motion{position:relative;display:inline-block;flex-shrink:0;vertical-align:middle;line-height:0;pointer-events:none;overflow:visible}
+.mp-brand-owl{width:80px;height:88px;background:transparent;border:0;border-radius:0;box-shadow:none}
+.header-main .zen-logo.mp-brand-owl-shell,body.dark-mode .header-main .zen-logo.mp-brand-owl-shell{animation:none;line-height:0;flex-shrink:0;background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;overflow:visible!important}
+.header-main .zen-logo.mp-brand-owl-shell::before,.header-main .zen-logo.mp-brand-owl-shell::after,body.dark-mode .header-main .zen-logo.mp-brand-owl-shell::before,body.dark-mode .header-main .zen-logo.mp-brand-owl-shell::after{content:none!important;display:none!important;background:none!important;box-shadow:none!important;border:0!important}
+.header-main .zen-logo .mp-owl-intro-anchor{position:absolute;inset:0;width:100%;height:100%;opacity:0!important;pointer-events:none;filter:none!important}
+.mp-owl-svg{position:absolute;display:block;left:-6%;top:-6%;width:112%;height:112%;overflow:visible}
+.mp-owl-rig,.mp-owl-breath,.mp-owl-head,.mp-owl-wing,.mp-owl-guard,.mp-owl-foot{transform-box:view-box}
+.mp-owl-rig{transform-origin:100px 203px;animation:mpOwlPosture 12.8s ease-in-out infinite}
+.mp-owl-breath{transform-origin:100px 184px;animation:mpOwlBreath 5.8s ease-in-out infinite}
+.mp-owl-wing-left{transform-origin:67px 118px;animation:mpOwlWingLeft 12.8s cubic-bezier(.42,0,.32,1) infinite}
+.mp-owl-guard{transform-origin:131px 120px;animation:mpOwlShieldHold 12.8s cubic-bezier(.42,0,.32,1) infinite}
+.mp-owl-foot-left{transform-origin:81px 173px;animation:mpOwlStepLeft 12.8s ease-in-out infinite}.mp-owl-foot-right{transform-origin:122px 173px;animation:mpOwlStepRight 12.8s ease-in-out infinite}
+.mp-owl-eye-opening{animation:mpOwlBlinkLeft 12.8s linear infinite}.mp-owl-opening-right{animation-name:mpOwlBlinkRight}
+.mp-owl-iris{animation:mpOwlGaze 12.8s ease-in-out infinite}
+.mp-owl-lid-line{opacity:0;animation:mpOwlLidLeft 12.8s linear infinite}.mp-owl-eye-right .mp-owl-lid-line{animation-name:mpOwlLidRight}
+.mp-owl-shield-gloss{animation:mpOwlShieldLight 12.8s ease-in-out infinite}
+.mp-owl-ground{position:absolute;left:24%;top:94%;width:53%;height:5%;border-radius:50%;background:radial-gradient(ellipse,rgba(25,74,39,.16),transparent 70%);animation:mpOwlGround 5.8s ease-in-out infinite}
+.duoc-logo-brand{display:flex;align-items:center;gap:9px;flex:0 0 auto;width:max-content;max-width:100%;height:88px;line-height:1;cursor:default;user-select:none}
+.mp-brand-books{width:88px;height:92px}.mp-book-defs{position:absolute;width:0;height:0;overflow:hidden}
+.mp-book-scene{position:absolute;inset:0;display:block;transform:translateY(1%) rotate(-2deg)}
+.mp-book-layer{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
+.mp-book-top{position:absolute;inset:0;display:block;transform-origin:55% 70%;animation:mpBookLift 7.2s ease-in-out infinite}
+.mp-book-page-block{z-index:1}.mp-book-cover-layer{z-index:2}
+.mp-book-cover-front{opacity:1}
+.mp-book-ground{position:absolute;left:14%;top:83%;width:77%;height:6%;border-radius:50%;background:radial-gradient(ellipse,rgba(12,76,35,.19),transparent 70%);animation:mpBookGround 7.2s ease-in-out infinite}
+.mp-brand-wordmark{display:flex;flex:0 0 auto;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;min-width:0}.mp-brand-name{font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:25px;line-height:1.04;font-weight:800;letter-spacing:-.8px;color:#155039;white-space:nowrap}.mp-brand-name .mp-brand-plus{color:var(--color-accent,var(--green,#2e7d32))}.mp-brand-label{font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:9.5px;font-weight:750;line-height:1.15;letter-spacing:2px;color:#587461;white-space:nowrap}
+body.dark-mode .mp-brand-name{color:#ddf4e5}body.dark-mode .mp-brand-name .mp-brand-plus{color:var(--color-accent,#76cd91)}body.dark-mode .mp-brand-label{color:#a6c7af}
+.duoc-header-main .duoc-header-brand{display:grid;grid-template-columns:max-content 1px max-content;column-gap:18px;align-items:center;flex-wrap:nowrap}
+.duoc-brand-divider{display:block;width:1px;height:58px;background:rgba(46,125,50,.30);align-self:center;pointer-events:none}body.dark-mode .duoc-brand-divider{background:rgba(148,202,159,.36)}
+.duoc-header-main .duoc-header-content{align-items:flex-start;text-align:left;min-width:0}.duoc-header-main .duoc-header-title,.duoc-header-main .duoc-header-subtitle{text-align:left;white-space:normal}
+@keyframes mpOwlBreath{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-.5px) scaleY(1.009)}}
+@keyframes mpOwlPosture{0%,17%,44%,72%,100%{transform:rotate(0)}25%,34%{transform:rotate(-1.4deg)}57%,63%{transform:rotate(1deg)}84%,88%{transform:rotate(-.8deg)}}
+@keyframes mpOwlLook{0%,15%,43%,72%,100%{transform:rotate(0)}24%,33%{transform:rotate(-3deg)}56%,62%{transform:rotate(2deg)}81%,87%{transform:rotate(-1.6deg)}}
+@keyframes mpOwlWingLeft{0%,17%,44%,74%,100%{transform:rotate(0)}25%,29%{transform:rotate(56deg)}32%{transform:rotate(49deg)}35%{transform:rotate(54deg)}40%{transform:rotate(3deg)}83%{transform:rotate(24deg)}89%{transform:rotate(0)}}
+@keyframes mpOwlShieldHold{0%,17%,44%,72%,100%{transform:rotate(0)}25%,31%{transform:rotate(-10deg)}36%{transform:rotate(-6deg)}55%,61%{transform:rotate(6deg)}82%,87%{transform:rotate(-5deg)}}
+@keyframes mpOwlStepLeft{0%,48%,66%,100%{transform:translateY(0) rotate(0)}53%,55%{transform:translateY(-2.4px) rotate(-7deg)}59%{transform:translateY(0) rotate(1deg)}}
+@keyframes mpOwlStepRight{0%,57%,74%,100%{transform:translateY(0) rotate(0)}62%,64%{transform:translateY(-2px) rotate(6deg)}68%{transform:translateY(0) rotate(-1deg)}}
+@keyframes mpOwlBlinkLeft{0%,9.5%,12.2%,45%,48%,100%{ry:16px}10.35%,10.8%,46%,46.4%{ry:.32px}}
+@keyframes mpOwlBlinkRight{0%,9.5%,12.2%,45%,48%,77%,82%,100%{ry:16px}10.4%,10.85%,46%,46.4%,78.2%,79.2%{ry:.32px}}
+@keyframes mpOwlLidLeft{0%,9.7%,11.3%,45.2%,47%,100%{opacity:0}10.3%,10.8%,46%,46.4%{opacity:1}}
+@keyframes mpOwlLidRight{0%,9.7%,11.3%,45.2%,47%,77.5%,80.2%,100%{opacity:0}10.3%,10.8%,46%,46.4%,78.2%,79.2%{opacity:1}}
+@keyframes mpOwlGaze{0%,16%,44%,73%,100%{transform:translateX(0)}24%,34%{transform:translateX(-1px)}53%,64%{transform:translateX(.7px)}82%,87%{transform:translateX(-.6px)}}
+@keyframes mpOwlShieldLight{0%,20%,35%,100%{opacity:0}27%{opacity:.22}32%{opacity:0}}
+@keyframes mpOwlGround{0%,100%{transform:scaleX(.96);opacity:.8}50%{transform:scaleX(1);opacity:1}}
+@keyframes mpBookLift{0%,12%,100%{transform:translateY(0)}42%,58%{transform:translateY(-7%)}}
+@keyframes mpBookGround{0%,12%,100%{opacity:.9;transform:scaleX(.96)}42%,58%{opacity:.6;transform:scaleX(.86)}}
+html[data-medplus-brand-paused="true"] .mp-brand-motion *,body.page-hidden .mp-brand-motion *,body.modal-open .mp-brand-motion *,body.chat-open .mp-brand-motion *,body.is-scrolling .mp-brand-motion *{animation-play-state:paused!important}
+html[data-medplus-brand-static="true"] .mp-brand-motion *,body.perf-mode .mp-brand-motion *{animation:none!important;transition:none!important;will-change:auto!important}
+@media(prefers-reduced-motion:reduce){.mp-brand-motion *{animation:none!important;transition:none!important;will-change:auto!important}}
+@media(max-width:767px){.duoc-header-main .duoc-header-brand{transform:none;width:100%;grid-template-columns:max-content 1px minmax(0,1fr);column-gap:12px;row-gap:0}.duoc-header-main .duoc-header-content{width:100%;flex:none}.duoc-brand-divider{height:64px}.duoc-header-main .duoc-header-title{font-size:15px;line-height:1.22;text-wrap:balance}.duoc-header-main .duoc-header-subtitle{font-size:10.5px;line-height:1.3;text-wrap:balance}}
+@media(max-width:600px){.mp-brand-owl{width:64px;height:70px}.duoc-logo-brand{width:max-content;height:72px;gap:7px}.mp-brand-books{width:70px;height:76px}.mp-brand-name{font-size:20.5px;letter-spacing:-.8px}.mp-brand-label{font-size:8px;letter-spacing:1.8px}}
+@media(max-width:359px){.duoc-logo-brand{width:max-content;gap:5px}.mp-brand-books{width:62px;height:70px}.mp-brand-name{font-size:18px}.mp-brand-label{font-size:7.2px;letter-spacing:1.2px}.duoc-header-main .duoc-header-brand{column-gap:10px}.duoc-header-main .duoc-header-title{font-size:14px}}
+
+
+
+/* Keep DƯỢC THƯ close to MedPlus. */
+.mp-brand-wordmark{gap:2px}
+</style>
+</head>
+<body>
+
+<div class="duoc-page">
+
+  <!-- ═══════ HEADER ═══════ -->
+  <header class="duoc-header-main" aria-label="Trang tra cứu Dược thư Quốc gia Việt Nam">
+    <!-- Logo MedPlus = nút toggle sáng/tối -->
+    <div class="duoc-header-brand">
+      <div class="duoc-logo-brand" role="img" aria-label="MedPlus Dược thư"><span class="mp-brand-motion mp-brand-books" data-brand-rig="books" aria-hidden="true"><svg class="mp-book-defs" width="0" height="0" aria-hidden="true"><defs>
+      <linearGradient id="mp-bk-green" x1=".1" y1="0" x2=".9" y2="1"><stop style="stop-color:var(--color-accent-s,#43a047)"/><stop offset=".5" style="stop-color:var(--color-accent,#2e7d32)"/><stop offset="1" style="stop-color:var(--color-accent-h,#1b5e20)"/></linearGradient>
+      <linearGradient id="mp-bk-edge" x1="0" y1="0" x2="1" y2="1"><stop style="stop-color:var(--color-accent,#2e7d32)"/><stop offset="1" style="stop-color:var(--color-accent-h,#1b5e20)"/></linearGradient>
+      <linearGradient id="mp-bk-paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffef5"/><stop offset=".7" stop-color="#f6f3df"/><stop offset="1" stop-color="#d8dfc7"/></linearGradient>
+    </defs></svg><span class="mp-book-ground"></span><span class="mp-book-scene"><svg class="mp-book-layer mp-book-bottom" viewBox="20 45 160 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M40 135 99 101 163 137 103 173Z" fill="url(#mp-bk-edge)" stroke="#2b6c30" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M43 122 103 156 159 124V135L103 168 43 134Z" fill="url(#mp-bk-paper)"/>
+      <path d="M103 156 159 124V135L103 168Z" fill="#eef0db"/>
+      <g stroke="#a9bba0" stroke-width=".65" opacity=".6" fill="none"><path d="M47 126 103 158 155 128M47 129 103 162 155 131M47 132 103 165 155 134"/></g>
+      <path d="M40 118 99 84 163 120 103 156Z" fill="url(#mp-bk-green)" stroke="#77af65" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M41 120 103 156 162 122" stroke="#a3c58e" stroke-width="1" fill="none" opacity=".6"/>
+      <path d="M41 118 99 85 104 88 46 121Z" fill="url(#mp-bk-edge)"/>
+    </svg><span class="mp-book-top"><svg class="mp-book-layer mp-book-page-block" viewBox="20 45 160 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M42 117 100 84 161 118 102 152Z" fill="url(#mp-bk-edge)" stroke="#367639" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M44 105 102 138 158 106V117L102 149 44 116Z" fill="url(#mp-bk-paper)"/>
+      <path d="M102 138 158 106V117L102 149Z" fill="#f1f2df"/>
+      <g stroke="#a8b99c" stroke-width=".65" opacity=".6" fill="none"><path d="M47 109 102 140 155 110M47 112 102 143 155 113M47 115 102 147 155 116"/></g>
+      <path d="M42 102 100 69 160 103 102 136Z" fill="url(#mp-bk-paper)" stroke="#ccd7bd" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M46 103 102 71" stroke="#9caf8b" stroke-width="2" opacity=".45"/>
+      <path data-book-spine="true" d="M42 102 100 69" stroke="url(#mp-bk-edge)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      <path d="M42 102Q38 108 42 117M100 69Q96 76 100 84" stroke="url(#mp-bk-edge)" stroke-width="2" fill="none"/>
+    </svg><svg class="mp-book-layer mp-book-cover-layer" viewBox="20 45 160 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g class="mp-book-cover" transform="matrix(.6 .34 .58 -.33 42 102)"><g class="mp-book-cover-front"><rect width="100" height="100" rx="3.5" fill="url(#mp-bk-green)" stroke="#83b472" stroke-width="1.25"/><path d="M6 2V98" stroke="#174f25" stroke-width="1.5" opacity=".5"/><path d="M8 3V97" stroke="#c2dfae" stroke-width=".7" opacity=".45"/><rect x="11" y="5" width="84" height="90" rx="2" fill="none" stroke="#daedc3" stroke-opacity=".24" stroke-width=".7"/><path d="M43 30H57V43H70V57H57V70H43V57H30V43H43Z" fill="#f6ffed" transform="rotate(45 50 50)"/><path d="M20 83H76" stroke="#e8f7d6" stroke-width=".8" opacity=".25"/></g></g></svg></span></span></span><span class="mp-brand-wordmark" aria-hidden="true"><span class="mp-brand-name">Med<span class="mp-brand-plus">Plus</span></span><span class="mp-brand-label">DƯỢC THƯ</span></span></div><span class="duoc-brand-divider" aria-hidden="true"></span>
+
+      <!-- Title block -->
+      <div class="duoc-header-content">
+      
+      <h1 class="duoc-header-title"><strong>Dược thư</strong> Quốc gia Việt Nam</h1>
+      <p class="duoc-header-subtitle">Lần xuất bản thứ ba – Năm 2022</p>
+      </div>
+    </div>
+
+    <!-- Right side -->
+    <div class="duoc-header-right">
+    </div>
+  </header>
+
+  <!-- ═══════ SEARCH TOOLBAR ═══════ -->
+  <div class="duoc-search-wrapper" aria-label="Công cụ tra cứu Dược thư">
+    <button class="duoc-abc-toggle" id="duoc-abc-toggle" type="button"
+            aria-expanded="false" aria-controls="duoc-alphabet" title="Lọc theo chữ cái">
+      A-Z
+    </button>
+
+    <div class="duoc-alphabet-shell" id="duoc-alphabet-shell" aria-label="Thanh lọc chuyên luận theo vần">
+      <button class="duoc-alpha-arrow duoc-alpha-arrow-left" id="duoc-alpha-left" type="button" aria-label="Cuộn bảng chữ cái sang trái">‹</button>
+      <div class="duoc-alphabet" id="duoc-alphabet" aria-label="Lọc chuyên luận theo vần"></div>
+      <button class="duoc-alpha-arrow duoc-alpha-arrow-right" id="duoc-alpha-right" type="button" aria-label="Cuộn bảng chữ cái sang phải">›</button>
+    </div>
+
+    <div class="duoc-search-box" role="search">
+      <input id="duoc-q" type="search" autocomplete="off"
+             placeholder="Tìm hoạt chất"
+             aria-label="Tìm chuyên luận Dược thư">
+      <button class="duoc-search-icon-btn" id="duoc-clear" type="button" aria-label="Tìm kiếm" title="Tìm kiếm hướng dẫn">
+        <svg id="duoc-search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <svg id="duoc-clear-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="display:none">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <span class="duoc-count duoc-count-below" id="duoc-count" aria-live="polite">Đang tải...</span>
+
+
+  <!-- ═══════ RESULTS ═══════ -->
+  <main>
+    <div class="duoc-results" id="duoc-results" role="list" aria-label="Danh sách chuyên luận">
+      <div class="duoc-loading">Đang tải dữ liệu tra cứu...</div>
+    </div>
+  </main>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="duoc-footer">
+    <div class="duoc-footer-badge">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M8 1.5L2 5v4c0 3 2.7 5.5 6 6 3.3-.5 6-3 6-6V5L8 1.5z"/>
+        <path d="M5.5 8l1.8 1.8L10.5 6"/>
+      </svg>
+      Xây dựng và phát triển bởi DS.Ngọc Anh
+    </div>
+  </footer>
+</div>
+
+
+<button class="duoc-back-top" id="duoc-back-to-top" type="button" title="Lên đầu trang" aria-label="Lên đầu trang">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</button>
+
+<!-- ═══════ MODAL ═══════ -->
+<div class="duoc-modal" id="duoc-modal" role="dialog" aria-modal="true" aria-label="Chuyên luận Dược thư">
+  <div class="duoc-modal-box" id="duoc-modal-box"></div>
+</div>
+<div class="duoc-modal duoc-brand-modal" id="duoc-brand-modal" role="dialog" aria-modal="true" aria-label="Biệt dược và tờ HDSD liên quan">
+  <div class="duoc-modal-box duoc-brand-modal-box" id="duoc-brand-modal-box"></div>
+</div>
+
+<script>
+/* Auto theme sync — same timing as MedPlus drug lookup */
+(function(){
+  const btn = document.getElementById('duoc-theme-btn');
+  const iconG = document.getElementById('logo-theme-icon');
+  const AUTO_DARK_START_HOUR = 19;
+  const AUTO_LIGHT_START_HOUR = 6;
+  const THEME_OVERRIDE_KEY = 'medplus_theme_override_window';
+  const systemThemeQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  let autoThemeTimer = null;
+  let parentThemeSynced = false;
+
+  const MOON_PATH = '<path d="M11 2.5a8 8 0 1 0 8 9.5A6 6 0 0 1 11 2.5z" fill="white" opacity="0.72"/>';
+  const SUN_PATH  = '<circle cx="9" cy="9" r="4" fill="white" opacity="0.88"/>'
+    + '<line x1="9" y1="1" x2="9" y2="3" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="9" y1="15" x2="9" y2="17" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="1" y1="9" x2="3" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="15" y1="9" x2="17" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="3.2" y1="3.2" x2="4.6" y2="4.6" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="13.4" y1="13.4" x2="14.8" y2="14.8" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="14.8" y1="3.2" x2="13.4" y2="4.6" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>'
+    + '<line x1="4.6" y1="13.4" x2="3.2" y2="14.8" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>';
+
+  function ymd(date) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + d;
+  }
+
+  function isAutoDarkTime(date = new Date()) {
+    const hour = date.getHours();
+    return hour >= AUTO_DARK_START_HOUR || hour < AUTO_LIGHT_START_HOUR;
+  }
+
+  function getThemeWindow(date = new Date()) {
+    const hour = date.getHours();
+    if (hour >= AUTO_DARK_START_HOUR) {
+      return { id: 'night-' + ymd(date), defaultDark: true };
+    }
+    if (hour < AUTO_LIGHT_START_HOUR) {
+      const startDate = new Date(date);
+      startDate.setDate(startDate.getDate() - 1);
+      return { id: 'night-' + ymd(startDate), defaultDark: true };
+    }
+    return { id: 'day-' + ymd(date), defaultDark: !!(systemThemeQuery && systemThemeQuery.matches) };
+  }
+
+  function readThemeOverride(windowId) {
+    try {
+      const raw = localStorage.getItem(THEME_OVERRIDE_KEY);
+      if (!raw) return null;
+      const saved = JSON.parse(raw);
+      if (!saved || saved.windowId !== windowId || (saved.theme !== 'dark' && saved.theme !== 'light')) {
+        localStorage.removeItem(THEME_OVERRIDE_KEY);
+        return null;
+      }
+      return saved.theme;
+    } catch (e) {
+      try { localStorage.removeItem(THEME_OVERRIDE_KEY); } catch (_) {}
+      return null;
+    }
+  }
+
+  function saveThemeOverride(windowId, isDark) {
+    try {
+      localStorage.setItem(THEME_OVERRIDE_KEY, JSON.stringify({
+        windowId: windowId,
+        theme: isDark ? 'dark' : 'light'
+      }));
+    } catch (e) {}
+  }
+
+  function shouldUseDarkMode(date = new Date()) {
+    const win = getThemeWindow(date);
+    const overrideTheme = readThemeOverride(win.id);
+    if (overrideTheme) return overrideTheme === 'dark';
+    return win.defaultDark;
+  }
+
+  function setTheme(isDark) {
+    document.documentElement.classList.toggle('dark-mode', !!isDark);
+    document.body.classList.toggle('dark-mode', !!isDark);
+    if (iconG) iconG.innerHTML = isDark ? SUN_PATH : MOON_PATH;
+    if (btn) {
+      btn.setAttribute('aria-label', isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối');
+      btn.setAttribute('title', isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối');
+    }
+    const meta = document.querySelector('meta[name="theme-color"]:not([media])');
+    if (meta) meta.setAttribute('content', isDark ? '#0a1810' : '#f4f9f6');
+  }
+
+  function notifyParentThemeChange(isDark) {
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({
+          type: 'MEDPLUS_DUOCTHU_THEME_CHANGE',
+          darkMode: !!isDark,
+          source: 'duoc-thu-child'
+        }, '*');
+      }
+    } catch (e) {}
+  }
+
+  function getNextThemeBoundary(date = new Date()) {
+    const nextChange = new Date(date);
+    if (isAutoDarkTime(date)) {
+      nextChange.setHours(AUTO_LIGHT_START_HOUR, 0, 0, 0);
+      if (nextChange <= date) nextChange.setDate(nextChange.getDate() + 1);
+    } else {
+      nextChange.setHours(AUTO_DARK_START_HOUR, 0, 0, 0);
+    }
+    return nextChange;
+  }
+
+  function scheduleAutoTheme() {
+    clearTimeout(autoThemeTimer);
+    const now = new Date();
+    setTheme(shouldUseDarkMode(now));
+    const nextChange = getNextThemeBoundary(now);
+    autoThemeTimer = setTimeout(scheduleAutoTheme, Math.max(1000, nextChange.getTime() - now.getTime()));
+  }
+
+  function syncParentThemeIfEmbedded() {
+    try {
+      const pb = window.parent && window.parent !== window && window.parent.document && window.parent.document.body;
+      if (!pb) return false;
+      setTheme(pb.classList.contains('dark-mode'));
+      new MutationObserver(function(){ setTheme(pb.classList.contains('dark-mode')); })
+        .observe(pb, { attributes: true, attributeFilter: ['class'] });
+      return true;
+    } catch(e) { return false; }
+  }
+
+  window.addEventListener('message', function(event){
+    const data = event && event.data ? event.data : null;
+    if (!data || data.type !== 'MEDPLUS_THEME_SYNC') return;
+    parentThemeSynced = true;
+    clearTimeout(autoThemeTimer);
+    setTheme(!!data.darkMode);
+  });
+
+  function initAutoTheme() {
+    parentThemeSynced = syncParentThemeIfEmbedded();
+    if (parentThemeSynced) return;
+    scheduleAutoTheme();
+    if (systemThemeQuery) {
+      const onSystemThemeChange = function(){ scheduleAutoTheme(); };
+      if (systemThemeQuery.addEventListener) systemThemeQuery.addEventListener('change', onSystemThemeChange);
+      else if (systemThemeQuery.addListener) systemThemeQuery.addListener(onSystemThemeChange);
+    }
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) scheduleAutoTheme(); });
+  }
+
+  function toggleTheme() {
+    const now = new Date();
+    const win = getThemeWindow(now);
+    const nextIsDark = !document.body.classList.contains('dark-mode');
+    saveThemeOverride(win.id, nextIsDark);
+    setTheme(nextIsDark);
+    notifyParentThemeChange(nextIsDark);
+    clearTimeout(autoThemeTimer);
+    if (!parentThemeSynced) {
+      const nextChange = getNextThemeBoundary(now);
+      autoThemeTimer = setTimeout(scheduleAutoTheme, Math.max(1000, nextChange.getTime() - now.getTime()));
+    }
+  }
+
+  initAutoTheme();
+  if (btn) btn.addEventListener('click', toggleTheme);
+})();
+</script>
+
+<script>
+(function(){
+'use strict';
+const INDEX_URL='./duoc-thu-data/index.json?v=11.0.15', DATA_BASE='./duoc-thu-data/', MEDPLUS_JSON_URL='./medplus.json';
+const DUOC_THU_PDF_URL = (window.MEDPLUS_DUOC_THU_PDF_URL || './duoc-thu-data/pages/');
+const PAGE_SIZE=36, LETTERS='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+let indexRecords=[],recordCache=new Map(),filteredResults=[],visibleCount=0,activeLetter='',lastQuery='',appendBusy=false,revealObserver=null,loadObserver=null;
+const q=document.getElementById('duoc-q'),clear=document.getElementById('duoc-clear'),list=document.getElementById('duoc-results'),count=document.getElementById('duoc-count'),modal=document.getElementById('duoc-modal'),modalBox=document.getElementById('duoc-modal-box'),brandModal=document.getElementById('duoc-brand-modal'),brandModalBox=document.getElementById('duoc-brand-modal-box'),abcToggle=document.getElementById('duoc-abc-toggle'),alphabet=document.getElementById('duoc-alphabet'),alphabetShell=document.getElementById('duoc-alphabet-shell'),alphaLeft=document.getElementById('duoc-alpha-left'),alphaRight=document.getElementById('duoc-alpha-right');
+let duocPageScrollY=0;
+function isAnyDuocModalOpen(){return !!((modal&&modal.classList.contains('show'))||(brandModal&&brandModal.classList.contains('show')))}
+function isMobileTouchDuoc_(){
+  try{
+    if(window.matchMedia) return window.matchMedia('(max-width: 1023px) and (pointer: coarse)').matches;
+  }catch(e){}
+  try{
+    return (('ontouchstart' in window)||(navigator&&navigator.maxTouchPoints>0)) && Math.min(screen.width||9999,screen.height||9999)<=1024;
+  }catch(e){ return false; }
+}
+function blockDuocMonographPinch_(e){
+  if(!isMobileTouchDuoc_()||!modal||!modal.classList.contains('show'))return;
+  if((e.touches&&e.touches.length>1)||String(e.type||'').indexOf('gesture')===0)e.preventDefault();
+}
+if(modal&&isMobileTouchDuoc_()){
+  modal.addEventListener('touchmove',blockDuocMonographPinch_,{passive:false,capture:true});
+  modal.addEventListener('gesturestart',blockDuocMonographPinch_,{passive:false,capture:true});
+  modal.addEventListener('gesturechange',blockDuocMonographPinch_,{passive:false,capture:true});
+}
+function currentDuocScrollY(){return window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0}
+function lockDuocPageScroll(){
+  if(document.body.classList.contains('duoc-scroll-locked'))return;
+  duocPageScrollY=currentDuocScrollY();
+  document.documentElement.classList.add('duoc-scroll-locked-root');
+  document.body.classList.add('duoc-scroll-locked');
+  document.body.style.width='100%';
+}
+function unlockDuocPageScroll(){
+  if(!document.body.classList.contains('duoc-scroll-locked'))return;
+  const y=duocPageScrollY||0;
+  document.body.classList.remove('duoc-scroll-locked');
+  document.documentElement.classList.remove('duoc-scroll-locked-root');
+  document.body.style.width='';
+  const now=currentDuocScrollY();
+  if(Math.abs(now-y)>3){window.scrollTo({top:y,left:0,behavior:'auto'});}
+}
+const duocBackToTopBtn=document.getElementById('duoc-back-to-top');
+function updateDuocBackToTop(){
+  if(!duocBackToTopBtn)return;
+  const shouldShow=currentDuocScrollY()>300&&!isAnyDuocModalOpen();
+  duocBackToTopBtn.classList.toggle('visible',shouldShow);
+}
+function scrollDuocToTop(){
+  const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)&&!window.MSStream;
+  window.scrollTo({top:0,left:0,behavior:isIOS?'auto':'smooth'});
+}
+function syncDuocPageScrollLock(){
+  if(isAnyDuocModalOpen())lockDuocPageScroll();else unlockDuocPageScroll();
+  updateDuocBackToTop();
+}
+if(duocBackToTopBtn)duocBackToTopBtn.addEventListener('click',scrollDuocToTop);
+window.addEventListener('scroll',updateDuocBackToTop,{passive:true});
+window.addEventListener('pageshow',updateDuocBackToTop);
+document.addEventListener('DOMContentLoaded',updateDuocBackToTop);
+function asciiDigits(v){const m={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};return String(v||'').replace(/[₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(ch){return m[ch]||ch}).replace(/µ/g,'mc').replace(/μ/g,'mc')}
+function norm(v){return asciiDigits(String(v||'')).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().replace(/&/g,' va ').replace(/[^a-z0-9\s]/g,' ').replace(/\bva\b/g,' va ').replace(/\s+/g,' ').trim()}
+function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function renderDuocHalfLifeHtml(html){
+  return String(html==null?'':html).replace(/(^|[^A-Za-z0-9À-ỹ₀₁₂₃₄₅₆₇₈₉])([Tt])(?:₁|1)\s*[\/⁄]\s*(?:₂|2)(?=$|[^A-Za-z0-9À-ỹ₀₁₂₃₄₅₆₇₈₉])/g,function(_,prefix,t){
+    return prefix+t+'<span class="duoc-thu-half-life-frac" role="presentation">1/2</span>';
+  });
+}
+function escDuocText(v){return renderDuocHalfLifeHtml(esc(v))}
+
+function setAlphabetOpen(open){
+  alphabet.classList.toggle('show', !!open);
+  if(alphabetShell)alphabetShell.classList.toggle('show', !!open);
+  abcToggle.classList.toggle('active', !!open);
+  abcToggle.setAttribute('aria-expanded', String(!!open));
+  setTimeout(updateAlphabetOverflow, 30);
+}
+function updateAlphabetOverflow(){
+  if(!alphabetShell||!alphabet)return;
+  if(!alphabet.classList.contains('show')){
+    alphabetShell.classList.remove('can-left','can-right');
+    return;
+  }
+  const max=Math.max(0, alphabet.scrollWidth-alphabet.clientWidth);
+  const left=alphabet.scrollLeft>2;
+  const right=alphabet.scrollLeft<max-2;
+  alphabetShell.classList.toggle('can-left', left);
+  alphabetShell.classList.toggle('can-right', right);
+}
+
+function fieldScore(field,query,weight){
+  if(!field)return 0;
+  if(field===query)return weight+900000+query.length;
+  if(field.indexOf(query)>=0)return weight+700000+query.length;
+  const words=query.split(' ').filter(function(w){return w.length>=2});
+  if(!words.length)return 0;
+  const tokens=field.split(' ').filter(Boolean);
+  const hitCount=words.filter(function(w){
+    return tokens.some(function(t){
+      return t===w || (w.length>=4&&t.length>=4&&(t.indexOf(w)===0||w.indexOf(t)===0));
+    });
+  }).length;
+  if(hitCount===words.length)return weight+500000+hitCount*100+query.length;
+  return 0;
+}
+const duocSearchMeta_=new WeakMap();
+function prepareDuocSearchMeta_(records){
+  (records||[]).forEach(function(r){
+    if(!r||typeof r!=='object')return;
+    const title=norm(r.title);
+    const aliases=Array.from(new Set((r.search_aliases||r.aliases||[]).map(norm).filter(function(a){return a&&a.length>=2})));
+    duocSearchMeta_.set(r,{title:title,aliases:aliases,initial:title?title.charAt(0).toUpperCase():''});
+  });
+}
+function getDuocSearchMeta_(r){
+  if(!r||typeof r!=='object')return{title:'',aliases:[],initial:''};
+  let meta=duocSearchMeta_.get(r);
+  if(!meta){
+    const title=norm(r.title);
+    meta={title:title,aliases:Array.from(new Set((r.search_aliases||r.aliases||[]).map(norm).filter(function(a){return a&&a.length>=2}))),initial:title?title.charAt(0).toUpperCase():''};
+    duocSearchMeta_.set(r,meta);
+  }
+  return meta;
+}
+function score(r,query){
+  if(!query)return 1;
+  const meta=getDuocSearchMeta_(r);
+  let best=fieldScore(meta.title,query,200000);
+  meta.aliases.forEach(function(alias){best=Math.max(best,fieldScore(alias,query,100000))});
+  return best;
+}
+function initialOf(r){return getDuocSearchMeta_(r).initial}
+function highlight(v,query){const t=esc(v);if(!query)return t;const words=Array.from(new Set(query.split(' ').filter(x=>x.length>=3))).sort((a,b)=>b.length-a.length);if(!words.length)return t;const re=new RegExp('('+words.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','ig');return t.replace(re,'<mark>$1</mark>')}
+function cardDrugTypeFromRecord(rec){
+  const parts=[];
+  if(Array.isArray(rec&&rec.blocks))rec.blocks.slice(0,12).forEach(function(b){if(b&&b.text)parts.push(String(b.text));});
+  const sections=Array.isArray(rec&&rec.sections)?rec.sections:[];
+  sections.slice(0,2).forEach(function(sec){
+    if(sec.content)parts.push(String(sec.content));
+    if(Array.isArray(sec.blocks))sec.blocks.forEach(function(b){if(b&&b.type==='text'&&b.text)parts.push(String(b.text));});
+  });
+  const text=parts.join('\n').replace(/\r/g,'');
+  const m=text.match(/(?:^|\n)\s*Loại\s+thuốc\s*:\s*([^\n]+)/i);
+  if(!m)return 'Chuyên luận thuốc';
+  return m[1].replace(/\s+/g,' ').trim().replace(/[;,\.\s]+$/,'')||'Chuyên luận thuốc';
+}
+function hydrateCardDrugTypes(){
+  list.querySelectorAll('.duoc-card-type[data-duoc-id]').forEach(function(el){
+    if(el.dataset.loaded==='1')return;
+    const id=el.dataset.duocId;
+    el.dataset.loaded='1';
+    getRecord(id).then(function(rec){
+      el.innerHTML='<b>Loại thuốc:</b> '+esc(cardDrugTypeFromRecord(rec));
+    }).catch(function(){
+      el.innerHTML='<b>Loại thuốc:</b> Chuyên luận thuốc';
+    });
+  });
+}
+function cardHtml(r,query){
+  const p=(r.source&&r.source.printed_pages)||{};
+  const page=p.start?('tr. '+p.start+(p.end&&p.end!==p.start?'–'+p.end:'')):'';
+  return '<article class="duoc-card" data-duoc-id="'+esc(r.id)+'" tabindex="0" role="button" aria-label="Xem chuyên luận '+esc(r.title)+'">'
+    +'<div class="img-wrap duoc-book-cover">'
+    +'<span class="duoc-book-emblem">📚</span>'
+    +'<span class="duoc-book-kicker">Dược thư Quốc gia</span>'
+    +'<span class="duoc-book-year">Lần xuất bản 2022</span>'
+    +'</div>'
+    +'<div class="duoc-card-content">'
+    +'<h2 class="p-title">'+highlight(r.title,query)+'</h2>'
+    +'<div class="card-info">'
+    +'<p class="p-info duoc-card-type" data-duoc-id="'+esc(r.id)+'"><b>Loại thuốc:</b> Đang tải...</p>'
+    +'<p class="p-info"><b>Nguồn:</b> '+esc(page||'Dược thư Quốc gia Việt Nam')+'</p>'
+    +'</div>'
+    +'<button type="button" class="duoc-open" data-duoc-id="'+esc(r.id)+'">'
+    +'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h7"/><path d="M11 10l4 2-4 2V10z"/></svg>'
+    +'XEM CHUYÊN LUẬN'
+    +'</button>'
+    +'</div>'
+    +'</article>';
+}
+function installRevealObserver(){if(revealObserver)revealObserver.disconnect();revealObserver=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');revealObserver.unobserve(e.target)}})},{root:null,rootMargin:'0px 0px -8% 0px',threshold:.02});list.querySelectorAll('.duoc-card:not(.is-visible)').forEach(function(card){revealObserver.observe(card)})}
+function installLoadObserver(){if(loadObserver)loadObserver.disconnect();const sentinel=list.querySelector('.duoc-sentinel');if(!sentinel)return;loadObserver=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)appendNextPage()})},{root:null,rootMargin:'420px 0px',threshold:0});loadObserver.observe(sentinel)}
+function updateProgress(){const p=list.querySelector('.duoc-progress');if(p)p.textContent=visibleCount<filteredResults.length?('Đã hiển thị '+visibleCount+'/'+filteredResults.length+' chuyên luận · Cuộn xuống để tải thêm'):'Đã hiển thị đủ '+filteredResults.length+' chuyên luận'}
+function appendNextPage(){if(appendBusy||visibleCount>=filteredResults.length)return;appendBusy=true;const next=filteredResults.slice(visibleCount,visibleCount+PAGE_SIZE);const sentinel=list.querySelector('.duoc-sentinel');if(sentinel)sentinel.remove();const progress=list.querySelector('.duoc-progress');if(progress)progress.remove();const holder=document.createElement('div');holder.innerHTML=next.map(function(r){return cardHtml(r,lastQuery)}).join('');while(holder.firstElementChild)list.appendChild(holder.firstElementChild);visibleCount+=next.length;const meta=document.createElement('div');meta.className='duoc-progress';list.appendChild(meta);const nextSentinel=document.createElement('div');nextSentinel.className='duoc-sentinel';list.appendChild(nextSentinel);updateProgress();installRevealObserver();installLoadObserver();hydrateCardDrugTypes();appendBusy=false}
+function renderResults(){if(!filteredResults.length){list.innerHTML='<div class="duoc-empty">Không tìm thấy chuyên luận phù hợp. Hãy thử tên tiếng Anh, tiếng Việt hoặc một tên đồng nghĩa của hoạt chất.</div>';return}visibleCount=0;list.innerHTML='';appendNextPage()}
+function runSearch(){const query=norm(q.value);lastQuery=query;var _sb=document.getElementById('duoc-search-svg'),_cb=document.getElementById('duoc-clear-svg');if(_sb&&_cb){_sb.style.display=query?'none':'';_cb.style.display=query?'':'none';}const found=indexRecords.map(function(r){return{r:r,s:score(r,query)}}).filter(function(x){return x.s>0&&(!activeLetter||initialOf(x.r)===activeLetter)}).sort(function(a,b){return b.s-a.s||String(a.r.title).localeCompare(String(b.r.title),'vi')}).map(function(x){return x.r});filteredResults=found;const label=activeLetter?(' · Vần '+activeLetter):'';count.textContent=found.length+' chuyên luận'+label;renderResults()}
+function drawAlphabet(){alphabet.innerHTML=LETTERS.map(function(l){return '<button class="duoc-letter" type="button" data-letter="'+l+'">'+l+'</button>'}).join('');alphabet.addEventListener('click',function(e){const b=e.target.closest('[data-letter]');if(!b)return;const letter=b.dataset.letter||'';if(activeLetter===letter){activeLetter='';b.classList.remove('active');setAlphabetOpen(false);}else{activeLetter=letter;alphabet.querySelectorAll('.duoc-letter').forEach(function(x){x.classList.remove('active')});b.classList.add('active');setAlphabetOpen(true);}runSearch();updateAlphabetOverflow();})}
+function firstAlphabetic(v){const m=String(v||'').match(/[A-Za-zÀ-ỹ]/u);return m?m[0]:''}
+function isTableFootnote(v){return /^(?:[a-z]\.|\(\*+\)|\[\*+\])\s*/iu.test(String(v||'').trim())}
+function endsSentence(v){let t=String(v||'').trim();while(t&&/[\"'"'»\)\]]/.test(t.charAt(t.length-1)))t=t.slice(0,-1).trim();return/[.!?…]$/.test(t)}
+function splitParagraphs(v){
+  let text=String(v==null?'':v).replace(/\r/g,'').replace(/[ \t]+\n/g,'\n').replace(/\n[ \t]+/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  if(!text)return[];
+  const raw=text.split(/\n{2,}/).map(function(x){return x.replace(/\s*\n\s*/g,' ').replace(/\s{2,}/g,' ').trim()}).filter(Boolean);
+  const out=[];
+  raw.forEach(function(block){
+    const first=firstAlphabetic(block);
+    const lower=!!first&&first===first.toLocaleLowerCase('vi-VN')&&first!==first.toLocaleUpperCase('vi-VN');
+    const prev=out.length?out[out.length-1]:'';
+    if(prev&&lower&&!isTableFootnote(block)&&!endsSentence(prev)){out[out.length-1]=prev+' '+block;return}
+    out.push(block);
+  });
+  return out
+}
+function renderText(v){return splitParagraphs(v).map(function(p){return '<p class="duoc-paragraph">'+escDuocText(p)+'</p>'}).join('')}
+async function getRecord(id){if(recordCache.has(id))return recordCache.get(id);const res=await fetch(DATA_BASE+encodeURIComponent(id)+'.json',{cache:'force-cache'});if(!res.ok)throw new Error('Không tải được chuyên luận');const rec=await res.json();recordCache.set(id,rec);return rec}
+function findTable(rec,id){return(rec.tables||[]).find(function(t){return t&&t.id===id})||null}
+function printedPage(rec,t){const pdf=(rec.source||{}).pdf_pages||{},printed=(rec.source||{}).printed_pages||{},n=Number(t&&t.source_pdf_page);return Number.isFinite(n)&&Number.isFinite(Number(pdf.start))&&Number.isFinite(Number(printed.start))?Number(printed.start)+(n-Number(pdf.start)):(n||'')}
+function assetUrl(path){const raw=String(path||'').replace(/\\/g,'/').replace(/^\.\//,'');try{return new URL(raw,document.baseURI).href}catch(e){return encodeURI(raw)}}
+function renderTableNoteInline(text){const value=String(text||'').trim();return value?'<div class="duoc-table-note"><b>'+escDuocText(value)+'</b></div>':''}
+function isDuocV11TableNoteBlock(b){b=b||{};const type=b.type||'',text=String(b.text||'').trim();return type==='table_note'||(type==='subheading'&&/^\s*[*†‡§#]+\s+/.test(text))}
+function renderTable(rec,t,notes){if(!t||!t.image_path)return '';const src=assetUrl(t.image_path),noteHtml=(notes||[]).map(function(n){const b=duocV11ResolveBlock(rec,n)||n||{};return renderTableNoteInline(b.text||n&&n.text||n||'')}).join('');return '<figure class="duoc-table-figure" data-duoc-table-id="'+esc(t.id||'')+'"><figcaption><b>Bảng gốc từ Dược thư</b>'+(printedPage(rec,t)?' - tr. '+esc(printedPage(rec,t)):'')+'</figcaption><img class="duoc-table-image" loading="lazy" decoding="async" alt="Bảng gốc từ Dược thư" src="'+esc(src)+'" onerror="var f=this.closest(\'figure\');if(f)f.classList.add(\'duoc-table-image-error\');this.remove();">'+noteHtml+'<div class="duoc-table-image-error-text">Không tải được ảnh bảng. Hãy kiểm tra thư mục duoc-thu-assets.</div></figure>'}
+function renderDuocV11BlocksWithTableNotes(rec,blocks){const arr=Array.isArray(blocks)?blocks:[];let html='';for(let i=0;i<arr.length;i++){const raw=arr[i],b=duocV11ResolveBlock(rec,raw)||raw;if(!b)continue;if((b.type||'paragraph')==='table'){const notes=[];let j=i+1;while(j<arr.length){const nb=duocV11ResolveBlock(rec,arr[j])||arr[j];if(!isDuocV11TableNoteBlock(nb))break;notes.push(nb);j++}html+=renderTable(rec,findTable(rec,b.table_id)||{id:b.table_id||b.id,image_path:b.image_path||b.image,image:b.image||b.image_path,source_pdf_page:b.page,printed_page:b.printed_page,bbox:b.bbox},notes);i=j-1;continue}html+=duocV11RenderBlock(rec,b)}return html}
+
+function duocV11BlockMap(rec){if(!rec.__v11BlockMap){rec.__v11BlockMap={};(rec.blocks||[]).forEach(function(b){if(b&&b.id)rec.__v11BlockMap[b.id]=b;});}return rec.__v11BlockMap}
+function duocV11ResolveBlock(rec,b){if(!b)return null;if(typeof b==='string')return duocV11BlockMap(rec)[b]||null;if(b.block_id)return duocV11BlockMap(rec)[b.block_id]||b;return b}
+function duocV11IntroBlocks(rec){const out=[];const blocks=Array.isArray(rec.blocks)?rec.blocks:[];for(let i=0;i<blocks.length;i++){const b=blocks[i];if(!b)continue;if(i>0&&b.type==='heading'&&Number(b.level||2)<=2)break;out.push(b)}return out}
+function duocV11RenderBlock(rec,b){b=duocV11ResolveBlock(rec,b);if(!b)return '';const type=b.type||'paragraph';if(type==='table'){return renderTable(rec,{id:b.table_id||b.id,image_path:b.image_path||b.image,image:b.image||b.image_path,source_pdf_page:b.page,printed_page:b.printed_page,bbox:b.bbox})}if(type==='figure'){const src=assetUrl(b.image_path||b.image||'');return src?'<figure class="duoc-table-figure"><figcaption><b>Hình gốc từ Dược thư</b></figcaption><img class="duoc-table-image" loading="lazy" decoding="async" alt="Hình gốc từ Dược thư" src="'+esc(src)+'"></figure>':''}if(type==='list'){const items=Array.isArray(b.items)?b.items:String(b.text||'').split(/\n+/);return '<ul class="duoc-v11-list">'+items.filter(Boolean).map(function(x){return '<li>'+escDuocText(x)+'</li>'}).join('')+'</ul>'}if(type==='table_note'||(type==='subheading'&&/^\s*[*†‡§#]+\s+/.test(String(b.text||'')))){return '<div class="duoc-table-note"><b>'+escDuocText(String(b.text||''))+'</b></div>'}if(type==='subheading'){return '<div class="duoc-subsection"><b>'+escDuocText(String(b.text||''))+'</b></div>'}if(type==='note'){return '<div class="duoc-text duoc-note"><p class="duoc-paragraph">'+escDuocText(b.text||'')+'</p></div>'}if(type==='heading'){return ''}return '<div class="duoc-text">'+renderText(b.text||'')+'</div>'}
+function renderNode(rec,node){if(!node)return '';const blocks=Array.isArray(node.blocks)&&node.blocks.length?node.blocks:(String(node.content||'').trim()?[{type:'text',text:String(node.content||'')}]:[]);return renderDuocV11BlocksWithTableNotes(rec,blocks)}
+function duocV11LegacySectionMap(rec){const map={};(rec.sections||[]).forEach(function(sec){const k=norm(sec&&sec.title||'');if(k&&!map[k])map[k]=sec.id||''});return map}
+function isDuocV11ParentheticalNameHeading(b){return !!b&&(b.type||'paragraph')==='heading'&&/^\s*\([^)]{2,}\)\s*$/.test(String(b.text||''))}
+function getDuocV11HeaderTitle(rec){const blocks=Array.isArray(rec&&rec.blocks)?rec.blocks:[],base=String((rec&&rec.title)||(blocks[0]&&blocks[0].text)||'').trim(),second=isDuocV11ParentheticalNameHeading(blocks[1])?String(blocks[1].text||'').trim():'';if(base&&second&&norm(base).indexOf(norm(second.replace(/[()]/g,'')))<0)return base+' '+second;return base||String(rec&&rec.id||'Chuyên luận Dược thư')}
+function makeDuocV11DosageSectionFromInline(b,legacy){const raw=String(b&&b.text||'');if(!/^\s*Dạng thuốc và hàm lượng\b/i.test(raw))return null;const rest=raw.replace(/^\s*Dạng thuốc và hàm lượng\s*/i,'').trim(),cloned=Object.assign({},b);cloned.text=rest||raw;return{title:'Dạng thuốc và hàm lượng',id:b&&b.id?String(b.id)+'-section':'',legacy_id:legacy[norm('Dạng thuốc và hàm lượng')]||'',blocks:[cloned],block_ids:b&&b.id?[b.id]:[]}}
+function buildDuocV11DisplaySections(rec){const blocks=Array.isArray(rec.blocks)?rec.blocks:[],legacy=duocV11LegacySectionMap(rec),intro=[],sections=[];let current=null,seenTitle=false,skippedSecondName=false;blocks.forEach(function(b,order){if(!b)return;const type=b.type||'paragraph',level=Number(b.level||2);if(type==='heading'&&level===1&&!seenTitle){seenTitle=true;return}if(seenTitle&&!skippedSecondName&&order===1&&isDuocV11ParentheticalNameHeading(b)){skippedSecondName=true;return}const inlineDosage=type!=='heading'?makeDuocV11DosageSectionFromInline(b,legacy):null;if(inlineDosage&&(!current||norm(current.title||'')!=='dang thuoc va ham luong')){current=inlineDosage;sections.push(current);return}if(type==='heading'&&level<=2){current={title:String(b.text||'Mục'),id:b.id||'',legacy_id:legacy[norm(b.text||'')]||'',blocks:[],block_ids:[]};if(b.id)current.block_ids.push(b.id);sections.push(current);return}if(current){current.blocks.push(b);if(b.id)current.block_ids.push(b.id)}else intro.push(b)});return{intro:intro,sections:sections}}
+function renderDuocV11Intro(rec,blocks){if(!blocks||!blocks.length)return '';return '<div class="duoc-section-body duoc-v11-intro">'+renderDuocV11BlocksWithTableNotes(rec,blocks)+'</div>'}
+function renderDuocV11Section(rec,sec){return '<details class="duoc-section"><summary>'+esc(sec.title||'Mục')+'</summary><div class="duoc-section-body">'+renderDuocV11BlocksWithTableNotes(rec,sec.blocks||[])+'</div></details>'}
+
+let medplusDrugPromise=null, lastBrandMatches=[], lastBrandContext=null;
+function uniqueText(arr){const seen=new Set();return (arr||[]).map(function(x){return String(x||'').trim()}).filter(function(x){const k=norm(x);if(!k||seen.has(k))return false;seen.add(k);return true})}
+function expandAliasVariants(value){
+  const base=norm(value); if(!base)return[];
+  const out=new Set([base]);
+  const pairs=[['hydroclorid','hydrochloride'],['clorid','chloride'],['sulfat','sulfate'],['sulfat','sulphate'],['natri','sodium'],['kali','potassium'],['calci','calcium'],['magnesi','magnesium'],['tartrat','tartrate'],['phosphat','phosphate'],['acetat','acetate'],['citrat','citrate'],['clavulanat','clavulanate'],['acid clavulanic','clavulanic acid'],['ampicilin','ampicillin'],['amoxicilin','amoxicillin'],['cefalexin','cephalexin'],['pyridoxin','pyridoxine'],['thiamin','thiamine']];
+  Array.from(out).forEach(function(s){pairs.forEach(function(p){if(s.indexOf(p[0])>=0)out.add(s.replaceAll(p[0],p[1]));if(s.indexOf(p[1])>=0)out.add(s.replaceAll(p[1],p[0]));});});
+  const s=base;
+  if(/\b(epinephrin|epinephrine|adrenalin|adrenaline)\b/.test(s)){['epinephrin','epinephrine','adrenalin','adrenaline'].forEach(function(x){out.add(x)});}
+  if(/\b(norepinephrin|norepinephrine|noradrenalin|noradrenaline|nor adrenalin|nor adrenaline)\b/.test(s)){['norepinephrin','norepinephrine','noradrenalin','noradrenaline','nor adrenalin','nor adrenaline'].forEach(function(x){out.add(x)});}
+  if(/\b(vitamin b1|b1|thiamin|thiamine)\b/.test(s)){['vitamin b1','b1','thiamin','thiamine','thiamin mononitrat','thiamine hydrochloride','thiamin hydroclorid'].forEach(function(x){out.add(norm(x))});}
+  if(/\b(vitamin b6|b6|pyridoxin|pyridoxine)\b/.test(s)){['vitamin b6','b6','pyridoxin','pyridoxine','pyridoxin hydroclorid','pyridoxine hydrochloride','pyridoxin hcl'].forEach(function(x){out.add(norm(x))});}
+  if(/\b(vitamin b12|b12|cyanocobalamin|hydroxocobalamin|mecobalamin|methylcobalamin)\b/.test(s)){['vitamin b12','b12','cyanocobalamin','hydroxocobalamin','mecobalamin','methylcobalamin'].forEach(function(x){out.add(norm(x))});}
+  if(/\b(kali clavulanat|potassium clavulanate|clavulanate potassium|clavulanic acid|acid clavulanic)\b/.test(s)){['kali clavulanat','potassium clavulanate','clavulanate potassium','clavulanic acid','acid clavulanic','clavulanat kali'].forEach(function(x){out.add(norm(x))});}
+  // Salt/base relaxation for sufficiently specific active names.
+  Array.from(out).forEach(function(x){
+    const relaxed=x.replace(/\b(hydroclorid|hydrochloride|hcl|sulfat|sulfate|sulphate|tartrat|tartrate|phosphat|phosphate|acetat|acetate|dihydrat|trihydrat)\b/g,'').replace(/\s+/g,' ').trim();
+    if(relaxed.length>=7 && !/^(natri|sodium|kali|potassium|calci|calcium|magnesi|magnesium)$/.test(relaxed))out.add(relaxed);
+  });
+  return Array.from(out).filter(function(x){return x && x.length>=2});
+}
+function getIndexRecordForId(id){return indexRecords.find(function(r){return r&&r.id===id})||null}
+function getHDSDMatchMetaForRecord(rec){const idx=getIndexRecordForId(rec&&rec.id);return (rec&&rec.hdsd_match)||(idx&&idx.hdsd_match)||null}
+function textHasAny(text,patterns){return patterns.some(function(p){return p.test(text)})}
+function isOphthalmicDrugText(text){return textHasAny(text,[/\b(nhan khoa|nho mat|thuoc nho mat|mat|ophthalmic|eye drop|eyedrop)\b/])}
+function isInjectableSystemicText(text){return textHasAny(text,[/\b(tiem|truyen|injection|injectable|iv|im)\b/])}
+function isRespiratoryDrugText(text){return textHasAny(text,[/\b(ho hap|hen|phe quan|khi dung|xong khi dung|dung cho khi dung|hit|xit|phun mu|nebul|inhal|asthma|bronch)\b/])}
+function isObstetricDrugText(text){return textHasAny(text,[/\b(san khoa|de non|chong co tu cung|giam co tu cung|tocolytic|uterine|obstetric|thai)\b/])}
+function isIntrauterineDrugText(text){return textHasAny(text,[/\b(dung cu tu cung|tu cung|vong|dat tu cung|iud|intrauterine|mirena)\b/])}
+function isOralDrugText(text){return textHasAny(text,[/\b(uong|vien|vien nen|vien nang|tablet|capsule|oral)\b/])}
+function isTopicalDrugText(text){return textHasAny(text,[/\b(thuoc boi|boi|kem|gel|cream|ointment|da lieu|ngoai da|topical)\b/])}
+function drugScopeMatchesRecord(drug,rec){
+  const meta=getHDSDMatchMetaForRecord(rec); if(!meta||!meta.scope)return true;
+  const text=norm([drug&&drug.active,drug&&drug.brand,drug&&drug.form,drug&&drug.group,drug&&drug.indication,drug&&drug.usage].filter(Boolean).join(' '));
+  const group=String(meta.group||''), scope=String(meta.scope||'');
+  if(group==='atropin'){
+    if(scope==='ophthalmic')return isOphthalmicDrugText(text) && !isInjectableSystemicText(text);
+    if(scope==='systemic')return !isOphthalmicDrugText(text) || isInjectableSystemicText(text);
+  }
+  if(group==='salbutamol'){
+    if(scope==='obstetric')return isObstetricDrugText(text);
+    if(scope==='respiratory')return !isObstetricDrugText(text) && (isRespiratoryDrugText(text)||/\b(siro|dung dich uong|uong|oral)\b/.test(text));
+  }
+  if(group==='levonorgestrel'){
+    if(scope==='intrauterine')return isIntrauterineDrugText(text);
+    if(scope==='oral')return !isIntrauterineDrugText(text) && (isOralDrugText(text)||!textHasAny(text,[/\b(iud|intrauterine|tu cung|vong)\b/]));
+  }
+  if(group==='tretinoin'){
+    if(scope==='topical')return isTopicalDrugText(text);
+    if(scope==='oral')return !isTopicalDrugText(text) && (isOralDrugText(text)||!textHasAny(text,[/\b(boi|kem|gel|cream|topical|ngoai da)\b/]));
+  }
+  return true;
+}
+function getAliasCandidatesForRecord(rec){
+  const idx=getIndexRecordForId(rec&&rec.id);
+  let raw=[];
+  [rec,idx].forEach(function(r){if(!r)return;raw.push(r.id,r.title);raw=raw.concat(r.aliases||[],r.search_aliases||[]);});
+  // Read short name-like content from first section when available.
+  (rec.sections||[]).slice(0,2).forEach(function(sec){
+    if(sec&&sec.title)raw.push(sec.title);
+    const blocks=(sec&&sec.blocks)||[];
+    blocks.slice(0,3).forEach(function(b){
+      const t=String((b&&b.text)||'').split(/\n/).slice(0,4).join(' ');
+      if(t.length<260)raw.push(t);
+    });
+  });
+  let expanded=[]; uniqueText(raw).forEach(function(x){expanded=expanded.concat(expandAliasVariants(x));});
+  return Array.from(new Set(expanded)).filter(function(a){return a && a.length>=2 && !/^(duoc thu|quoc gia|thong tin dau chuyen luan|ten chung quoc te|loai thuoc)$/.test(a)}).sort(function(a,b){return b.length-a.length});
+}
+function containsAlias(haystack,alias){
+  if(!haystack||!alias)return false;
+  if(alias.length<=2){return (' '+haystack+' ').indexOf(' '+alias+' ')>=0;}
+  return haystack===alias || (' '+haystack+' ').indexOf(' '+alias+' ')>=0 || haystack.startsWith(alias+' ') || haystack.endsWith(' '+alias);
+}
+function comboPartsForRecord(rec){
+  const id=String((rec&&rec.id)||'');
+  const comboAllow={
+    'amoxicilin-va-kali-clavulanat':1,
+    'ampicilin-va-sulbactam':1,
+    'artemether-va-lumefantrin':1,
+    'ciclopirox-va-ciclopirox-olamin':1,
+    'imipenem-va-cilastatin':1,
+    'lopinavir-va-ritonavir':1,
+    'ticarcilin-va-acid-clavulanic':1
+  };
+  if(!comboAllow[id])return[];
+  const t=norm((rec&&rec.title)||'');
+  if(t.indexOf(' va ')<0)return[];
+  const parts=t.replace(/\([^)]*\)/g,' ').split(/\s+va\s+/).map(function(x){return x.trim()}).filter(function(x){return x.length>=4&&!/^(cac thuoc tuong tu|thuoc tuong tu|dien giai|huyet thanh|pamoat)$/.test(x)});
+  return parts.length>=2&&parts.length<=5?parts:[];
+}
+
+function partMatches(text,part){return expandAliasVariants(part).some(function(a){return containsAlias(text,a)});}
+function isDrugRelatedToRecord(drug,rec){
+  if(!drug||!rec)return false;
+  const active=norm(drug.active||''), form=norm(drug.form||''), usage=norm(drug.usage||'');
+  const recId=String(rec.id||'');
+  // v11.0.56: chuyên luận Dược thư được nối theo hoạt chất/thành phần, không theo tên biệt dược.
+  // Tên biệt dược như "Velfovin Oral" không được tạo match vì chữ "oral" chỉ là mô tả/route.
+  const activeText=[active,form,usage].join(' ');
+  if(!activeText.trim())return false;
+  if(!drugScopeMatchesRecord(drug,rec))return false;
+  if(recId==='epinephrin' && /\b(nor\s*adrenalin|nor\s*adrenaline|noradrenalin|noradrenaline|norepinephrin|norepinephrine)\b/.test(activeText))return false;
+  const parts=comboPartsForRecord(rec);
+  if(parts.length){return parts.every(function(p){return partMatches(activeText,p)});}
+  const aliases=getAliasCandidatesForRecord(rec);
+  return aliases.some(function(a){return containsAlias(activeText,a)});
+}
+
+function getSharedMedplusDrugsFromParent_(){
+  try{
+    if(window.parent&&window.parent!==window&&typeof window.parent.medplusGetSharedDrugData==='function'){
+      const shared=window.parent.medplusGetSharedDrugData();
+      if(Array.isArray(shared)&&shared.length)return shared;
+    }
+  }catch(e){}
+  return null;
+}
+function loadMedplusDrugs(){
+  const shared=getSharedMedplusDrugsFromParent_();
+  if(shared)return Promise.resolve(shared);
+  if(medplusDrugPromise)return medplusDrugPromise;
+  medplusDrugPromise=fetch(MEDPLUS_JSON_URL,{cache:'force-cache'}).then(function(res){if(!res.ok)throw new Error('MEDPLUS_JSON');return res.json();}).then(function(data){return Array.isArray(data)?data:[];}).catch(function(){return[];});
+  return medplusDrugPromise;
+}
+function summarizeDrug(d){return [d.active,d.strength,d.form].filter(Boolean).join(' · ')}
+function renderDrugRows(drugs){
+  return drugs.map(function(d,i){return '<button type="button" class="duoc-brand-card" data-duoc-hdsd-index="'+i+'">'
+    + (d.image?'<img class="duoc-brand-thumb" src="'+esc(d.image)+'" alt="" loading="lazy">':'<span class="duoc-brand-thumb" aria-hidden="true">💊</span>')
+    + '<span class="duoc-brand-meta"><span class="duoc-brand-title">'+esc(d.brand||'Biệt dược')+'</span><span class="duoc-brand-desc">'+esc(summarizeDrug(d)||'Tờ hướng dẫn sử dụng liên quan')+'</span></span>'
+    + '</button>';}).join('')
+}
+async function findRelatedBrandsForRecord(rec){
+  const drugs=await loadMedplusDrugs();
+  const found=drugs.filter(function(d){return isDrugRelatedToRecord(d,rec)});
+  const seen=new Set();
+  return found.filter(function(d){const k=norm((d.brand||'')+'|'+(d.link||'')+'|'+(d.active||''));if(seen.has(k))return false;seen.add(k);return true;}).sort(function(a,b){return String(a.brand||'').localeCompare(String(b.brand||''),'vi')});
+}
+async function updateBrandButtonForRecord(rec){
+  const btn=modalBox.querySelector('[data-duoc-brand-record]'); if(!btn)return;
+  const matches=await findRelatedBrandsForRecord(rec); if(!modal.classList.contains('show'))return;
+  btn.disabled=false; btn.dataset.duocBrandCount=String(matches.length);
+  const countEl=btn.querySelector('.duoc-brand-count'); if(countEl)countEl.textContent=String(matches.length);
+  if(!matches.length){btn.title='Không tìm thấy biệt dược/HDSD liên quan';}
+}
+async function openRelatedBrandChooser(recordId){
+  const rec=await getRecord(recordId);
+  lastBrandContext=rec;
+  brandModalBox.classList.remove('duoc-hdsd-modal-box');
+  brandModalBox.innerHTML='<button type="button" class="duoc-close" aria-label="Đóng">×</button><div class="duoc-loading">Đang tìm biệt dược liên quan...</div>';
+  brandModal.classList.add('show');
+  syncDuocPageScrollLock();
+  brandModalBox.querySelector('.duoc-close').addEventListener('click',closeBrandModal);
+  const matches=await findRelatedBrandsForRecord(rec);
+  lastBrandMatches=matches;
+  if(!matches.length){
+    brandModalBox.innerHTML='<button type="button" class="duoc-close" aria-label="Đóng">×</button><h2 class="duoc-brand-panel-title">Biệt dược liên quan</h2><div class="duoc-empty-inline">Không tìm thấy biệt dược/HDSD liên quan</div>';
+    brandModalBox.querySelector('.duoc-close').addEventListener('click',closeBrandModal); return;
+  }
+  brandModalBox.innerHTML='<button type="button" class="duoc-close" aria-label="Đóng">×</button><h2 class="duoc-brand-panel-title">Biệt dược liên quan</h2><p class="duoc-brand-panel-sub">'+esc(rec.title||'Chuyên luận')+' · '+matches.length+' tờ HDSD phù hợp</p><div class="duoc-brand-grid">'+renderDrugRows(matches)+'</div>';
+  brandModalBox.querySelector('.duoc-close').addEventListener('click',closeBrandModal);
+}
+function closeBrandModal(){brandModal.classList.remove('show');brandModalBox.innerHTML='';brandModalBox.classList.remove('duoc-hdsd-modal-box');lastBrandMatches=[];syncDuocPageScrollLock();}
+function renderFieldSection(title,value){if(!String(value||'').trim())return'';return '<details><summary><span>'+esc(title)+'</span></summary><div class="content">'+renderText(String(value||''))+'</div></details>'}
+function extractPageId(url){
+  if(!url)return null;
+  let clean=String(url).split('?')[0].split('#')[0].replace(/\/+$/,'');
+  const m=clean.match(/[a-f0-9]{32}$/i); if(m)return m[0];
+  const fallback=clean.replace(/-/g,'').slice(-32);
+  return /^[a-f0-9]{32}$/i.test(fallback)?fallback:null;
+}
+function findDriveLink(blocks){
+  for(const block of (blocks||[])){
+    const type=block.type,b=block[type]||{};
+    if(b.url&&String(b.url).includes('drive.google.com'))return b.url;
+    for(const r of (b.rich_text||[])){
+      if(r.href&&String(r.href).includes('drive.google.com'))return r.href;
+      if(r.plain_text&&String(r.plain_text).trim().startsWith('http')&&String(r.plain_text).includes('drive.google.com'))return String(r.plain_text).trim();
+    }
+    if(b.external&&b.external.url&&String(b.external.url).includes('drive.google.com'))return b.external.url;
+    if(block._children){const found=findDriveLink(block._children);if(found)return found;}
+  }
+  return null;
+}
+function hdsdEscapeText_(str){return String(str||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;').replace(/\n/g,'<br>')}
+function hdsdRichTextPlain_(r){if(!r)return'';if(r.type==='equation'&&r.equation&&typeof r.equation.expression==='string')return r.equation.expression;return r.plain_text||(r.text&&r.text.content)||''}
+function hdsdRenderSimpleMath_(escapedText){
+  const input=String(escapedText||''), tokenPattern='[^\\s{}<>]{1,32}';
+  function cleanToken_(token){return String(token||'').replace(/<br\s*\/?\s*>/gi,'')}
+  return input.replace(new RegExp('\\\\?\\^\\{([^}]{1,80})\\}','g'),function(_,exp){exp=cleanToken_(exp);return exp?'<sup>'+exp+'</sup>':''})
+    .replace(new RegExp('\\\\?_\\{([^}]{1,80})\\}','g'),function(_,sub){sub=cleanToken_(sub);return sub?'<sub>'+sub+'</sub>':''})
+    .replace(new RegExp('\\\\?\\^('+tokenPattern+')','g'),function(_,exp){exp=cleanToken_(exp);return exp?'<sup>'+exp+'</sup>':''})
+    .replace(new RegExp('\\\\?_('+tokenPattern+')','g'),function(_,sub){sub=cleanToken_(sub);return sub?'<sub>'+sub+'</sub>':''});
+}
+function rt(arr){return(arr||[]).map(function(r){let t=hdsdRenderSimpleMath_(hdsdEscapeText_(hdsdRichTextPlain_(r)));if(r.annotations){if(r.annotations.bold)t='<strong>'+t+'</strong>';if(r.annotations.italic)t='<em>'+t+'</em>';if(r.annotations.underline)t='<u>'+t+'</u>';if(r.annotations.strikethrough)t='<s>'+t+'</s>';if(r.annotations.code)t='<code>'+t+'</code>';if(r.annotations.color&&r.annotations.color!=='default')t='<span style="color:'+String(r.annotations.color).replace('_background','')+'">'+t+'</span>';}if(r.href)t='<a href="'+r.href+'" target="_blank" rel="noopener">'+t+'</a>';return t;}).join('')}
+// Dùng cùng cấu hình Worker ảnh với trang chủ khi mở trong MedPlus.
+// Điền URL Worker ảnh Hàm Yên khi dùng trang Dược thư độc lập.
+const STANDALONE_NOTION_WORKER = '';
+const NOTION_WORKER = (() => {
+  try {
+    const shared = window.parent.medplusNotionImageWorkerUrl;
+    if (typeof shared === 'string') return shared;
+  } catch { /* Trang Dược thư cũng có thể được mở độc lập. */ }
+  return STANDALONE_NOTION_WORKER.replace(/\/+$/, '');
+})();
+function renderBlocks(blocks,version){
+  let html='';
+  for(const block of (blocks||[])){
+    const type=block.type,b=block[type]||{},text=rt(b.rich_text),ch=block._children?renderBlocks(block._children,version):'';
+    switch(type){
+      case 'heading_1':html+='<h1>'+text+'</h1>'+(ch?'<div style="margin-left:16px">'+ch+'</div>':'');break;
+      case 'heading_2':html+='<h2>'+text+'</h2>'+(ch?'<div style="margin-left:16px">'+ch+'</div>':'');break;
+      case 'heading_3':html+='<h3>'+text+'</h3>'+(ch?'<div style="margin-left:16px">'+ch+'</div>':'');break;
+      case 'toggle':{
+        if(b.rich_text&&b.rich_text.length>0){let last=b.rich_text[b.rich_text.length-1];last.plain_text=String(last.plain_text||'').replace(/:\s*$/,'');if(last.text)last.text.content=String(last.text.content||'').replace(/:\s*$/,'');}
+        let tText=rt(b.rich_text).replace(/:\s*((<\/[a-zA-Z0-9]+>\s*)*)$/,'$1').trim()||'CHI TIẾT';
+        if(block.id==='fake-extra-info'||block._children){let chHtml=renderBlocks(block._children||[]);if(block.id==='fake-extra-info'&&!chHtml.trim())break;html+='<details><summary><span>'+tText+'</span></summary><div class="content">'+chHtml+'</div></details>';}
+        else{html+='<details id="details-'+block.id+'" data-block-id="'+block.id+'"><summary><span>'+tText+'</span></summary><div class="content"><div style="color:#666;font-style:italic">⏳ Nội dung chưa được tải...</div></div></details>';}
+        break;
+      }
+      case 'paragraph':html+=text?'<p>'+text+'</p>':'<div style="height:8px"></div>';if(ch)html+='<div style="margin-left:16px">'+ch+'</div>';break;
+      case 'bulleted_list_item':html+='<ul><li>'+text+(ch?'<div style="margin-left:4px">'+ch+'</div>':'')+'</li></ul>';break;
+      case 'numbered_list_item':html+='<ol><li>'+text+(ch?'<div style="margin-left:4px">'+ch+'</div>':'')+'</li></ol>';break;
+      case 'quote':html+='<blockquote>'+text+(ch?'<div style="margin-top:6px">'+ch+'</div>':'')+'</blockquote>';break;
+      case 'callout':html+='<div class="hdsd-callout"><span class="hdsd-callout-icon">'+(b.icon&&b.icon.emoji?b.icon.emoji:'ℹ️')+'</span><div class="hdsd-callout-text">'+text+(ch?'<div class="hdsd-callout-children">'+ch+'</div>':'')+'</div></div>';break;
+      case 'equation':html+='<p class="hdsd-simple-equation">'+hdsdRenderSimpleMath_(hdsdEscapeText_(b.expression||''))+'</p>';if(ch)html+='<div style="margin-left:16px">'+ch+'</div>';break;
+      case 'divider':html+='<hr>';break;
+      case 'code':html+='<pre><code>'+esc((b.rich_text||[]).map(function(r){return r.plain_text||''}).join(''))+'</code></pre>';break;
+      case 'image':{let src='';if(b._proxy&&b._blockId&&NOTION_WORKER){src=NOTION_WORKER+'/image-proxy/'+b._blockId+'?v='+(version||Date.now());}else{src=(b.file&&b.file.url)||(b.external&&b.external.url)||'';}const cap=rt(b.caption);html+='<div class="hdsd-img-container"><img class="hdsd-product-image" '+(b._proxy&&b._blockId?'data-medplus-proxy-image ':'')+'src="'+esc(src)+'" loading="lazy" onerror="this.parentElement.style.display=\'none\'">'+(cap?'<small style="color:var(--color-text-muted);font-size:13px">'+cap+'</small>':'')+'</div>';break;}
+      case 'bookmark':case 'link_preview':case 'embed':{const url=b.url||'';const cap=rt(b.caption);if(url)html+='<a href="'+url+'" target="_blank" rel="noopener" style="display:block;padding:10px 14px;border:1px solid rgba(76,175,80,.3);border-radius:8px;margin:8px 0;background:rgba(76,175,80,.05)">🔗 '+(cap||url)+'</a>';break;}
+      case 'table':{const rows=block._children||[];if(rows.length){html+='<div style="overflow-x:auto;margin:12px 0"><table>';rows.forEach(function(row,ri){const cells=(row.table_row&&row.table_row.cells)||[];html+='<tr>';cells.forEach(function(cell){const tag=ri===0?'th':'td';html+='<'+tag+'>'+rt(cell)+'</'+tag+'>';});html+='</tr>';});html+='</table></div>';}break;}
+      case 'column_list':html+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:10px 0">'+ch+'</div>';break;
+      case 'column':html+='<div>'+ch+'</div>';break;
+      default:if(text)html+='<p>'+text+'</p>';if(ch)html+='<div style="margin-left:16px">'+ch+'</div>';break;
+    }
+  }
+  return html.replace(/<\/ul>\s*<ul>/g,'').replace(/<\/ol>\s*<ol>/g,'');
+}
+function prepareHDSDBlocks_(blocks){
+  blocks=Array.isArray(blocks)?blocks.slice():[];
+  let lastToggleIdx=-1;
+  for(let i=0;i<blocks.length;i++){if(blocks[i].type==='toggle')lastToggleIdx=i;}
+  if(lastToggleIdx!==-1&&lastToggleIdx<blocks.length-1){
+    const remaining=blocks.slice(lastToggleIdx+1);
+    const hasContent=remaining.some(function(bk){if(bk.type==='paragraph'){return !!(((bk.paragraph||{}).rich_text||[]).map(function(r){return r.plain_text||''}).join('').trim());}return bk.type!=='divider';});
+    if(hasContent){blocks.splice(lastToggleIdx+1);blocks.push({id:'fake-extra-info',type:'toggle',has_children:true,toggle:{rich_text:[{plain_text:'THÔNG TIN THÊM',text:{content:'THÔNG TIN THÊM'}}]},_children:remaining});}
+  }
+  return blocks;
+}
+function getDriveFromPage_(pageRes,blocks){
+  let driveLink=null;
+  if(pageRes&&pageRes.properties){const prop=pageRes.properties.hdsd||pageRes.properties.HDSD||pageRes.properties.Hdsd||pageRes.properties.drive||pageRes.properties.Drive;if(prop){if(prop.type==='url'&&prop.url)driveLink=prop.url;else if(prop.type==='rich_text'&&prop.rich_text&&prop.rich_text[0])driveLink=prop.rich_text[0].href||prop.rich_text[0].plain_text;else if(prop.type==='files'&&prop.files&&prop.files[0])driveLink=(prop.files[0].external&&prop.files[0].external.url)||(prop.files[0].file&&prop.files[0].file.url);}}
+  return driveLink||findDriveLink(blocks);
+}
+function isGoogleDriveUrl_(url){return !!url&&/https?:\/\/(?:[^\s/]+\.)?drive\.google\.com\//i.test(String(url));}
+function hdsdActionRow_(drug,driveLink){
+  const candidates=[driveLink,drug&&drug.driveLink,drug&&drug.hdsdDrive,drug&&drug.hdsd,drug&&drug.link].filter(Boolean);
+  const href=candidates.find(isGoogleDriveUrl_)||'';
+  return href?'<div class="hdsd-action-row"><div class="hdsd-primary-actions"><a href="'+esc(href)+'" target="_blank" rel="noopener" class="hdsd-orig-btn">XEM HDSD GỐC</a></div></div><hr>':'';
+}
+function renderBasicInfo_(drug){
+  const rows=[['Biệt dược',drug.brand],['Hoạt chất',drug.active],['Hàm lượng',drug.strength],['Dạng thuốc',drug.form],['Quy cách',drug.pack],['Nhóm thuốc',drug.group]];
+  const htmlRows=rows.filter(function(r){return String(r[1]||'').trim();}).map(function(r){return '<div class="info-row"><div class="info-label">'+esc(r[0])+'</div><div class="info-value">'+renderText(String(r[1]||''))+'</div></div>';}).join('');
+  return htmlRows?'<div class="basic-info-box">'+htmlRows+'</div>':'';
+}
+function renderFallbackHDSD_(drug){
+  return '<h1>'+esc(drug.brand||'Tờ hướng dẫn sử dụng')+'</h1>'+hdsdActionRow_(drug,'')+renderBasicInfo_(drug)
+    +'<div class="hdsd-fallback-note">Dữ liệu đang hiển thị từ medplus.json của trang tra cứu Dược thư.</div>'
+    +renderFieldSection('CHỈ ĐỊNH',drug.indication)+renderFieldSection('LIỀU DÙNG',drug.dosage)+renderFieldSection('CÁCH DÙNG',drug.usage)+renderFieldSection('TÁC DỤNG KHÔNG MONG MUỐN / THẬN TRỌNG',drug.sideEffects)+renderFieldSection('TƯƠNG TÁC',drug.interaction)+renderFieldSection('ADR',drug.adr)+renderFieldSection('DƯỢC LỰC HỌC / DƯỢC ĐỘNG HỌC',drug.pkpd)+renderFieldSection('GHI CHÚ',drug.notes)+renderFieldSection('TÀI LIỆU THAM KHẢO',drug.reference);
+}
+async function openHDSDDrug(drug){
+  if(!drug)return;
+  brandModalBox.classList.add('duoc-hdsd-modal-box');
+  brandModalBox.innerHTML='<button type="button" class="duoc-close" aria-label="Đóng">×</button><div class="duoc-hdsd-back-row"><button type="button" class="duoc-hdsd-back-btn" data-duoc-brand-back>← BIỆT DƯỢC</button></div><div id="hdsd-content"><div class="duoc-loading">Đang tải tờ HDSD...</div></div>';
+  brandModalBox.querySelector('.duoc-close').addEventListener('click',closeBrandModal);
+  const content=brandModalBox.querySelector('#hdsd-content');
+  const pageId=extractPageId(drug.link||'');
+  if(pageId){
+    try{
+      const res=await fetch('./hdsd-data/'+pageId+'.json',{cache:'force-cache'});
+      if(res.ok){
+        const jsonData=await res.json();
+        const pageRes=jsonData.page, blocks=prepareHDSDBlocks_(jsonData.blocks||[]);
+        if(blocks.length){
+          const driveLink=getDriveFromPage_(pageRes,blocks);
+          let bodyHtml=renderBlocks(blocks,drug.lastUpdated||'');
+          if(drug.image&&String(drug.image).trim()){
+            bodyHtml=bodyHtml.replace(/<img\s[^>]*\bdata-medplus-proxy-image\b[^>]*>/,'<img class="hdsd-product-image" src="'+esc(drug.image)+'" loading="lazy" alt="Ảnh biệt dược">');
+          }
+          const firstImgEnd=bodyHtml.indexOf('</div>',bodyHtml.indexOf('<img '));
+          const actionHtml=hdsdActionRow_(drug,driveLink);
+          content.innerHTML=firstImgEnd!==-1?bodyHtml.slice(0,firstImgEnd+6)+actionHtml+bodyHtml.slice(firstImgEnd+6):actionHtml+bodyHtml;
+          content.querySelectorAll('details[data-block-id]').forEach(function(det){det.addEventListener('toggle',function onToggleOpen(){if(!det.open)return;det.removeEventListener('toggle',onToggleOpen);const block=(jsonData.blocks||[]).find(function(b){return b.id===det.dataset.blockId});const cDiv=det.querySelector('.content');if(!block||!cDiv)return;cDiv.innerHTML=(block._children&&block._children.length)?renderBlocks(block._children):'<div style="color:#999;font-style:italic;padding:8px">Không có nội dung.</div>';},{once:true});});
+          return;
+        }
+      }
+    }catch(e){console.warn('[MedPlus Dược thư] Không tải được hdsd-data, dùng medplus.json fallback:',e);}
+  }
+  content.innerHTML=renderFallbackHDSD_(drug);
+}
+
+
+function normalizeDuocThuPdfBaseUrl_(base){
+  base=String(base||'').trim();
+  if(!base)return'';
+  return base.split('#')[0];
+}
+function buildDuocThuPdfUrl_(rec){
+  const src=(rec&&rec.source)||{};
+  const pdf=(src.pdf_pages||{}), printed=(src.printed_pages||{});
+  const page=Number(pdf.start||pdf.page||printed.start||0);
+  const id=rec&&rec.id?String(rec.id):'';
+  const params=[];
+  if(Number.isFinite(page)&&page>0)params.push('page='+encodeURIComponent(String(page)));
+  if(id)params.push('id='+encodeURIComponent(id));
+  return './duoc-thu-page-viewer.html'+(params.length?'?'+params.join('&'):'');
+}
+function openDuocThuPdfSource_(id,ev){
+  if(ev){ev.preventDefault();ev.stopPropagation();}
+  getRecord(id).then(function(rec){
+    const url=buildDuocThuPdfUrl_(rec);
+    if(!url){alert('Chưa cấu hình nguồn ảnh Dược thư. Hãy đặt window.MEDPLUS_DUOC_THU_PDF_URL hoặc sửa DUOC_THU_PDF_URL trong file HTML.');return;}
+    const standalone=window.navigator.standalone===true||!!(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches);
+    if(standalone){try{sessionStorage.setItem('medplus_duoc_thu_viewer_return_url',window.location.href);}catch(_e){}window.location.href=url;return;}
+    window.open(url,'_blank','noopener');
+  }).catch(function(){alert('Không mở được nguồn ảnh của chuyên luận này.');});
+}
+
+
+function renderRecord(rec){
+  const source=rec.source||{},p=source.printed_pages||{},pages=p.start?('tr. '+p.start+(p.end&&p.end!==p.start?'–'+p.end:'')):'trang chưa xác định';
+  const grouped=buildDuocV11DisplaySections(rec);
+  let h='<button type="button" class="duoc-close" aria-label="Đóng">×</button>'
+    +'<div class="duoc-modal-drug-header">'
+    +'<button type="button" class="duoc-modal-book duoc-pdf-source-btn" data-duoc-pdf-source="'+esc(rec.id||'')+'" title="Mở nguồn PDF Dược thư tại trang chuyên luận"><span class="duoc-book-emblem">📚</span><span class="duoc-book-kicker">Dược thư</span><span class="duoc-book-year">2022</span></button>'
+    +'<div class="duoc-modal-head"><h2>'+esc(getDuocV11HeaderTitle(rec))+'</h2><p>'+esc('Dược thư Quốc Gia Việt Nam 2022 - lần xuất bản thứ 3, '+pages+'.')+'</p>'
+    +'<div class="duoc-modal-actions"><button type="button" class="duoc-brand-open-btn" data-duoc-brand-record="'+esc(rec.id||'')+'" title="Mở biệt dược/HDSD liên quan"><span>BIỆT DƯỢC</span><span class="duoc-brand-count">…</span></button></div>'
+    +'</div></div><div class="duoc-modal-body">'
+    +renderDuocV11Intro(rec,grouped.intro)
+    +grouped.sections.map(function(sec){return renderDuocV11Section(rec,sec)}).join('')
+    +'</div>';
+  return h
+}
+async function openRecord(id){try{modalBox.innerHTML='<div class="duoc-loading">Đang tải chuyên luận...</div>';modal.classList.add('show');syncDuocPageScrollLock();const rec=await getRecord(id);modalBox.innerHTML=renderRecord(rec);modalBox.querySelector('.duoc-close').addEventListener('click',closeModal);updateBrandButtonForRecord(rec)}catch(e){modalBox.innerHTML='<button type="button" class="duoc-close" aria-label="Đóng">×</button><div class="duoc-empty">Không tải được chuyên luận. Hãy kiểm tra thư mục <b>duoc-thu-data</b> và thử lại.</div>';modalBox.querySelector('.duoc-close').addEventListener('click',closeModal)}}
+function closeModal(){modal.classList.remove('show');modalBox.innerHTML='';syncDuocPageScrollLock()}
+modalBox.addEventListener('click',function(e){const pdf=e.target.closest('[data-duoc-pdf-source]');if(pdf){openDuocThuPdfSource_(pdf.dataset.duocPdfSource,e);return;}const b=e.target.closest('[data-duoc-brand-record]');if(!b)return;e.preventDefault();openRelatedBrandChooser(b.dataset.duocBrandRecord)});
+if(brandModal){brandModal.addEventListener('click',function(e){if(e.target===brandModal)closeBrandModal();const card=e.target.closest('[data-duoc-hdsd-index]');if(card){const idx=Number(card.dataset.duocHdsdIndex);openHDSDDrug(lastBrandMatches[idx]);return;}if(e.target.closest('[data-duoc-brand-back]')){if(lastBrandContext)openRelatedBrandChooser(lastBrandContext.id);}});}
+list.addEventListener('click',function(e){const b=e.target.closest('[data-duoc-id]');if(b)openRecord(b.dataset.duocId)});
+list.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.classList&&e.target.classList.contains('duoc-card')){e.preventDefault();openRecord(e.target.dataset.duocId)}});
+modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(brandModal&&brandModal.classList.contains('show')){closeBrandModal();return;}if(modal.classList.contains('show'))closeModal();}});
+q.addEventListener('focus',function(){ if(!q.value) q.placeholder='Tìm hoạt chất'; });
+q.addEventListener('blur',function(){ if(!q.value) q.placeholder='Tìm hoạt chất'; });
+q.addEventListener('input',runSearch);
+clear.addEventListener('click',function(){q.value='';q.focus();runSearch()});
+abcToggle.addEventListener('click',function(){const open=!alphabet.classList.contains('show');setAlphabetOpen(open);if(!open){activeLetter='';alphabet.querySelectorAll('.duoc-letter').forEach(function(x){x.classList.remove('active')});runSearch();}});
+alphabet.addEventListener('scroll', updateAlphabetOverflow, {passive:true});
+window.addEventListener('resize', updateAlphabetOverflow);
+if(alphaLeft)alphaLeft.addEventListener('click',function(e){e.stopPropagation();alphabet.scrollBy({left:-Math.max(120,alphabet.clientWidth*.72),behavior:'smooth'});setTimeout(updateAlphabetOverflow,220);});
+if(alphaRight)alphaRight.addEventListener('click',function(e){e.stopPropagation();alphabet.scrollBy({left:Math.max(120,alphabet.clientWidth*.72),behavior:'smooth'});setTimeout(updateAlphabetOverflow,220);});
+async function init(){drawAlphabet();try{const res=await fetch(INDEX_URL,{cache:'force-cache'});if(!res.ok)throw new Error('INDEX');const data=await res.json();indexRecords=Array.isArray(data.records)?data.records:[];prepareDuocSearchMeta_(indexRecords);runSearch();const deepId=new URLSearchParams(location.search).get('duoc');if(deepId&&indexRecords.some(function(x){return x.id===deepId}))openRecord(deepId)}catch(e){count.textContent='Không tải được chỉ mục Dược thư';list.innerHTML='<div class="duoc-empty">Không tải được dữ liệu. Hãy kiểm tra rằng <b>tra-cuu-duoc-thu.html</b> và thư mục <b>duoc-thu-data</b> nằm cùng cấp trên máy chủ web.</div>'}}
+init();
+})();
+
+// v10.4.5.19 — Interactive zoom/pan for images inside modal chuyên luận Dược thư.
+(function(){
+  if(window.__DUOC_THU_MODAL_IMAGE_ZOOM_19__) return;
+  window.__DUOC_THU_MODAL_IMAGE_ZOOM_19__=true;
+  const ZOOM_MIN=0.35, ZOOM_MAX=14;
+  let state={scale:1,x:0,y:0,fitW:0,fitH:0,pointers:new Map(),lastPinch:null,dragging:false};
+
+  function duocResizeHandlesHtml(){return '<span class="duoc-image-resize-handle" data-duoc-resize="n"></span><span class="duoc-image-resize-handle" data-duoc-resize="s"></span><span class="duoc-image-resize-handle" data-duoc-resize="e"></span><span class="duoc-image-resize-handle" data-duoc-resize="w"></span><span class="duoc-image-resize-handle" data-duoc-resize="ne"></span><span class="duoc-image-resize-handle" data-duoc-resize="nw"></span><span class="duoc-image-resize-handle" data-duoc-resize="se"></span><span class="duoc-image-resize-handle" data-duoc-resize="sw"></span>';}
+  let resizeState=null;
+  function beginResize(e){const handle=e.target&&e.target.closest?e.target.closest('[data-duoc-resize]'):null;if(!handle)return;e.preventDefault();e.stopPropagation();const layer=ensureLayer();const stage=layer.querySelector('.duoc-image-zoom-stage');const img=layer.querySelector('.duoc-image-zoom-img');if(!stage||!img)return;resizeState={mode:handle.dataset.duocResize||'',startX:e.clientX,startY:e.clientY,w:Math.max(80,parseFloat(stage.style.width)||state.fitW||img.getBoundingClientRect().width||100),h:Math.max(80,parseFloat(stage.style.height)||state.fitH||img.getBoundingClientRect().height||100),x:state.x,y:state.y,aspect:Math.max(.05,(state.fitW||img.naturalWidth||1)/Math.max(1,(state.fitH||img.naturalHeight||1)))};handle.setPointerCapture&&handle.setPointerCapture(e.pointerId);document.addEventListener('pointermove',onResizeMove,true);document.addEventListener('pointerup',endResize,true);document.addEventListener('pointercancel',endResize,true);}
+  function onResizeMove(e){if(!resizeState)return;e.preventDefault();const layer=ensureLayer();const stage=layer.querySelector('.duoc-image-zoom-stage');const img=layer.querySelector('.duoc-image-zoom-img');if(!stage||!img)return;const mode=resizeState.mode,dx=e.clientX-resizeState.startX,dy=e.clientY-resizeState.startY;let w=resizeState.w,h=resizeState.h;if(mode.indexOf('e')>=0)w=resizeState.w+dx;if(mode.indexOf('w')>=0)w=resizeState.w-dx;if(mode.indexOf('s')>=0)h=resizeState.h+dy;if(mode.indexOf('n')>=0)h=resizeState.h-dy;const onlyVertical=(mode==='n'||mode==='s');if(onlyVertical||Math.abs(dy)>Math.abs(dx)){h=Math.max(80,Math.min(6000,h));w=h*resizeState.aspect;}else{w=Math.max(80,Math.min(6000,w));h=w/resizeState.aspect;}if(mode.indexOf('w')>=0)state.x=resizeState.x+(resizeState.w-w)*state.scale;if(mode.indexOf('n')>=0)state.y=resizeState.y+(resizeState.h-h)*state.scale;state.fitW=w;state.fitH=h;stage.style.width=Math.round(w)+'px';stage.style.height=Math.round(h)+'px';img.style.width=Math.round(w)+'px';img.style.height=Math.round(h)+'px';apply();}
+  function endResize(){resizeState=null;document.removeEventListener('pointermove',onResizeMove,true);document.removeEventListener('pointerup',endResize,true);document.removeEventListener('pointercancel',endResize,true);}
+
+  let prevOverflow='';
+  function isMobile(){return window.matchMedia && window.matchMedia('(max-width: 767px)').matches;}
+  function ensureLayer(){
+    let layer=document.getElementById('duoc-image-zoom-backdrop');
+    if(layer) return layer;
+    layer=document.createElement('div');
+    layer.id='duoc-image-zoom-backdrop';
+    layer.className='duoc-image-zoom-backdrop';
+    layer.innerHTML='<div class="duoc-image-zoom-stage"><img class="duoc-image-zoom-img" alt="Ảnh Dược thư phóng to">'+duocResizeHandlesHtml()+'</div>';
+    document.body.appendChild(layer);
+    layer.addEventListener('click', function(e){ if(e.target===layer || e.target.closest('.duoc-image-zoom-close')) closeDuocThuImageZoom(); });
+    layer.addEventListener('wheel', onWheel, {passive:false});
+    const stage=layer.querySelector('.duoc-image-zoom-stage');
+    stage.addEventListener('pointerdown', onPointerDown);
+    stage.addEventListener('pointermove', onPointerMove);
+    stage.addEventListener('pointerup', onPointerUp);
+    stage.addEventListener('pointercancel', onPointerUp);
+    stage.addEventListener('dblclick', function(e){ e.preventDefault(); resetZoom(true); });
+    stage.querySelectorAll('[data-duoc-resize]').forEach(function(h){h.addEventListener('pointerdown',beginResize);});
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape' && layer.classList.contains('show')) closeDuocThuImageZoom(); });
+    return layer;
+  }
+  function apply(){ const img=document.querySelector('#duoc-image-zoom-backdrop .duoc-image-zoom-img'); if(img) img.style.transform='translate('+state.x+'px,'+state.y+'px) scale('+state.scale+')'; }
+  function resetZoom(animate){ const layer=ensureLayer(), img=layer.querySelector('.duoc-image-zoom-img'); if(!img) return; state.scale=1; state.x=0; state.y=0; if(animate){img.style.transition='transform .18s ease'; setTimeout(function(){img.style.transition='';},210);} apply(); }
+  function openDuocThuImageZoom(src,event){ if(event){event.preventDefault(); event.stopPropagation();} src=String(src||'').trim(); if(!src) return; const layer=ensureLayer(); const stage=layer.querySelector('.duoc-image-zoom-stage'); const img=layer.querySelector('.duoc-image-zoom-img'); state={scale:1,x:0,y:0,fitW:0,fitH:0,pointers:new Map(),lastPinch:null,dragging:false}; img.classList.remove('dragging'); img.onload=function(){ const maxW=Math.max(120, window.innerWidth*(isMobile()?0.85:0.50)); const maxH=Math.max(120, window.innerHeight*(isMobile()?0.70:0.80)); const naturalW=Math.max(1,img.naturalWidth||1), naturalH=Math.max(1,img.naturalHeight||1); const fit=Math.min(maxW/naturalW,maxH/naturalH,1); const w=Math.max(80,Math.round(naturalW*fit)); const h=Math.max(80,Math.round(naturalH*fit)); state.fitW=w; state.fitH=h; stage.style.width=w+'px'; stage.style.height=h+'px'; img.style.width=w+'px'; img.style.height=h+'px'; img.style.transition=''; apply(); }; img.src=src; layer.classList.add('show'); prevOverflow=document.body.style.overflow; document.body.style.overflow='hidden'; }
+  function closeDuocThuImageZoom(){ const layer=document.getElementById('duoc-image-zoom-backdrop'); if(!layer) return; layer.classList.remove('show'); const img=layer.querySelector('.duoc-image-zoom-img'); if(img) img.src=''; document.body.style.overflow=prevOverflow; }
+  function zoomAt(clientX,clientY,factor){ const layer=ensureLayer(); const stage=layer.querySelector('.duoc-image-zoom-stage'); const rect=stage.getBoundingClientRect(); const px=clientX-rect.left, py=clientY-rect.top; const old=state.scale; const next=Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, old*factor)); if(Math.abs(next-old)<0.0001) return; const localX=(px-state.x)/old, localY=(py-state.y)/old; state.x=px-localX*next; state.y=py-localY*next; state.scale=next; apply(); }
+  function onWheel(e){ const layer=ensureLayer(); if(!layer.classList.contains('show')) return; e.preventDefault(); zoomAt(e.clientX,e.clientY,Math.exp(-e.deltaY*0.0015)); }
+  function dist(a,b){ const dx=a.clientX-b.clientX, dy=a.clientY-b.clientY; return Math.hypot(dx,dy); }
+  function mid(a,b){ return {clientX:(a.clientX+b.clientX)/2, clientY:(a.clientY+b.clientY)/2}; }
+  function onPointerDown(e){ e.preventDefault(); e.currentTarget.setPointerCapture && e.currentTarget.setPointerCapture(e.pointerId); state.pointers.set(e.pointerId,{clientX:e.clientX,clientY:e.clientY}); const img=e.currentTarget.querySelector('.duoc-image-zoom-img'); if(img) img.classList.add('dragging'); state.dragging=true; if(state.pointers.size===2){ const pts=Array.from(state.pointers.values()); state.lastPinch={d:dist(pts[0],pts[1]), m:mid(pts[0],pts[1])}; } }
+  function onPointerMove(e){ if(!state.pointers.has(e.pointerId)) return; e.preventDefault(); const prev=state.pointers.get(e.pointerId); state.pointers.set(e.pointerId,{clientX:e.clientX,clientY:e.clientY}); if(state.pointers.size>=2){ const pts=Array.from(state.pointers.values()).slice(0,2); const d=dist(pts[0],pts[1]); const m=mid(pts[0],pts[1]); if(state.lastPinch && state.lastPinch.d>0){ state.x += m.clientX-state.lastPinch.m.clientX; state.y += m.clientY-state.lastPinch.m.clientY; zoomAt(m.clientX,m.clientY,d/state.lastPinch.d); } state.lastPinch={d:d,m:m}; } else if(state.dragging && prev){ state.x += e.clientX-prev.clientX; state.y += e.clientY-prev.clientY; apply(); } }
+  function onPointerUp(e){ state.pointers.delete(e.pointerId); if(state.pointers.size<2) state.lastPinch=null; if(state.pointers.size===0){ state.dragging=false; const img=e.currentTarget.querySelector('.duoc-image-zoom-img'); if(img) img.classList.remove('dragging'); } }
+  document.addEventListener('click', function(e){ const img=e.target && e.target.closest ? e.target.closest('#duoc-modal .duoc-table-image') : null; if(!img || !img.src) return; openDuocThuImageZoom(img.currentSrc||img.src, e); }, true);
+  window.openDuocThuImageZoom=openDuocThuImageZoom;
+  window.closeDuocThuImageZoom=closeDuocThuImageZoom;
+})();
+
+</script>
+
+
+<script id="medplus-hdsd-table-runtime-v11-0-114">
+/* v11.0.114 — hợp nhất runtime bảng HDSD v10.4.5.23–25 trong Tra cứu Dược thư.
+   Observer chỉ theo dõi #hdsd-content; pinch zoom không kích hoạt quét lại bảng nếu layout-width không đổi. */
+(function(){
+  if(window.__MEDPLUS_HDSD_TABLE_RUNTIME_V11_0_114__) return;
+  window.__MEDPLUS_HDSD_TABLE_RUNTIME_V11_0_114__ = true;
+  window.__MEDPLUS_HDSD_TABLE_SCROLL_FIX_23__ = true;
+  window.__MEDPLUS_HDSD_TABLE_SCROLL_FIX_24__ = true;
+  window.__MEDPLUS_HDSD_TABLE_WHEEL_FIX_25__ = true;
+
+  let root = null;
+  let observer = null;
+  let scheduledFrame = 0;
+  let runtimeActive = true;
+  let lastLayoutWidth = Math.round(document.documentElement.clientWidth || window.innerWidth || 0);
+
+  function colCount(table){
+    let max = 0;
+    try{
+      Array.prototype.forEach.call(table.rows || [], function(row){
+        let n = 0;
+        Array.prototype.forEach.call(row.cells || [], function(cell){ n += Number(cell.colSpan || 1); });
+        if(n > max) max = n;
+      });
+    }catch(e){}
+    return max || 1;
+  }
+
+  function colClass(n){
+    return n >= 9 ? 'hdsd-cols-many' : 'hdsd-cols-' + Math.max(1, Math.min(8, n));
+  }
+
+  function findOuterScroller(el){
+    let node = el ? el.parentElement : null;
+    while(node && node !== document.body){
+      const st = window.getComputedStyle(node);
+      const canScroll = node.scrollHeight > node.clientHeight + 2 && /(auto|scroll)/.test(st.overflowY || '');
+      if(canScroll) return node;
+      node = node.parentElement;
+    }
+    return document.scrollingElement || document.documentElement;
+  }
+
+  function observeRoot_(){
+    if(!runtimeActive){ if(observer) observer.disconnect(); return; }
+    const nextRoot = document.getElementById('hdsd-content');
+    if(nextRoot === root && observer) return;
+    if(observer) observer.disconnect();
+    root = nextRoot || null;
+    if(!root || !window.MutationObserver) return;
+    observer = new MutationObserver(function(mutations){
+      for(let i = 0; i < mutations.length; i++){
+        const m = mutations[i];
+        if(m.type === 'childList' && (m.addedNodes.length || m.removedNodes.length)){
+          schedule();
+          break;
+        }
+      }
+    });
+    observer.observe(root, {childList:true, subtree:true});
+  }
+
+  function prepareTables(){
+    if(!runtimeActive) return;
+    observeRoot_();
+    if(!root) return;
+    if(observer) observer.disconnect();
+    try{
+      root.querySelectorAll('table').forEach(function(table){
+        if(table.closest('.hdsd-chat-table-wrap')) return;
+        const inZoomContent = !!table.closest('.medplus-chat-zoom-content');
+        let wrap = table.parentElement;
+        const style = wrap ? String(wrap.getAttribute('style') || '') : '';
+        const hasBaseWrap = wrap && (wrap.classList.contains('hdsd-table-scroll') || wrap.classList.contains('medplus-hdsd-table-scroll'));
+        const hasInlineScroll = wrap && /overflow\s*-?x\s*:\s*auto/i.test(style);
+        if(!hasBaseWrap && !hasInlineScroll){
+          const div = document.createElement('div');
+          div.className = 'hdsd-table-scroll';
+          table.parentNode.insertBefore(div, table);
+          div.appendChild(table);
+          wrap = div;
+        } else if(wrap) {
+          wrap.classList.add('hdsd-table-scroll');
+        }
+
+        const cols = colCount(table);
+        if(wrap){
+          wrap.classList.remove('hdsd-cols-1','hdsd-cols-2','hdsd-cols-3','hdsd-cols-4','hdsd-cols-5','hdsd-cols-6','hdsd-cols-7','hdsd-cols-8','hdsd-cols-many');
+          wrap.classList.add(colClass(cols));
+        }
+        table.classList.add('hdsd-table-fixed');
+        if(inZoomContent) return;
+
+        if(wrap){
+          wrap.classList.add('hdsd-table-scroll-force');
+          wrap.style.overflowX = 'scroll';
+          wrap.style.overflowY = 'visible';
+          wrap.style.border = '0';
+          wrap.style.borderRadius = '0';
+          wrap.style.background = 'transparent';
+          wrap.style.boxShadow = 'none';
+          wrap.style.paddingBottom = '14px';
+          if(!wrap.dataset.hdsdWheelBound){
+            wrap.dataset.hdsdWheelBound = '1';
+            wrap.addEventListener('wheel', function(e){
+              if(Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+              const noVerticalScroll = wrap.scrollHeight <= wrap.clientHeight + 2;
+              if(!noVerticalScroll) return;
+              const scroller = findOuterScroller(wrap);
+              if(!scroller || scroller === wrap) return;
+              scroller.scrollTop += e.deltaY;
+              e.preventDefault();
+            }, {passive:false});
+          }
+        }
+
+        if(cols >= 4){
+          const min = cols >= 9 ? 1420 : [0,0,0,0,720,860,1000,1140,1280][cols];
+          if(min) table.style.minWidth = Math.max(min, (wrap ? wrap.clientWidth + 12 : 0)) + 'px';
+        } else {
+          table.style.minWidth = '100%';
+        }
+      });
+    } finally {
+      if(observer && root && root.isConnected) observer.observe(root, {childList:true, subtree:true});
+    }
+  }
+
+  function schedule(){
+    if(!runtimeActive || scheduledFrame) return;
+    scheduledFrame = requestAnimationFrame(function(){
+      scheduledFrame = 0;
+      prepareTables();
+    });
+  }
+
+  function scheduleForLayoutResize_(){
+    const nextWidth = Math.round(document.documentElement.clientWidth || window.innerWidth || 0);
+    if(Math.abs(nextWidth - lastLayoutWidth) < 2) return;
+    lastLayoutWidth = nextWidth;
+    schedule();
+  }
+
+  function init_(){
+    observeRoot_();
+    schedule();
+  }
+
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init_, {once:true});
+  else init_();
+  window.addEventListener('resize', scheduleForLayoutResize_, {passive:true});
+  document.addEventListener('click', function(e){
+    if(e.target && e.target.closest && e.target.closest('#hdsd-content details, .hdsd-btn, .view-btn, .notion-btn, .hdsd-duoc-thu-btn')) schedule();
+  }, true);
+
+  window.addEventListener('message', function(event){
+    const data = event && event.data ? event.data : null;
+    if(!data || data.type !== 'MEDPLUS_AUX_VISIBILITY') return;
+    runtimeActive = !!data.active;
+    if(!runtimeActive){
+      if(observer) observer.disconnect();
+      if(scheduledFrame){ cancelAnimationFrame(scheduledFrame); scheduledFrame = 0; }
+    }else{
+      observeRoot_();
+      schedule();
+    }
+  });
+
+  window.fixMedPlusHDSDTables_ = prepareTables;
+})();
+</script>
+
+
+<script>
+/* v11.0.66 — touch/webview bridge cho ảnh bảng/hình Dược thư; không phụ thuộc standalone. */
+(function(){
+  'use strict';
+  if(window.__MEDPLUS_TRA_CUU_TOUCH_IMAGE_V11_0_66__)return;
+  window.__MEDPLUS_TRA_CUU_TOUCH_IMAGE_V11_0_66__=true;
+  var touchCapable=false;
+  try{touchCapable=Number(navigator.maxTouchPoints||0)>0||('ontouchstart' in window)||(window.matchMedia&&window.matchMedia('(pointer: coarse)').matches);}catch(_e){}
+  if(!touchCapable)return;
+  var start=null,suppressClickUntil=0;
+  function imageFromTarget(target){return target&&target.closest?target.closest('#duoc-modal .duoc-table-image'):null;}
+  function begin(x,y,img,id){start={x:x,y:y,img:img,id:id,at:Date.now()};}
+  function finish(x,y,img,id,event){
+    if(!start||start.img!==img){start=null;return;}
+    if(start.id!=null&&id!=null&&start.id!==id){start=null;return;}
+    var dx=x-start.x,dy=y-start.y,elapsed=Date.now()-start.at;start=null;
+    if(Math.hypot(dx,dy)>14||elapsed>900||!img||!img.src)return;
+    if(typeof window.openDuocThuImageZoom==='function'){
+      suppressClickUntil=Date.now()+900;if(event&&event.cancelable)event.preventDefault();if(event)event.stopPropagation();window.openDuocThuImageZoom(img.currentSrc||img.src,event);
+    }
+  }
+  window.addEventListener('click',function(event){if(Date.now()<suppressClickUntil&&imageFromTarget(event.target)){if(event.cancelable)event.preventDefault();event.stopImmediatePropagation();}},true);
+  if('PointerEvent' in window){
+    window.addEventListener('pointerdown',function(event){if(event.pointerType==='mouse'||(event.button!=null&&event.button!==0))return;var img=imageFromTarget(event.target);if(!img)return;begin(event.clientX,event.clientY,img,event.pointerId);},true);
+    window.addEventListener('pointerup',function(event){if(event.pointerType==='mouse')return;var img=imageFromTarget(event.target)||(start&&start.img);if(!img){start=null;return;}finish(event.clientX,event.clientY,img,event.pointerId,event);},true);
+    window.addEventListener('pointercancel',function(){start=null;},true);
+  }else{
+    window.addEventListener('touchstart',function(event){if(!event.touches||event.touches.length!==1)return;var img=imageFromTarget(event.target);if(!img)return;var t=event.touches[0];begin(t.clientX,t.clientY,img,null);},{capture:true,passive:true});
+    window.addEventListener('touchend',function(event){if(!event.changedTouches||!event.changedTouches.length){start=null;return;}var img=imageFromTarget(event.target)||(start&&start.img);if(!img){start=null;return;}var t=event.changedTouches[0];finish(t.clientX,t.clientY,img,null,event);},{capture:true,passive:false});
+    window.addEventListener('touchcancel',function(){start=null;},true);
+  }
+})();
+</script>
+
+<style id="medplus-content-protection-style">
+/* v11.0.69 — 4 công tắc bảo vệ nội dung. CSS chỉ kích hoạt khi công tắc tương ứng = true. */
+html.medplus-text-selection-locked body,
+html.medplus-text-selection-locked body * {
+  -webkit-user-select:none!important;
+  user-select:none!important;
+}
+html.medplus-text-selection-locked input,
+html.medplus-text-selection-locked textarea,
+html.medplus-text-selection-locked select,
+html.medplus-text-selection-locked option,
+html.medplus-text-selection-locked [contenteditable="true"],
+html.medplus-text-selection-locked [contenteditable="true"] * {
+  -webkit-user-select:text!important;
+  user-select:text!important;
+}
+html.medplus-mobile-callout-locked body,
+html.medplus-mobile-callout-locked body * {
+  -webkit-touch-callout:none!important;
+}
+html.medplus-mobile-callout-locked input,
+html.medplus-mobile-callout-locked textarea,
+html.medplus-mobile-callout-locked select,
+html.medplus-mobile-callout-locked option,
+html.medplus-mobile-callout-locked [contenteditable="true"],
+html.medplus-mobile-callout-locked [contenteditable="true"] * {
+  -webkit-touch-callout:default!important;
+}
+</style>
+<script>
+/* ================================================================
+   MEDPLUS CONTENT PROTECTION SETTINGS — v11.0.69
+   Chỉ cần đổi true <-> false ở 4 dòng bên dưới. Không cần sửa code khác.
+   ================================================================ */
+const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
+  disableCopy: true,          // true = CHẶN Copy/Cut (Ctrl/Cmd+C, Ctrl/Cmd+X); false = CHO PHÉP Copy/Cut.
+  disableContextMenu: true,   // true = KHÓA menu chuột phải; false = CHO PHÉP menu chuột phải.
+  disableTextSelection: true, // true = KHÔNG cho bôi/chọn văn bản; false = CHO PHÉP bôi/chọn văn bản.
+  disableMobileCallout: true  // true = TẮT menu nhấn-giữ/callout trên mobile; false = CHO PHÉP menu nhấn-giữ.
+};
+
+(function(){
+  'use strict';
+  if(window.__MEDPLUS_CONTENT_PROTECTION_V11_0_69__) return;
+  window.__MEDPLUS_CONTENT_PROTECTION_V11_0_69__=true;
+
+  const settings = window.MEDPLUS_PROTECTION || {};
+
+  function isEditable(target){
+    return !!(target&&target.closest&&target.closest('input,textarea,select,[contenteditable="true"]'));
+  }
+  function editableContext(event){
+    return isEditable(event&&event.target) || isEditable(document.activeElement);
+  }
+
+  if(settings.disableTextSelection){
+    document.documentElement.classList.add('medplus-text-selection-locked');
+    document.addEventListener('selectstart',function(event){
+      if(editableContext(event)) return;
+      if(event.cancelable) event.preventDefault();
+    },true);
+  }
+
+  if(settings.disableMobileCallout){
+    document.documentElement.classList.add('medplus-mobile-callout-locked');
+  }
+
+  if(settings.disableContextMenu){
+    document.addEventListener('contextmenu',function(event){
+      if(event.cancelable) event.preventDefault();
+    },true);
+  }
+
+  if(settings.disableCopy){
+    document.addEventListener('copy',function(event){
+      if(editableContext(event)) return;
+      if(event.cancelable) event.preventDefault();
+      event.stopPropagation();
+    },true);
+
+    document.addEventListener('cut',function(event){
+      if(editableContext(event)) return;
+      if(event.cancelable) event.preventDefault();
+      event.stopPropagation();
+    },true);
+
+    document.addEventListener('keydown',function(event){
+      if(editableContext(event)) return;
+      if((event.ctrlKey||event.metaKey) && /^(?:c|x)$/i.test(event.key||'')){
+        if(event.cancelable) event.preventDefault();
+        event.stopPropagation();
+      }
+    },true);
+  }
+})();
+</script>
+
+<script id="medplus-green-brand-motion-script">
+/* Mirror the existing performance switch, including same-origin Dược thư frames. */
+(function(){
+  'use strict';
+  if(window.__medplusBrandMotionInstalled)return;
+  window.__medplusBrandMotionInstalled=true;
+  var root=document.documentElement;
+  var hostBody=null;
+  var surfaceActive=true;
+  try{if(window.parent!==window)hostBody=window.parent.document.body;}catch(_e){}
+  function setFlag(name,value){
+    var next=value?'true':'false';
+    if(root.getAttribute(name)!==next)root.setAttribute(name,next);
+  }
+  function syncBrandMotion(){
+    var body=document.body;
+    if(!body)return;
+    var staticMode=body.classList.contains('perf-mode')||!!(hostBody&&hostBody.classList.contains('perf-mode'));
+    var paused=!surfaceActive||document.hidden||body.classList.contains('page-hidden')||body.classList.contains('modal-open')||body.classList.contains('chat-open')||body.classList.contains('is-scrolling')||body.classList.contains('medplus-launch-intro-running')||(!hostBody&&body.classList.contains('medplus-aux-open'));
+    if(hostBody)paused=paused||hostBody.classList.contains('page-hidden')||hostBody.classList.contains('modal-open')||hostBody.classList.contains('chat-open');
+    if(window.frameElement){try{paused=paused||window.frameElement.getClientRects().length===0;}catch(_e){}}
+    setFlag('data-medplus-brand-static',staticMode);
+    setFlag('data-medplus-brand-paused',paused);
+  }
+  function start(){
+    var observer=new MutationObserver(syncBrandMotion);
+    observer.observe(document.body,{attributes:true,attributeFilter:['class']});
+    if(hostBody)observer.observe(hostBody,{attributes:true,attributeFilter:['class']});
+    document.addEventListener('visibilitychange',syncBrandMotion);
+    window.addEventListener('pageshow',syncBrandMotion);
+    window.addEventListener('message',function(event){
+      if(window.parent===window||event.source!==window.parent||event.origin!==window.location.origin)return;
+      if(event.data&&event.data.type==='MEDPLUS_AUX_VISIBILITY'){
+        surfaceActive=!!event.data.active;
+        syncBrandMotion();
+      }
+    });
+    window.addEventListener('medplus:main-surface-visibility',function(event){
+      surfaceActive=!(event.detail&&event.detail.active===false);
+      syncBrandMotion();
+    });
+    syncBrandMotion();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});
+  else start();
+})();
+
+</script>
+</body>
+</html>

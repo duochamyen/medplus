@@ -1,0 +1,109 @@
+[
+  {
+    "id": "staff",
+    "label": "Nhân sự",
+    "title": "Đội ngũ Khoa Dược",
+    "description": "23 nhân viên · Tầng 3 – nhà A",
+    "image": "assets/images/staff-real.webp",
+    "imageDark": "assets/images/staff-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/staff.html"
+    },
+    "labelLines": [
+      "Nhân",
+      "sự"
+    ],
+    "ringLabel": "Đội ngũ Khoa Dược"
+  },
+  {
+    "id": "duties",
+    "label": "Chức năng",
+    "title": "Nhiệm vụ và chức năng",
+    "description": "Cung ứng, quản lý và sử dụng thuốc an toàn, hợp lý.",
+    "image": "assets/images/duties-real.webp",
+    "imageDark": "assets/images/duties-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/duties.html"
+    },
+    "labelLines": [
+      "Chức",
+      "năng"
+    ],
+    "ringLabel": "Nhiệm vụ và chức năng"
+  },
+  {
+    "id": "clinical",
+    "label": "Lâm sàng",
+    "title": "Dược lâm sàng",
+    "description": "Thông tin thuốc, cảnh giác dược và hoạt động tại các khoa lâm sàng.",
+    "image": "assets/images/clinical-real.webp",
+    "imageDark": "assets/images/clinical-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/clinical.html"
+    },
+    "labelLines": [
+      "Lâm",
+      "sàng"
+    ],
+    "ringLabel": "Dược lâm sàng"
+  },
+  {
+    "id": "warehouse",
+    "label": "Kho-Thống kê",
+    "title": "Thống kê – Nghiệp vụ dược và hệ thống kho",
+    "description": "Quản lý số liệu, nhập – xuất và bảo quản thuốc.",
+    "image": "assets/images/warehouse-real.webp",
+    "imageDark": "assets/images/warehouse-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/warehouse.html"
+    },
+    "labelLines": [
+      "Kho-Thống kê"
+    ],
+    "ringLabel": "Thống kê và kho thuốc"
+  },
+  {
+    "id": "activities",
+    "label": "Hoạt động",
+    "title": "Hoạt động của Khoa Dược",
+    "description": "Các hoạt động cung ứng và chuyên môn trong bệnh viện.",
+    "image": "assets/images/activities-v3-real.webp",
+    "imageDark": "assets/images/activities-v3-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/activities.html"
+    },
+    "labelLines": [
+      "Hoạt",
+      "động"
+    ],
+    "ringLabel": "Hoạt động chuyên môn"
+  },
+  {
+    "id": "direction",
+    "label": "Định hướng",
+    "title": "Định hướng phát triển",
+    "description": "Mục tiêu hoạt động của Khoa Dược.",
+    "image": "assets/images/direction-v2-real.webp",
+    "imageDark": "assets/images/direction-v2-jade.webp",
+    "maskOpacity": 0.3,
+    "action": {
+      "type": "popup",
+      "content": "content/direction.html"
+    },
+    "labelLines": [
+      "Định",
+      "hướng"
+    ],
+    "ringLabel": "Định hướng phát triển"
+  }
+]

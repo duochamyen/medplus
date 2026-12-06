@@ -1,0 +1,68 @@
+/* The existing home surface, header glass and animated scene keep their styles. */
+:root{--medplus-nav-height:52px}
+#medplusAppNav{width:100vw;max-width:none;left:0;right:auto;justify-content:flex-start;gap:8px;padding-left:4px!important;padding-right:calc(4px + var(--mp-root-scrollbar,0px))!important}
+#medplusAppNav #medplusNavBrandCluster{gap:2px}
+#medplusAppNav .medplus-herbal-nav-wrap,#medplusAppNav.mw-desktop .medplus-herbal-nav-wrap{width:var(--medplus-herbal-width,167px)!important;flex:0 0 var(--medplus-herbal-width,167px)!important;height:50px}
+#medplusAppNav #medplusHerbalBrand{height:50px}
+#medplusAppNav #medplusHospitalNavLogo,#medplusAppNav.mw-desktop #medplusHospitalNavLogo{width:100%;height:50px}
+#medplusAppNav #medplusWeatherButton{width:142px;flex-basis:142px;height:43px;padding:0 2px;gap:4px}
+#medplusAppNav #medplusWeatherButton .mw-icon{width:40px;height:40px;flex-basis:40px}
+#medplusAppNav #medplusWeatherTemperature{font-size:20px}
+#medplusAppNav #medplusWeatherPlace{max-width:92px}
+
+/* Each control group owns its outline. Padding stays equal when items hide. */
+#medplusAppNav::after{content:none!important;display:none!important}
+#medplusAppNav .medplus-controls-outline{--mp-controls-gap:4px;position:relative;height:42px;box-sizing:border-box;padding:0 8px!important;align-items:center;gap:var(--mp-controls-gap)!important;flex-wrap:nowrap!important;flex:0 0 auto!important;min-width:0!important;margin-left:0!important}
+#medplusAppNav .medplus-controls-outline::before{content:"";position:absolute;inset:0;border:1px solid var(--kd-border-color);border-radius:16px;box-sizing:border-box;background:rgba(255,255,255,.20);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);pointer-events:none;z-index:0}
+#medplusAppNav .medplus-controls-outline>button{position:relative;z-index:1}
+body.dark-mode #medplusAppNav .medplus-controls-outline::before{background:rgba(8,20,42,.48)!important}
+body.medplus-nav-light-only #medplusAppNav .medplus-controls-outline::before{background:rgba(255,255,255,.20)!important}
+body.medplus-aux-open:not(.dark-mode) #medplusAppNav .medplus-controls-outline::before,
+body.medplus-aux-open.dark-mode.medplus-nav-light-only #medplusAppNav .medplus-controls-outline::before{background:linear-gradient(135deg,#f4fbef 0,#edf7ea 55%,#e5f2e2 100%)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.medplus-aux-open.dark-mode #medplusAppNav .medplus-controls-outline::before{background:linear-gradient(135deg,#050807 0,#07110c 55%,#030504 100%)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.medplus-aux-open.dark-mode.medplus-nav-duocthu-sync #medplusAppNav .medplus-controls-outline::before{background:linear-gradient(135deg,#030504 0,#07110c 52%,#020302 100%)!important}
+body.medplus-aux-open.dark-mode.medplus-nav-light-only #medplusAppNav .medplus-controls-outline::before{background:linear-gradient(135deg,#f4fbef 0,#edf7ea 55%,#e5f2e2 100%)!important}
+#medplusAppNav #medplusDesktopNav{--mp-controls-gap:clamp(3px,.25vw,5px);max-width:var(--mp-controls-space,none)!important}
+#medplusAppNav #medplusDesktopNav>button[data-medplus-nav]{flex:0 0 auto!important;width:auto!important;min-width:0!important;padding-left:clamp(5px,.4vw,8px)!important;padding-right:clamp(5px,.4vw,8px)!important;font-size:clamp(12px,.8vw,13px)!important;letter-spacing:.1px;white-space:nowrap!important}
+#medplusAppNav #medplusDesktopNav .medplus-nav-label{white-space:nowrap!important;overflow-wrap:normal;word-break:normal;line-height:1.08}
+#medplusAppNav.mp-nav-wrap #medplusDesktopNav>button[data-medplus-nav]{flex:0 0 var(--mp-menu-width)!important;width:var(--mp-menu-width)!important}
+#medplusAppNav.mp-nav-wrap #medplusDesktopNav .medplus-nav-label{white-space:normal!important}
+#medplusAppNav .medplus-controls-outline .medplus-theme-control{flex-shrink:0!important}
+body.medplus-theme-unavailable #medplusAppNav .medplus-controls-outline .medplus-theme-control{display:none!important;margin:0!important}
+
+/* Search is a separate sibling of the outlined controls, anchored on the right. */
+#medplusAppNav #medplusNavSearchDock{display:flex;position:relative;align-items:center;justify-content:flex-end;flex:1 1 0;min-width:0;overflow:visible;z-index:2}
+#medplusAppNav #medplusNavSearchDock>.medplus-nav-search-wrap{flex:0 0 auto;margin:0!important;max-width:100%;justify-content:flex-end}
+#medplusAppNav.mw-desktop #medplusMobileNavSearchWrap,
+#medplusAppNav:not(.mw-desktop) #medplusNavSearchWrap{display:none!important}
+#medplusAppNav #medplusNavSearchDock .medplus-nav-search-pill{padding-left:7px!important;padding-right:7px!important}
+#medplusAppNav #medplusNavSearchDock .nav-search-icon{order:0}
+#medplusAppNav #medplusNavSearchDock input{order:1;margin-left:0!important;margin-right:0}
+#medplusAppNav #medplusNavSearchDock .open input{margin-left:8px!important;margin-right:0}
+#medplusAppNav #medplusNavSearchDock .nav-clear-btn{order:2;margin-left:6px;margin-right:0}
+#medplusAppNav #medplusNavSearchBox.open{width:min(230px,var(--medplus-nav-search-max-width,230px))}
+#medplusAppNav #medplusMobileNavSearchWrap:not(.mobile-portrait-open) #medplusMobileNavSearchBox.open{width:min(230px,var(--medplus-nav-search-max-width,230px))!important;max-width:none!important}
+#medplusAppNav #medplusMobileNavSearchBox input{font-size:16px}
+body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) #medplusNavSearchDock{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+@media(max-width:339px){#medplusAppNav:not(.mw-desktop) .medplus-herbal-nav-wrap{--medplus-herbal-width:156px}}
+@media(max-width:768px){
+  #medplusAppNav .medplus-controls-outline::before{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  body:not(.dark-mode):not(.medplus-aux-open) #medplusAppNav .medplus-controls-outline::before{background:rgba(244,252,240,.26)!important}
+}
+
+/* Only a field with less than 100px of usable inline space moves below the bar. */
+#medplusAppNav #medplusMobileNavSearchWrap.mobile-portrait-open{position:fixed!important;left:max(6px,env(safe-area-inset-left,0px))!important;right:max(8px,env(safe-area-inset-right,0px))!important;top:calc(var(--medplus-nav-height) + var(--medplus-nav-safe-top,0px) + 8px)!important;width:auto!important;max-width:none!important;height:42px!important;margin:0!important;z-index:9100!important;display:flex!important;pointer-events:auto!important}
+#medplusAppNav #medplusMobileNavSearchWrap.mobile-portrait-open .medplus-nav-search-pill{width:100%!important;max-width:none!important;height:42px!important;border-radius:999px!important;padding:0 12px!important;justify-content:flex-start!important;box-shadow:0 8px 24px rgba(27,94,32,.22)!important}
+#medplusAppNav #medplusMobileNavSearchWrap.mobile-portrait-open input{width:100%!important;opacity:1!important;pointer-events:auto!important}
+#medplusAppNav #medplusMobileNavSearchWrap.mobile-portrait-open #mobile-nav-search-results{top:calc(100% + 8px)!important;left:0!important;right:0!important;width:100%!important;max-height:calc(100vh - var(--medplus-nav-height) - var(--medplus-nav-safe-top,0px) - 82px)!important;overflow-y:auto!important}
+
+/* Match the side clearance to the vertical clearance of the 35px burger. */
+#medplusAppNav #medplusMobileActions.medplus-controls-outline{padding-left:3.5px!important;padding-right:3.5px!important}
+
+/* With only the hamburger visible, use the outer navbar background. */
+body.medplus-theme-unavailable #medplusAppNav #medplusMobileActions.medplus-controls-outline::before{content:none!important;display:none!important}
+
+/* The home search and tool group scroll with the light mobile page. */
+@media (max-width:1024px), (min-width:601px) and (pointer:coarse) and (orientation:portrait), (min-width:601px) and (pointer:coarse) and (orientation:landscape) and (max-width:1099px), (hover:none) and (pointer:coarse) and (orientation:landscape) and (max-height:600px){
+  body:not(.dark-mode) #medplusMainScroll #searchArea{position:relative!important;top:auto!important}
+}

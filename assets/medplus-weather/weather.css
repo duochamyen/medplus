@@ -1,0 +1,195 @@
+/* Weather is a separate, desktop-only companion to the KHOA DƯỢC mark. */
+#medplusNavBrandCluster{position:relative;display:flex;align-items:center;gap:8px;flex:0 0 auto;min-width:0;overflow:visible;z-index:1}
+#medplusWeatherButton{display:none;align-items:center;gap:6px;flex:0 0 154px;width:154px;height:45px;margin:0;padding:1px 5px;border:0;border-radius:13px;background:transparent;box-shadow:none;color:#164e32;font:inherit;text-align:left;cursor:pointer;appearance:none;overflow:visible}
+#medplusAppNav.mw-weather-visible #medplusWeatherButton{display:flex}
+body.dark-mode:not(.medplus-nav-light-only) #medplusWeatherButton{color:#d8f8ed}
+body.medplus-nav-light-only #medplusWeatherButton{color:#164e32}
+#medplusWeatherButton:hover{background:rgba(100,160,120,.09)}
+#medplusWeatherButton:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+#medplusWeatherButton .mw-icon{flex:0 0 42px;width:42px;height:42px}
+.mw-button-copy{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
+#medplusWeatherTemperature{font-family:inherit;font-weight:650;font-size:21px;line-height:1.1;letter-spacing:-.4px;white-space:nowrap}
+#medplusWeatherPlace{max-width:96px;font-size:14px;font-weight:650;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:1;color:inherit}
+#medplusAppNav.mw-desktop .medplus-herbal-nav-wrap{width:224px!important;flex-basis:224px!important}
+#medplusAppNav.mw-desktop #medplusHospitalNavLogo{width:224px;height:53px}
+#medplusAppNav.mw-compact #medplusDesktopNav{flex:0 0 auto!important;min-width:0!important;max-width:none!important;margin-left:auto!important;gap:4px!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav]{flex:0 0 var(--mw-menu-unit,86px)!important;min-width:0!important;padding-left:5px!important;padding-right:5px!important;font-size:12px!important;letter-spacing:.1px}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="medplus"]{flex-basis:calc(var(--mw-menu-unit,86px) * 1.05)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="chuyenmon"]{flex-basis:calc(var(--mw-menu-unit,86px) * 1.5)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="phacdieutri"]{flex-basis:calc(var(--mw-menu-unit,86px) * 1.35)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="canhgiacduoc"]{flex-basis:calc(var(--mw-menu-unit,86px) * 1.35)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="duocthu"],#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="lichtruc"]{flex-basis:calc(var(--mw-menu-unit,86px) * .655)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav>button[data-medplus-nav="lienhe"]{flex-basis:calc(var(--mw-menu-unit,86px) * .7)!important}
+#medplusAppNav.mw-compact #medplusDesktopNav .medplus-nav-label{width:100%;min-width:0;white-space:normal!important;line-height:1.08;word-break:normal;overflow-wrap:normal}
+#medplusAppNav.mw-compact #medplusDesktopNav .medplus-theme-control{flex-shrink:0!important}
+body.medplus-launch-intro-running #medplusWeatherButton{opacity:0;pointer-events:none}
+/* Volumetric cloud photography plus independently animated shaded components. */
+.mw-icon{position:relative;display:inline-block;width:54px;height:54px;flex-shrink:0;isolation:isolate;vertical-align:middle;pointer-events:none;overflow:visible}
+.mw-icon>svg{position:absolute;width:100%;height:100%;left:0;top:0;overflow:visible}
+.mw-icon .mw-cloud{position:absolute;width:96%;height:auto!important;max-width:none!important;max-height:none!important;left:3%;top:29%;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(17,48,78,.14));animation:mwCloudDrift 5.4s ease-in-out infinite;transform-origin:50% 70%;z-index:2}
+.mw-icon.mw-night .mw-cloud{filter:brightness(.8) saturate(.8) drop-shadow(0 2px 3px rgba(0,0,0,.18))}
+.mw-icon.mw-storm .mw-cloud{filter:brightness(.52) saturate(.65) drop-shadow(0 3px 2px rgba(0,0,0,.22))}
+.mw-icon .mw-sun,.mw-icon .mw-moon{width:74%;height:74%;left:0;top:-1%;z-index:0}
+.mw-icon.mw-clear .mw-sun,.mw-icon.mw-clear .mw-moon{width:96%;height:96%;left:2%;top:0}
+.mw-sun-rays{transform-origin:50px 50px;animation:mwSunTurn 18s linear infinite}.mw-sun{animation:mwSunBreathe 3.8s ease-in-out infinite}.mw-sun-halo{position:absolute;inset:0;z-index:-1;border-radius:50%;background:radial-gradient(circle,#ffe78255 20%,#ffd95b26 46%,#ffe27200 68%);animation:mwSunGlow 3.8s ease-in-out infinite}.mw-cloud-back{width:68%!important;left:30%!important;top:19%!important;z-index:1!important;opacity:.78;animation-name:mwCloudBack!important;animation-duration:7.2s!important}
+.mw-moon{animation:mwMoonFloat 6s ease-in-out infinite}
+.mw-star{transform-origin:center;animation:mwStarGlow 3.8s ease-in-out infinite}
+.mw-star:nth-child(2){animation-delay:-1.2s}
+.mw-rain-drop{animation:mwRainFall 1.05s linear infinite;transform-box:fill-box;transform-origin:center}
+.mw-rain-drop:nth-child(2){animation-delay:-.35s}.mw-rain-drop:nth-child(3){animation-delay:-.7s}
+.mw-bolt{animation:mwThunder 5.4s ease-in-out infinite;transform-origin:52px 70px}
+.mw-snowflake{animation:mwSnowFall 3.1s ease-in-out infinite}.mw-snowflake:nth-child(2){animation-delay:-1.6s}
+.mw-fog-line{animation:mwFogMove 4.6s ease-in-out infinite}
+@keyframes mwCloudDrift{0%,100%{transform:translate3d(-7%,2%,0)}50%{transform:translate3d(6%,-4%,0)}}
+@keyframes mwCloudBack{0%,100%{transform:translate3d(7%,-2%,0)}50%{transform:translate3d(-7%,3%,0)}}
+@keyframes mwSunBreathe{0%,100%{transform:scale(.95)}50%{transform:scale(1.03)}}
+@keyframes mwSunGlow{0%,100%{opacity:.48;transform:scale(.9)}50%{opacity:1;transform:scale(1.18)}}
+@keyframes mwSunTurn{to{transform:rotate(360deg)}}
+@keyframes mwMoonFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2%) rotate(3deg)}}
+@keyframes mwStarGlow{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes mwRainFall{0%{opacity:0;transform:translate(3px,-4px)}18%{opacity:.95}85%{opacity:.8}100%{opacity:0;transform:translate(-4px,13px)}}
+@keyframes mwThunder{0%,78%,100%{opacity:.6;transform:translateY(0)}81%,85%{opacity:1;transform:translateY(1px)}83%{opacity:.76}}
+@keyframes mwSnowFall{0%{opacity:0;transform:translate(2px,-3px) rotate(0)}25%{opacity:1}100%{opacity:0;transform:translate(-3px,13px) rotate(70deg)}}
+@keyframes mwFogMove{0%,100%{transform:translateX(-2px);opacity:.65}50%{transform:translateX(3px);opacity:.9}}
+
+.mw-heavy .mw-rain-drop{animation-duration:.72s}.mw-drizzle .mw-rain-drop{animation-duration:1.6s;opacity:.75}
+.mw-hail-stone{animation:mwHailFall 1.35s ease-in infinite}.mw-hail-stone:nth-child(2){animation-delay:-.45s}.mw-hail-stone:nth-child(3){animation-delay:-.9s}
+.mw-wind-streak{animation:mwWindPass 2.4s ease-in-out infinite}.mw-wind-streak:nth-child(2){animation-delay:-1.2s}
+@keyframes mwHailFall{0%{opacity:0;transform:translate(3px,-8px)}18%{opacity:1}78%{opacity:1;transform:translate(-3px,9px)}100%{opacity:0;transform:translate(-5px,6px)}}
+@keyframes mwWindPass{0%{opacity:0;transform:translateX(-8px)}35%{opacity:.85}100%{opacity:0;transform:translateX(13px)}}
+/* A bounded card with page controls; no horizontal or vertical scrolling. */
+#medplusWeatherModal[hidden],#medplusWeatherModal [hidden]{display:none!important}
+#medplusWeatherModal,#medplusWeatherModal *{box-sizing:border-box}
+#medplusWeatherModal{position:fixed;inset:0;z-index:13000;display:grid;place-items:center;padding:16px;background:rgba(7,22,33,.46);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:Arial,"Segoe UI",sans-serif;overflow:hidden}
+.mw-sheet{--mw-ink:#12334a;--mw-muted:#425e71;--mw-card:rgba(255,255,255,.72);--mw-line:rgba(255,255,255,.8);--mw-control:rgba(255,255,255,.64);position:relative;isolation:isolate;display:grid;grid-template-rows:34px 150px 44px 34px minmax(0,1fr) 30px;gap:8px;width:min(820px,100%);height:min(690px,calc(100vh - 32px));height:min(690px,calc(100dvh - 32px));padding:18px 24px 16px;border:1px solid rgba(255,255,255,.7);border-radius:34px;background:linear-gradient(165deg,#146da1 0%,#267eaf 32%,#b9d7e4 44%,#e8eff0 58%,#e6e9e9 100%);box-shadow:0 26px 90px #071e3340;color:var(--mw-ink);overflow:hidden}
+.mw-sheet[data-sky="rain"]{background:linear-gradient(165deg,#365b77 0%,#7399b0 28%,#bfcfd7 45%,#e5ecee 64%,#e6e9e9)}
+.mw-sheet[data-sky="night"],.mw-sheet[data-sky="storm"]{--mw-ink:#f0f7ff;--mw-muted:#c1d4e5;--mw-card:rgba(28,54,76,.84);--mw-line:rgba(192,222,245,.18);--mw-control:rgba(32,63,87,.9);border-color:rgba(197,224,245,.25);background:linear-gradient(165deg,#122c50 0%,#244d70 30%,#203d54 50%,#112b3e 100%)}
+.mw-sheet[data-sky="storm"]{background:linear-gradient(160deg,#293955,#4d617b 32%,#253e55 60%,#142b40)}
+.mw-sheet[data-sky="partly"]{background:linear-gradient(165deg,#467e9e 0%,#739db2 32%,#c6d8df 45%,#edf1f1 64%,#e6eaec)}
+.mw-sheet[data-sky="cloudy"]{background:linear-gradient(165deg,#526b7c 0%,#879ba7 32%,#c7d0d5 45%,#e8edef 64%,#e3e8eb)}
+.mw-sheet[data-sky="fog"]{background:linear-gradient(165deg,#627786 0%,#91a4af 30%,#d2dce1 48%,#edf1f2 70%,#e5ebed)}
+.mw-sheet[data-sky="snow"]{background:linear-gradient(165deg,#4e7795 0%,#8eaec5 32%,#d2e2ec 48%,#f2f6f8 70%,#e8eff4)}
+.mw-sheet[data-sky="night"][data-weather="rain"],.mw-sheet[data-sky="night"][data-weather="cloudy"],.mw-sheet[data-sky="night"][data-weather="fog"]{background:linear-gradient(165deg,#172533,#354653 32%,#263a49 60%,#162a3b)}
+.mw-toolbar,.mw-toolbar>div{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff}
+.mw-toolbar>span{font-size:14px;font-weight:700;letter-spacing:1.5px}
+.mw-refresh{border:0;background:rgba(255,255,255,.17);color:#fff;border-radius:20px;padding:8px 14px;font:600 14px/1 Arial,sans-serif;cursor:pointer}
+.mw-close{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid #ffffff66;border-radius:50%;background:#ffffff26;color:#fff;font:300 28px/1 Arial,sans-serif;cursor:pointer}
+.mw-sheet button:focus-visible,.mw-sheet input:focus-visible,.mw-sheet a:focus-visible{outline:3px solid #67b7e1;outline-offset:2px}
+.mw-hero{position:relative;display:grid;grid-template-columns:1fr 1.35fr 134px;align-items:center;gap:14px;color:#fff;min-height:0}
+.mw-sky-arc{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.mw-place-heading{text-align:center;align-self:start;padding-top:12px;min-width:0}
+#mwTitle{margin:0;font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.5px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#mwLocalDate{font-size:16px;margin:9px 0 8px;line-height:1.2;font-weight:500}
+#mwLocalTime{font-size:20px;line-height:1.3;font-weight:500}
+#mwTemperature{font-size:76px;line-height:1.02;font-weight:400;letter-spacing:-4px}
+#mwDescription{font-size:18px;line-height:1.25;margin-top:4px;font-weight:600}
+#mwMinMax{font-size:14px;line-height:1.4;margin-top:6px;white-space:nowrap}
+#mwHeroIcon{display:block;width:134px;height:134px;align-self:center}
+#mwHeroIcon>.mw-icon{width:100%;height:100%}
+.mw-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;background:var(--mw-control);border:1px solid var(--mw-line);border-radius:24px;min-height:0}
+.mw-tabs>button{border:0;border-radius:20px;background:transparent;color:var(--mw-muted);font:600 16px/1.2 Arial,sans-serif;padding:4px;min-width:0;cursor:pointer}
+.mw-tabs>button[aria-selected="true"]{background:#fff;color:#164f6f;box-shadow:0 2px 8px #173b5112}
+.mw-sheet[data-sky="night"] .mw-tabs>button[aria-selected="true"],.mw-sheet[data-sky="storm"] .mw-tabs>button[aria-selected="true"]{background:#477b9d;color:#fff}
+.mw-status{display:flex;align-items:center;justify-content:center;min-height:0;margin:0;padding:0 4px;text-align:center;color:var(--mw-muted);font-size:14px;line-height:17px;overflow:hidden}
+.mw-status:not(:empty){background:var(--mw-card);border-radius:12px}
+.mw-status[data-error="true"]{color:#8a411b;font-weight:600}
+.mw-sheet[data-sky="night"] .mw-status[data-error="true"],.mw-sheet[data-sky="storm"] .mw-status[data-error="true"]{color:#ffdaaf}
+.mw-panels,.mw-panel{min-width:0;min-height:0;overflow:hidden}
+.mw-panel{height:100%}
+.mw-overview{display:grid;grid-template-rows:minmax(0,1fr) 30px;gap:8px}
+.mw-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;min-height:0}
+.mw-metric{display:flex;flex-direction:column;justify-content:center;padding:13px 16px;border:1px solid var(--mw-line);border-radius:24px;background:var(--mw-card);min-width:0;min-height:0;overflow:hidden}
+.mw-metric-label{font-size:15px;line-height:1.2;font-weight:600;color:var(--mw-muted)}
+.mw-metric-value{font-size:31px;line-height:1.15;font-weight:600;letter-spacing:-.7px;margin-top:7px;white-space:nowrap}
+.mw-metric-note{font-size:14px;line-height:1.25;color:var(--mw-muted);margin-top:5px;white-space:nowrap}
+.mw-sun-times{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1.3;font-weight:500;white-space:nowrap;color:var(--mw-muted)}
+.mw-forecast{display:grid;grid-template-rows:26px minmax(0,1fr) 36px;gap:8px}
+.mw-view-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;min-width:0}
+.mw-view-heading h3{font-size:18px;line-height:1.2;margin:0;font-weight:700}
+.mw-view-heading>span{font-size:14px;color:var(--mw-muted);white-space:nowrap}
+.mw-hourly{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;min-height:0;overflow:hidden}
+.mw-hour{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:10px 4px;border:1px solid var(--mw-line);border-radius:22px;background:var(--mw-card);min-width:0;min-height:0;font-size:16px;font-weight:600;overflow:hidden}
+.mw-hour>.mw-icon{width:58px;height:58px}
+.mw-hour-temp{font-size:28px;font-weight:600;line-height:1.1}
+.mw-hour-rain{font-size:15px;font-weight:500;min-height:18px;color:#226690}
+.mw-sheet[data-sky="night"] .mw-hour-rain,.mw-sheet[data-sky="storm"] .mw-hour-rain{color:#b4deff}
+.mw-daily{display:grid;grid-auto-rows:minmax(0,1fr);min-height:0;overflow:hidden;border-radius:22px;border:1px solid var(--mw-line);background:var(--mw-card);padding:0 16px}
+.mw-day{display:grid;grid-template-columns:100px 42px 42px minmax(25px,1fr) 44px;align-items:center;gap:12px;min-width:0;min-height:0;border-top:1px solid var(--mw-line);font-size:17px;font-weight:600}
+.mw-day:first-child{border:0}.mw-day>.mw-icon{width:42px;height:42px}.mw-day-min{color:var(--mw-muted);text-align:right}.mw-day-max{text-align:right}
+.mw-day-track{position:relative;height:6px;border-radius:6px;background:#7c9cb433;overflow:hidden}
+.mw-day-range{position:absolute;height:100%;border-radius:6px;background:linear-gradient(90deg,#55b3df,#e8ba50,#ec9763)}
+.mw-pager{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:var(--mw-muted);min-height:0}
+.mw-pager button,.mw-action{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--mw-line);border-radius:18px;padding:7px 13px;background:var(--mw-control);color:var(--mw-ink);font:600 15px/1.1 Arial,sans-serif;cursor:pointer;min-height:32px}
+.mw-sheet button:disabled{opacity:.42;cursor:default}
+.mw-places{display:grid;grid-template-rows:38px 44px minmax(0,1fr) 32px;gap:10px}
+.mw-place-actions{display:flex;align-items:center;gap:16px;min-width:0}
+#mwChosenPlace{font-size:16px;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mw-place-form{display:flex;gap:10px;min-width:0}
+.mw-place-form input{width:100%;min-width:0;padding:10px 16px;border:1px solid var(--mw-line);border-radius:22px;background:var(--mw-card);color:var(--mw-ink);font:400 16px/1.2 Arial,sans-serif;outline:none}
+.mw-place-form input::placeholder{color:var(--mw-muted);opacity:1}
+.mw-place-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:10px;min-height:0;overflow:hidden;font-size:16px;color:var(--mw-muted)}
+.mw-place-result{min-width:0;min-height:0;border:1px solid var(--mw-line);border-radius:19px;text-align:left;padding:8px 14px;background:var(--mw-card);color:var(--mw-ink);font:600 16px/1.3 Arial,sans-serif;cursor:pointer;overflow:hidden}
+.mw-place-result small{display:block;color:var(--mw-muted);font-size:14px;font-weight:400;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin-top:3px}
+.mw-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;line-height:1.3;color:var(--mw-muted);min-width:0;overflow:hidden;white-space:nowrap}
+.mw-footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+body.kd-weather-modal-open #medplusMainScroll{overflow-y:hidden!important;pointer-events:none}
+body.kd-weather-modal-open .mw-icon *,body.perf-mode .mw-icon *,body.page-hidden .mw-icon *,.mw-paused .mw-icon *,#medplusAppNav.nav-hidden .mw-icon *{animation-play-state:paused!important}
+body.kd-weather-modal-open #medplusWeatherModal .mw-icon *{animation-play-state:running!important}
+body.perf-mode #medplusWeatherModal .mw-icon *,body.page-hidden #medplusWeatherModal .mw-icon *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.mw-icon *{animation:none!important}}
+@media(max-width:1099px){#medplusWeatherButton{display:none!important}}
+@media(max-height:680px){#medplusWeatherModal{padding:8px}.mw-sheet{height:calc(100vh - 16px);height:calc(100dvh - 16px);max-height:590px;padding:10px 18px;grid-template-rows:30px 92px 38px 30px minmax(0,1fr) 24px;gap:4px;border-radius:26px}.mw-hero{grid-template-columns:1fr 1.35fr 88px}#mwHeroIcon{width:88px;height:88px}#mwTemperature{font-size:54px}#mwTitle{font-size:24px}.mw-place-heading{padding-top:4px}#mwLocalDate{font-size:15px;margin:5px 0}#mwLocalTime{font-size:16px}#mwDescription{font-size:16px}#mwMinMax{margin-top:3px}.mw-overview{grid-template-rows:minmax(0,1fr) 22px;gap:4px}.mw-metrics{gap:7px}.mw-metric{padding:7px 12px;border-radius:18px}.mw-metric-label{font-size:14px}.mw-metric-value{font-size:25px;margin-top:3px}.mw-metric-note{display:none}.mw-sun-times{font-size:14px}.mw-forecast{grid-template-rows:22px minmax(0,1fr) 32px;gap:5px}.mw-hour{gap:4px;padding:6px 3px}.mw-hour>.mw-icon{width:42px;height:42px}.mw-hour-temp{font-size:24px}.mw-hour-rain{font-size:14px}.mw-day{font-size:16px}.mw-places{grid-template-rows:32px 38px minmax(0,1fr) 28px;gap:5px}.mw-action,.mw-pager button{min-height:28px;padding:5px 12px}.mw-place-result{padding:6px 12px}.mw-place-result small{font-size:14px;margin-top:1px}}
+@media(max-width:600px){.mw-sheet{padding-left:12px;padding-right:12px;border-radius:26px}.mw-hero{grid-template-columns:1fr 1.2fr 78px;gap:8px}#mwHeroIcon{width:78px;height:78px}#mwTitle{font-size:22px}#mwLocalDate{font-size:14px}#mwTemperature{font-size:58px}#mwMinMax{font-size:13px}.mw-tabs>button{font-size:15px}.mw-metrics{gap:8px}.mw-metric{padding:9px 10px;border-radius:18px}.mw-metric-value{font-size:24px}.mw-metric-label{font-size:14px}.mw-metric-note{display:none}.mw-sun-times{font-size:13px}.mw-day{grid-template-columns:80px 36px 35px minmax(15px,1fr) 36px;gap:6px;font-size:16px}.mw-hourly{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}.mw-place-actions{gap:8px}#mwChosenPlace{font-size:14px}.mw-place-result{font-size:15px}.mw-footer{font-size:12px}}
+
+.mw-compact-summary{display:none}
+@media(max-height:460px){.mw-sheet{padding:8px 18px;grid-template-rows:26px 70px 36px 28px minmax(0,1fr) 22px;gap:3px}.mw-hero{grid-template-columns:1fr 1.35fr 66px}#mwHeroIcon{width:66px;height:66px}#mwTemperature{font-size:44px}#mwDescription{font-size:16px}#mwMinMax,#mwLocalDate{display:none}#mwTitle{font-size:22px}#mwLocalTime{font-size:16px}.mw-place-heading{padding-top:5px}.mw-hour>.mw-icon{width:38px;height:38px}}
+@media(max-height:400px){.mw-sheet{grid-template-rows:26px 0 36px 28px minmax(0,1fr) 22px}.mw-hero{display:none}.mw-toolbar>span:first-child{display:none}.mw-toolbar>.mw-compact-summary{display:block;font-size:17px;letter-spacing:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}
+/* Photographic celestial bodies and natural atmospheric motion. */
+.mw-sun-photo,.mw-moon-photo{position:absolute;display:block;width:76%;height:76%;left:-2%;top:-3%;object-fit:contain;max-width:none!important;max-height:none!important;z-index:0;pointer-events:none}
+.mw-clear .mw-sun-photo,.mw-clear .mw-moon-photo{width:100%;height:100%;left:0;top:0}
+.mw-sun-photo{animation:mwSolarLight 6.2s ease-in-out infinite}
+.mw-moon-photo{animation:mwLunarHaze 8s ease-in-out infinite}
+.mw-night-stars{position:absolute;inset:0;z-index:0}.mw-night-stars i{position:absolute;width:1.6%;height:1.6%;border-radius:50%;background:#f2f4e8;box-shadow:0 0 3px #e6efffa6;animation:mwNightTwinkle 4.6s ease-in-out infinite}.mw-night-stars i:nth-child(1){left:85%;top:20%}.mw-night-stars i:nth-child(2){left:92%;top:46%;width:1.2%;height:1.2%;animation-delay:-1.5s}.mw-night-stars i:nth-child(3){left:76%;top:9%;width:1%;height:1%;animation-delay:-3s}
+.mw-lightning-photo{filter:drop-shadow(0 0 2px #afdcff);animation:mwLightningFlash 6.4s linear infinite}
+.mw-mist{position:absolute;width:115%;height:auto;max-width:none!important;max-height:none!important;left:-8%;top:32%;opacity:.65;filter:blur(1px);transform-origin:center;animation:mwNaturalFog 7s ease-in-out infinite;z-index:2}
+.mw-mist-back{top:43%;opacity:.4;animation-delay:-3.5s;animation-duration:9s}
+.mw-day .mw-rain path{stroke:#638fa5}body.dark-mode .mw-day .mw-rain path{stroke:#cfebf7}
+@keyframes mwSolarLight{0%,100%{filter:brightness(1) drop-shadow(0 0 1px #ffdb6f33)}50%{filter:brightness(1.08) drop-shadow(0 0 3px #ffe28e77)}}
+@keyframes mwLunarHaze{0%,100%{filter:brightness(1)}50%{filter:brightness(1.06)}}
+@keyframes mwNightTwinkle{0%,100%{opacity:.35}50%{opacity:.9}}
+@keyframes mwLightningFlash{0%,78%,87%,100%{opacity:0}80%,84%{opacity:1}82%{opacity:.25}}
+@keyframes mwNaturalFog{0%,100%{transform:translateX(-5%) scaleY(.42)}50%{transform:translateX(7%) scaleY(.45)}}
+#medplusWeatherDialog #mwClose{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;height:34px;min-width:34px;min-height:34px;padding:0;margin:0;line-height:0;transform:none;box-sizing:border-box}
+#medplusWeatherDialog #mwClose svg{position:static;display:block;flex:0 0 22px;width:22px;height:22px;margin:0;padding:0;transform:none}
+#mwProvinceFilter{flex:0 0 165px;min-width:0;width:165px;padding:8px 11px;border:1px solid var(--mw-line);border-radius:20px;background:var(--mw-card);color:var(--mw-ink);font:500 14px/1.2 Arial,sans-serif}
+#mwProvinceFilter option{background:#f0f5f8;color:#12334a}
+@media(max-width:600px){#mwProvinceFilter{width:130px;flex-basis:130px;padding-left:8px;padding-right:5px}}
+@media(prefers-reduced-motion:reduce){.mw-icon *{animation:none!important}}
+
+.mw-icon img{image-rendering:auto}
+#mwProvinceFilter:focus-visible{outline:3px solid #67b7e1;outline-offset:2px}
+
+/* Original neutral glass controls follow the weather palette. */
+.mw-sheet .mw-action:hover,.mw-sheet .mw-pager button:not(:disabled):hover,.mw-sheet .mw-refresh:hover{filter:brightness(1.08)}
+.mw-clear.mw-thin-cloud .mw-sun-photo,.mw-clear.mw-thin-cloud .mw-moon-photo{width:76%;height:76%;left:-2%;top:-3%}
+.mw-thin-cloud .mw-cloud{opacity:.74}.mw-thin-cloud .mw-cloud-back{opacity:.38}
+#mwMoonPhase{display:block;font-size:13px;line-height:1.3;margin-top:6px;color:#e6eef7;white-space:nowrap}
+#mwMoonPhase:empty{display:none}
+@media(max-height:680px){#mwMoonPhase{display:none}}
+
+/* The moon is SVG, so explicitly size it after the generic weather SVG rule. */
+.mw-icon>.mw-moon-photo{width:76%;height:76%;left:-2%;top:-3%}
+.mw-icon.mw-clear>.mw-moon-photo{width:100%;height:100%;left:0;top:0}
+.mw-icon.mw-thin-cloud>.mw-moon-photo{width:76%;height:76%;left:-2%;top:-3%}
+
+/* All temperature values explicitly use the requested Celsius unit. */
+#mwTemperature{white-space:nowrap}
+#mwTemperature .mw-temperature-unit{display:inline-block;font-size:.38em;vertical-align:top;line-height:1.45;letter-spacing:0;margin-left:.06em}
+.mw-hour-temp,.mw-day-min,.mw-day-max{white-space:nowrap}
+@media(max-width:600px){#mwTemperature{font-size:clamp(32px,8.5vw,58px)}.mw-day{grid-template-columns:72px 32px 48px minmax(8px,1fr) 48px;gap:4px}}
+
+/* Keep layout space while the first navbar logo construction finishes. */
+#medplusWeatherButton{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(3px);transition:opacity .9s ease .15s,transform .9s ease .15s}
+#medplusAppNav.mw-logo-ready #medplusWeatherButton{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+body.perf-mode #medplusWeatherButton{transition:none}
+@media(prefers-reduced-motion:reduce){#medplusWeatherButton{transition:none;transform:none}}

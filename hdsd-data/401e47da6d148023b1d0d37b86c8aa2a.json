@@ -1,0 +1,4745 @@
+{
+  "page": {
+    "object": "page",
+    "id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a",
+    "created_time": "2026-10-22T03:50:00.000Z",
+    "last_edited_time": "2026-10-22T07:02:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "21be47da-6d14-8116-8431-000b9a5b10cb",
+      "database_id": "21be47da-6d14-8185-8715-cda724accac6"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "M",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "M",
+            "href": null
+          }
+        ]
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1J2_1lUIgh00UW6yryr1p10BVKhkE5aOB/view?usp=drive_link"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": " Ambroxol hydrochloride ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Ambroxol hydrochloride ",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "30mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "30mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "MEDOVENT 30mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "MEDOVENT 30mg",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/MEDOVENT-30mg-401e47da6d148023b1d0d37b86c8aa2a",
+    "public_url": "https://deep-cathedral-d4a.notion.site/MEDOVENT-30mg-401e47da6d148023b1d0d37b86c8aa2a",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8058-abff-c733ba327ee8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80d5-8fc6-e19e21cfb71e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T07:02:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-10-22T13:08:47.521Z"
+        },
+        "_proxy": true,
+        "_blockId": "401e47da-6d14-80d5-8fc6-e19e21cfb71e"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-809f-91ff-e78823bc28d4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_2",
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "MEDOVENT 30mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "MEDOVENT 30mg",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8034-bec6-fdea3c677f20",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ambroxol hydrochloride 30 mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ambroxol hydrochloride 30 mg",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8051-b446-c5ae0305fb6a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Để xa tầm tay trẻ em.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Để xa tầm tay trẻ em.",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "gray_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8067-bdf2-e3ba52086c37",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8051-b446-c5ae0305fb6a"
+          },
+          "created_time": "2026-10-22T03:54:00.000Z",
+          "last_edited_time": "2026-10-22T03:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8032-bf3b-c1d898348474",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8051-b446-c5ae0305fb6a"
+          },
+          "created_time": "2026-10-22T03:54:00.000Z",
+          "last_edited_time": "2026-10-22T03:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không dùng quá liều chỉ định.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không dùng quá liều chỉ định.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8066-974b-dd98e06bcd09",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8051-b446-c5ae0305fb6a"
+          },
+          "created_time": "2026-10-22T03:54:00.000Z",
+          "last_edited_time": "2026-10-22T03:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80bc-a8f6-c5de568b0d7b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8051-b446-c5ae0305fb6a"
+          },
+          "created_time": "2026-10-22T03:54:00.000Z",
+          "last_edited_time": "2026-10-22T03:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không sử dụng thuốc đã quá hạn dùng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không sử dụng thuốc đã quá hạn dùng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8031-8ded-c05270e19222",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:56:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN CÔNG THỨC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN CÔNG THỨC THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8045-bf87-c6f6ab72f63a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8031-8ded-c05270e19222"
+          },
+          "created_time": "2026-10-22T03:56:00.000Z",
+          "last_edited_time": "2026-10-22T03:56:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần dược chất: Mỗi viên chứa ambroxol hydrochloride 30mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần dược chất: Mỗi viên chứa ambroxol hydrochloride 30mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-806b-a921-e79cb963c2bc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8031-8ded-c05270e19222"
+          },
+          "created_time": "2026-10-22T03:56:00.000Z",
+          "last_edited_time": "2026-10-22T03:56:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần tá dược: Lactose, microcrystalline cellulose, sodium carboxymethylcellulose, silicon dioxide và magnesium stearate.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần tá dược: Lactose, microcrystalline cellulose, sodium carboxymethylcellulose, silicon dioxide và magnesium stearate.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-809a-916e-d12937549ede",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:56:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-809d-8cd3-ffdbed257229",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809a-916e-d12937549ede"
+          },
+          "created_time": "2026-10-22T03:56:00.000Z",
+          "last_edited_time": "2026-10-22T03:56:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dạng bào chế: Viên nén.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dạng bào chế: Viên nén.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-801c-853c-c3ae7525828f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809a-916e-d12937549ede"
+          },
+          "created_time": "2026-10-22T03:56:00.000Z",
+          "last_edited_time": "2026-10-22T03:56:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mô tả sản phẩm Viên nén tròn dẹt, màu trắng, có khắc vạch, đường kính 8 mm.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mô tả sản phẩm Viên nén tròn dẹt, màu trắng, có khắc vạch, đường kính 8 mm.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-803a-819a-ce5492d5463e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:57:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-809c-a2e5-c2677ec7d46a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803a-819a-ce5492d5463e"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Medovent 30mg được chỉ định làm loãng đờm trong các đợt cấp và mạn tính của bệnh lý đường hô hấp có liên quan đến sự tiết chất nhầy bất thường và sự vận chuyển chất nhầy bị suy giảm; đặc biệt trong đợt cấp của viêm phế quản mạn, hen phế quản.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Medovent 30mg được chỉ định làm loãng đờm trong các đợt cấp và mạn tính của bệnh lý đường hô hấp có liên quan đến sự tiết chất nhầy bất thường và sự vận chuyển chất nhầy bị suy giảm; đặc biệt trong đợt cấp của viêm phế quản mạn, hen phế quản.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-805c-af63-c3f0d4f934ad",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:57:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU DÙNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8031-9f85-e0280eeef73a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-800e-9500-c54de8edb096",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người lớn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người lớn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8059-ae39-c9cd935c3596",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều khuyến cáo ambroxol hydrochloride 30 mg (1 viên) ngày 3 lần; hiệu quả điều trị có thể được tăng lên khi dùng mỗi lần 2 viên, ngày 2 lần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều khuyến cáo ambroxol hydrochloride 30 mg (1 viên) ngày 3 lần; hiệu quả điều trị có thể được tăng lên khi dùng mỗi lần 2 viên, ngày 2 lần.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80fc-8727-e9e6083abdea",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8097-9fb9-fbb85e5d21fa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em trên 12 tuổi: Dùng như liều khuyến cáo ở người lớn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em trên 12 tuổi: Dùng như liều khuyến cáo ở người lớn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80d3-a05c-e3adef503dd2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em từ 6 đến 12 tuổi: Liều khuyến cáo ambroxol hydrochloride 15 mg (1/2 viên) ngày 2 hoặc 3 lần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em từ 6 đến 12 tuổi: Liều khuyến cáo ambroxol hydrochloride 15 mg (1/2 viên) ngày 2 hoặc 3 lần.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c6-8932-d8efea7f7ac6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em dưới 6 tuổi: Liều dùng của ambroxol hydrochloride dạng viên nén chưa được thiết lập cho trẻ em dưới 6 tuổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em dưới 6 tuổi: Liều dùng của ambroxol hydrochloride dạng viên nén chưa được thiết lập cho trẻ em dưới 6 tuổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80d7-a1dd-ea95adc88647",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80cc-88b0-cd4821bcca39",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805c-af63-c3f0d4f934ad"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc Medovent 30mg được chỉ định dùng đường uống và nên uống thuốc với một lượng nước vừa phải; có thể uống cùng hoặc không cùng với thức ăn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc Medovent 30mg được chỉ định dùng đường uống và nên uống thuốc với một lượng nước vừa phải; có thể uống cùng hoặc không cùng với thức ăn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8057-81f2-e1c4552caff9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:57:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8055-971c-dec2df559a0b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8057-81f2-e1c4552caff9"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân có tiền sử mẫn cảm với ambroxol hydrochloride, với bất kỳ tá dược của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân có tiền sử mẫn cảm với ambroxol hydrochloride, với bất kỳ tá dược của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c2-a9b1-ffa7ef762e17",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8057-81f2-e1c4552caff9"
+          },
+          "created_time": "2026-10-22T03:57:00.000Z",
+          "last_edited_time": "2026-10-22T03:57:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân loét dạ dày - tá tràng tiến triển.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân loét dạ dày - tá tràng tiến triển.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80ef-bc54-cb6e6022e2db",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:54:00.000Z",
+      "last_edited_time": "2026-10-22T03:58:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8019-b7de-c7512c68a2aa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong chỉ định điều trị bệnh lý đường hô hấp, chỉ nên dùng thuốc Medovent 30mg trong thời gian ngắn (khoảng 3 đến 5 ngày) và bệnh nhân nên đến bác sỹ để khám bệnh nếu các triệu chứng không cải thiện hoặc có dấu hiệu trầm trọng hơn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong chỉ định điều trị bệnh lý đường hô hấp, chỉ nên dùng thuốc Medovent 30mg trong thời gian ngắn (khoảng 3 đến 5 ngày) và bệnh nhân nên đến bác sỹ để khám bệnh nếu các triệu chứng không cải thiện hoặc có dấu hiệu trầm trọng hơn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-806f-ac8e-cb6ef2e0ca3b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân bị loét đường tiêu hóa và ho ra máu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân bị loét đường tiêu hóa và ho ra máu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80bb-ba11-d5840e96efdd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Vì ambroxol có thể làm tan cục đông fibrin và gây xuất huyết lại nên cần đặc biệt thận trọng dùng thuốc cho bệnh nhân bị loét đường tiêu hóa và ho ra máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Vì ambroxol có thể làm tan cục đông fibrin và gây xuất huyết lại nên cần đặc biệt thận trọng dùng thuốc cho bệnh nhân bị loét đường tiêu hóa và ho ra máu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8005-8d7a-f2f2ccc94553",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phản ứng quá mẫn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phản ứng quá mẫn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8025-ad21-e2209983d310",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất ít báo cáo tổn thương da nghiêm trọng như hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc (TEN) có liên quan đến việc sử dụng thuốc long đờm như với ambroxol hydrochloride và chủ yếu được lý giải do mức độ nặng của bệnh lý mắc phải và/ hoặc có thể do các thuốc uống cùng. Hơn nữa, trong giai đoạn sớm của hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc, trước tiên bệnh nhân có thể có các biểu hiện như cúm không đặc hiệu như sốt, đau người, viêm mũi, ho và đau họng có thể dẫn đến việc điều trị không đúng với các triệu chứng bằng thuốc ho hoặc thuốc cảm. Do đó, nếu xuất hiện các tổn thương da hoặc niêm mạc mới, bệnh nhân ngừng điều trị với ambroxol hydrochloride và thông báo cho bác sỹ để có điều trị thích hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất ít báo cáo tổn thương da nghiêm trọng như hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc (TEN) có liên quan đến việc sử dụng thuốc long đờm như với ambroxol hydrochloride và chủ yếu được lý giải do mức độ nặng của bệnh lý mắc phải và/ hoặc có thể do các thuốc uống cùng. Hơn nữa, trong giai đoạn sớm của hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc, trước tiên bệnh nhân có thể có các biểu hiện như cúm không đặc hiệu như sốt, đau người, viêm mũi, ho và đau họng có thể dẫn đến việc điều trị không đúng với các triệu chứng bằng thuốc ho hoặc thuốc cảm. Do đó, nếu xuất hiện các tổn thương da hoặc niêm mạc mới, bệnh nhân ngừng điều trị với ambroxol hydrochloride và thông báo cho bác sỹ để có điều trị thích hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-807d-8662-f72692f656a9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân suy gan",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân suy gan",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80cb-a4e4-ccb7b5031377",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride chuyển hóa qua gan; do đó, bệnh nhân suy gan mức độ nhẹ đến trung bình cần thận trọng dùng thuốc cho và bệnh nhân suy gan nặng không nên dùng thuốc này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride chuyển hóa qua gan; do đó, bệnh nhân suy gan mức độ nhẹ đến trung bình cần thận trọng dùng thuốc cho và bệnh nhân suy gan nặng không nên dùng thuốc này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8092-968a-c1301e9ae1cc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân suy thận",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân suy thận",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-804c-966b-e3d22e55f52a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride chủ yếu bài tiết qua thận; do đó, bệnh nhân suy thận mức độ nhẹ đến trung bình cần thận trọng dùng thuốc và bệnh nhân suy thận nặng không nên dùng thuốc này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride chủ yếu bài tiết qua thận; do đó, bệnh nhân suy thận mức độ nhẹ đến trung bình cần thận trọng dùng thuốc và bệnh nhân suy thận nặng không nên dùng thuốc này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8095-8d73-d14668937fca",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-800c-b8b9-e5879e527430",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ef-bc54-cb6e6022e2db"
+          },
+          "created_time": "2026-10-22T03:58:00.000Z",
+          "last_edited_time": "2026-10-22T03:58:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần công thức thuốc Medovent 30mg có chứa lactose; do đó, bệnh nhân bị rối loạn di truyền hiếm gặp như không dung nạp nạp galactose, thiếu hụt lactase hoàn toàn hoặc kém hấp thu glucose-galactose không nên dùng thuốc này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần công thức thuốc Medovent 30mg có chứa lactose; do đó, bệnh nhân bị rối loạn di truyền hiếm gặp như không dung nạp nạp galactose, thiếu hụt lactase hoàn toàn hoặc kém hấp thu glucose-galactose không nên dùng thuốc này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8026-b70e-dd0e533c6f12",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:00:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8074-901f-dbe1198fa11a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8026-b70e-dd0e533c6f12"
+          },
+          "created_time": "2026-10-22T04:00:00.000Z",
+          "last_edited_time": "2026-10-22T04:00:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa có báo cáo tương tác thuốc đáng kể ghi nhận giữa ambroxol hydrochloride và các thuốc khác trên lâm sàng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa có báo cáo tương tác thuốc đáng kể ghi nhận giữa ambroxol hydrochloride và các thuốc khác trên lâm sàng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8065-a0e1-d829bd084590",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8026-b70e-dd0e533c6f12"
+          },
+          "created_time": "2026-10-22T04:00:00.000Z",
+          "last_edited_time": "2026-10-22T04:00:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng đồng thời ambroxol hydrochloride với kháng sinh (như cefuroxime, erythromycin, doxycycline) có thể làm tăng nồng độ kháng sinh trong nhu mô phổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng đồng thời ambroxol hydrochloride với kháng sinh (như cefuroxime, erythromycin, doxycycline) có thể làm tăng nồng độ kháng sinh trong nhu mô phổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8084-9430-eca650487330",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8026-b70e-dd0e533c6f12"
+          },
+          "created_time": "2026-10-22T04:00:00.000Z",
+          "last_edited_time": "2026-10-22T04:00:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không nên dùng đồng thời amboxol hydrochloride với thuốc chống ho (như thuốc có chứa codein) hoặc thuốc làm khô đờm (như thuốc có chứa atropine) vì có thể làm tắc nghẽn hô hấp do sự suy giảm của phản xạ ho làm giảm khả năng khạc đàm ra khỏi cổ họng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không nên dùng đồng thời amboxol hydrochloride với thuốc chống ho (như thuốc có chứa codein) hoặc thuốc làm khô đờm (như thuốc có chứa atropine) vì có thể làm tắc nghẽn hô hấp do sự suy giảm của phản xạ ho làm giảm khả năng khạc đàm ra khỏi cổ họng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80cc-85bf-ed39fc0bcd22",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:01:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG KỴ THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG KỴ THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802a-b07a-e5ef92c11ee5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cc-85bf-ed39fc0bcd22"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Do không có các nghiên cứu về tính tương kỵ của thuốc nên không trộn lẫn thuốc này với các thuốc khác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Do không có các nghiên cứu về tính tương kỵ của thuốc nên không trộn lẫn thuốc này với các thuốc khác.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8038-bc17-cf6e4b95b240",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:01:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f2-91cb-c3c7f1056eba",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8038-bc17-cf6e4b95b240"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80d4-9149-efdecdedc9e4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8038-bc17-cf6e4b95b240"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride qua được hàng rào nhau thai. Các nghiên cứu cận lâm sàng không cho thấy tác hại trực tiếp hoặc gián tiếp tới quá trình mang thai, sự phát triển của phôi thai/ bào thai, quá trình sinh nở và sự phát triển của trẻ sau khi sinh. Các kinh nghiệm lâm sàng sâu rộng sau 28 tuần mang thấy cho thấy không có bằng chứng về tác dụng có hại cho thai nhi. Tuy nhiên, nên thận trọng chỉ định thuốc cho phụ nữ mang thai và chỉ dùng khi thật cần thiết; đặc biệt trong 3 tháng đầu của thai kỳ không nên dùng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride qua được hàng rào nhau thai. Các nghiên cứu cận lâm sàng không cho thấy tác hại trực tiếp hoặc gián tiếp tới quá trình mang thai, sự phát triển của phôi thai/ bào thai, quá trình sinh nở và sự phát triển của trẻ sau khi sinh. Các kinh nghiệm lâm sàng sâu rộng sau 28 tuần mang thấy cho thấy không có bằng chứng về tác dụng có hại cho thai nhi. Tuy nhiên, nên thận trọng chỉ định thuốc cho phụ nữ mang thai và chỉ dùng khi thật cần thiết; đặc biệt trong 3 tháng đầu của thai kỳ không nên dùng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-803a-b9eb-c1128a74d124",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8038-bc17-cf6e4b95b240"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ cho con bú",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ cho con bú",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f2-b8c8-e84f098680fd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8038-bc17-cf6e4b95b240"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride bài tiết vào sữa mẹ; mặc dù, chưa có tác dụng bất lợi nào cho trẻ được ghi nhận, nhưng không khuyến cáo chỉ định ambroxol hydrochloride cho phụ nữ cho con bú, chỉ nên dùng khi thật cần thiết và bà mẹ nên ngưng cho con bú trong quá trình dùng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride bài tiết vào sữa mẹ; mặc dù, chưa có tác dụng bất lợi nào cho trẻ được ghi nhận, nhưng không khuyến cáo chỉ định ambroxol hydrochloride cho phụ nữ cho con bú, chỉ nên dùng khi thật cần thiết và bà mẹ nên ngưng cho con bú trong quá trình dùng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80f1-b29a-e8e0d7c5e28c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:01:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG ĐẾN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG ĐẾN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-808c-a8df-f7e7fdfb10b8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80f1-b29a-e8e0d7c5e28c"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không có bằng chứng từ dữ liệu thuốc lưu hành thị trường cũng như chưa có tiến hành nghiên cứu về ảnh hưởng của thuốc lên khả năng lái xe và vận hành máy móc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không có bằng chứng từ dữ liệu thuốc lưu hành thị trường cũng như chưa có tiến hành nghiên cứu về ảnh hưởng của thuốc lên khả năng lái xe và vận hành máy móc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80cb-9e43-d1207674658e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:01:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8088-89f8-d63979ef919d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride thường được dung nạp tốt; các tác dụng không mong muốn gặp phải thường biến mất sau khi ngừng thuốc. Tần xuất gặp phải tác dụng không mong muốn (ADR) được phân loại theo hệ cơ quan như rất thường gặp (ADR ≥ 1/10), thường gặp (1/100 ≤ ADR < 1/10), ít gặp (1/1.000 ≤ ADR < 1/100), hiếm gặp (1/1.000 ≤ ADR < 1/10.000), rất hiếm gặp (ADR < 1/10.000) và chưa biết (chưa thể ước tính từ các dữ liệu sẵn có).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride thường được dung nạp tốt; các tác dụng không mong muốn gặp phải thường biến mất sau khi ngừng thuốc. Tần xuất gặp phải tác dụng không mong muốn (ADR) được phân loại theo hệ cơ quan như rất thường gặp (ADR ≥ 1/10), thường gặp (1/100 ≤ ADR < 1/10), ít gặp (1/1.000 ≤ ADR < 1/100), hiếm gặp (1/1.000 ≤ ADR < 1/10.000), rất hiếm gặp (ADR < 1/10.000) và chưa biết (chưa thể ước tính từ các dữ liệu sẵn có).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c1-91c9-e1e4e11dc533",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ miễn dịch",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ miễn dịch",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802f-bff6-cde8307eaf5e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiếm gặp: Phản ứng quá mẫn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiếm gặp: Phản ứng quá mẫn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8073-b678-d00b55d45dea",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa biết: Phản ứng phản vệ bao gồm cả sốc phản vệ (tuy nhiên, chưa chắc là có liên quan đến việc dùng ambroxol hydrochloride), phù mạch và ngứa.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa biết: Phản ứng phản vệ bao gồm cả sốc phản vệ (tuy nhiên, chưa chắc là có liên quan đến việc dùng ambroxol hydrochloride), phù mạch và ngứa.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-805c-aea2-da5f8666b7fe",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ tiêu hóa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ tiêu hóa",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802f-989c-cac15f528b24",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp: Buồn nôn, giảm xúc giác ở miệng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp: Buồn nôn, giảm xúc giác ở miệng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8071-a77c-eef084ea5d20",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp: Nôn, tiêu chảy, khó tiêu, đau bụng, khô miệng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp: Nôn, tiêu chảy, khó tiêu, đau bụng, khô miệng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80d7-9da8-c3f36454fbf6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn da và mô dưới da",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn da và mô dưới da",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80e2-840f-f5dfa287a289",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp: Dị ứng, chủ yếu là phát ban.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp: Dị ứng, chủ yếu là phát ban.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80dd-ae2d-e9ef81519e2b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiếm gặp: Mày đay.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiếm gặp: Mày đay.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80b9-9804-e048ea8ec907",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa biết: Phù mạch, mày đay, phản ứng da có hại trên da nghiêm trọng bao gồm hồng ban đa dạng, hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc (TEN) và hội chứng ngoại ban mụn mủ toàn thân cấp tính (AGEP).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa biết: Phù mạch, mày đay, phản ứng da có hại trên da nghiêm trọng bao gồm hồng ban đa dạng, hội chứng Stevens-Johnson, hoại tử biểu bì nhiễm độc (TEN) và hội chứng ngoại ban mụn mủ toàn thân cấp tính (AGEP).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-800f-854a-d7ff224e0829",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sỹ các tác dụng không mong muốn gặp phải khi dùng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sỹ các tác dụng không mong muốn gặp phải khi dùng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f0-a89b-cd41a4e5c788",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "QUÁ LIỀU",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "QUÁ LIỀU",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-805d-8d0f-c9755f1d8060",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Triệu chứng và dấu hiệu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Triệu chứng và dấu hiệu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80b7-ac1f-e5336ae5544e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa có báo cáo triệu chứng quá liều đặc hiệu ở người, phần lớn ghi nhận là tương tự như tác dụng không mong muốn ở liều khuyến cáo.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa có báo cáo triệu chứng quá liều đặc hiệu ở người, phần lớn ghi nhận là tương tự như tác dụng không mong muốn ở liều khuyến cáo.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80bf-9b21-c133524934a1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách xử trí",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách xử trí",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-807a-b936-d34fd0e715b6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80cb-9e43-d1207674658e"
+          },
+          "created_time": "2026-10-22T04:01:00.000Z",
+          "last_edited_time": "2026-10-22T04:01:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiện chưa có thuốc giải độc đặc hiệu cho ambroxol hydrochloride khi quá liều. Bệnh nhân khi bị quá liều, cần ngừng ngay thuốc và thông báo ngay cho bác sỹ để được điều trị thích hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiện chưa có thuốc giải độc đặc hiệu cho ambroxol hydrochloride khi quá liều. Bệnh nhân khi bị quá liều, cần ngừng ngay thuốc và thông báo ngay cho bác sỹ để được điều trị thích hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-803b-930f-c22c7d5476b7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:55:00.000Z",
+      "last_edited_time": "2026-10-22T04:02:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN DƯỢC LÝ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN DƯỢC LÝ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8004-9329-ecd0e1a3e858",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dược lực học",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dược lực học",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8052-8414-c9c8d31f5fd3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhóm dược lý: Thuốc long đờm, tiêu chất nhầy. Mã ATC là R05CB06.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhóm dược lý: Thuốc long đờm, tiêu chất nhầy. Mã ATC là R05CB06.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8062-81e4-ceaab32741f0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cơ chế tác dụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cơ chế tác dụng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8024-93af-e7454fd764c0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride có tác dụng làm tăng bài tiết chất nhầy ở đường hô hấp; làm tăng sản xuất chất có hoạt tính chất có bề mặt ở phổi và kích thích hoạt động nhung mao làm cải thiện lưu lượng và sự vận chuyển chất nhầy (tác dụng thanh lọc chất nhầy ở nhung mao). Sự tăng tiết dịch và sự thanh thải chất nhầy của nhung mao tạo điều kiện thuận lợi cho hoạt động khạc đờm và làm dịu ho. Việc cải thiện sự thanh thải chất nhầy ở dung mao đã được quan sát trong các nghiên cứu lâm sàng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride có tác dụng làm tăng bài tiết chất nhầy ở đường hô hấp; làm tăng sản xuất chất có hoạt tính chất có bề mặt ở phổi và kích thích hoạt động nhung mao làm cải thiện lưu lượng và sự vận chuyển chất nhầy (tác dụng thanh lọc chất nhầy ở nhung mao). Sự tăng tiết dịch và sự thanh thải chất nhầy của nhung mao tạo điều kiện thuận lợi cho hoạt động khạc đờm và làm dịu ho. Việc cải thiện sự thanh thải chất nhầy ở dung mao đã được quan sát trong các nghiên cứu lâm sàng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8086-9a79-d642c35b4024",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tác dụng gây tê tại chỗ được quan sát thấy trên các mô hình trên mắt thỏ có thể được giải thích bằng tính chẹn kênh natri; điều này cho thấy nghiên cứu in vitro, ambroxol hydrochloride làm chẹn kênh natri thần kinh nhân bản, sự gắn kết này có thể hồi phục và phụ thuộc vào nồng độ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tác dụng gây tê tại chỗ được quan sát thấy trên các mô hình trên mắt thỏ có thể được giải thích bằng tính chẹn kênh natri; điều này cho thấy nghiên cứu in vitro, ambroxol hydrochloride làm chẹn kênh natri thần kinh nhân bản, sự gắn kết này có thể hồi phục và phụ thuộc vào nồng độ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80e4-ba31-dedf36828b21",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nghiên cứu in vitro cho thấy ambroxol hydrochloride làm giảm đáng kể sự phóng thích cytokine từ máu và các tế bào đơn nhân và đa nhân liên kết với mô.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nghiên cứu in vitro cho thấy ambroxol hydrochloride làm giảm đáng kể sự phóng thích cytokine từ máu và các tế bào đơn nhân và đa nhân liên kết với mô.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-807b-abd8-d8118cfd3cd2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nghiên cứu lâm sàng tiến hành ở các bệnh nhân đau họng cho thấy ambroxol hydrochloride làm giảm đáng kể đau và đỏ họng ở các bệnh nhân này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nghiên cứu lâm sàng tiến hành ở các bệnh nhân đau họng cho thấy ambroxol hydrochloride làm giảm đáng kể đau và đỏ họng ở các bệnh nhân này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a6-a589-cb27f5f9ba3d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dược động học",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dược động học",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802c-99fd-dfc9870568dc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hấp thu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hấp thu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80b6-bf73-e38a646a1c3e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ambroxol hydrochloride hấp thu nhanh sau khi uống, sinh khả dụng khoảng 70%. Nồng độ đỉnh thuốc trong huyết tương đạt được trong vòng 30 phút đến 3 giờ sau khi dùng thuốc với liều điều trị.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ambroxol hydrochloride hấp thu nhanh sau khi uống, sinh khả dụng khoảng 70%. Nồng độ đỉnh thuốc trong huyết tương đạt được trong vòng 30 phút đến 3 giờ sau khi dùng thuốc với liều điều trị.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8028-ac45-edc34cd53279",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phân bố",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phân bố",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-808f-a467-e6156fd99924",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khoảng 90% liều dùng liên kết với protein huyết tương. Sau khi uống, thuốc khuếch tán nhanh từ máu đến các mô với nồng độ thuốc cao nhất trong mô phổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khoảng 90% liều dùng liên kết với protein huyết tương. Sau khi uống, thuốc khuếch tán nhanh từ máu đến các mô với nồng độ thuốc cao nhất trong mô phổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-800f-8980-d925bdf80dbf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chuyển hóa và thải trừ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chuyển hóa và thải trừ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8015-93bc-fdb32b667144",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khoảng 30% liều dùng được thải trừ qua vòng hấp thu đầu tiên. Ambroxol hydrochloride chủ yếu chuyển hóa ở gan và khoảng 83 - 90% liều dùng được thải trừ qua thận.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khoảng 30% liều dùng được thải trừ qua vòng hấp thu đầu tiên. Ambroxol hydrochloride chủ yếu chuyển hóa ở gan và khoảng 83 - 90% liều dùng được thải trừ qua thận.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8036-811e-d4e1b9a13de9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-803b-930f-c22c7d5476b7"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thời gian bán thải trung bình của thuốc trong huyết tương là khoảng từ 7 đến 12 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thời gian bán thải trung bình của thuốc trong huyết tương là khoảng từ 7 đến 12 giờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-804d-8b0b-c871bc712695",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:56:00.000Z",
+      "last_edited_time": "2026-10-22T04:02:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUI CÁCH ĐÓNG GÓI",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUI CÁCH ĐÓNG GÓI",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c3-8e89-c01008180ea2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-8b0b-c871bc712695"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp chứa 10 vỉ x 10 viên nén",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp chứa 10 vỉ x 10 viên nén",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8089-885f-cf1f8ba18aa5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:56:00.000Z",
+      "last_edited_time": "2026-10-22T04:02:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐIỀU KIỆN BẢO QUẢN, HẠN DÙNG, TIÊU CHUẨN CHẤT LƯỢNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐIỀU KIỆN BẢO QUẢN, HẠN DÙNG, TIÊU CHUẨN CHẤT LƯỢNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80cd-bf40-df78b8e97554",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8089-885f-cf1f8ba18aa5"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều kiện bảo quản: Giữ thuốc ở nơi khô, nhiệt độ dưới 30°C; tránh ánh sáng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều kiện bảo quản: Giữ thuốc ở nơi khô, nhiệt độ dưới 30°C; tránh ánh sáng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8041-8a73-e90aa496922c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8089-885f-cf1f8ba18aa5"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hạn dùng: 60 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hạn dùng: 60 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8038-bb15-de58d1b7d73b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8089-885f-cf1f8ba18aa5"
+          },
+          "created_time": "2026-10-22T04:02:00.000Z",
+          "last_edited_time": "2026-10-22T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu chuẩn chất lượng: Tiêu chuẩn cơ sở.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu chuẩn chất lượng: Tiêu chuẩn cơ sở.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8056-8b59-f783a86c267a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:56:00.000Z",
+      "last_edited_time": "2026-10-22T04:03:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÊN VÀ ĐỊA CHỈ CƠ SỞ SẢN XUẤT THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÊN VÀ ĐỊA CHỈ CƠ SỞ SẢN XUẤT THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-804f-a600-ca573bfa9e1f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8056-8b59-f783a86c267a"
+          },
+          "created_time": "2026-10-22T04:03:00.000Z",
+          "last_edited_time": "2026-10-22T04:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "MEDOCHEMIE LTD - CENTRAL FACTORY",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "MEDOCHEMIE LTD - CENTRAL FACTORY",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8062-8cca-d3e5be6c1bb4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8056-8b59-f783a86c267a"
+          },
+          "created_time": "2026-10-22T04:03:00.000Z",
+          "last_edited_time": "2026-10-22T04:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "1 - 10 Constantinoupoleos street,",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "1 - 10 Constantinoupoleos street,",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8065-be9d-cc0abf805f34",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8056-8b59-f783a86c267a"
+          },
+          "created_time": "2026-10-22T04:03:00.000Z",
+          "last_edited_time": "2026-10-22T04:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "3011 Limassol, Cộng hòa Síp",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "3011 Limassol, Cộng hòa Síp",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8035-a22a-e4c25da296a7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8021-abc3-c608aa15d51a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-807d-95d3-fc46c1724c2d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80df-aa05-df2c7fc558fc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80e9-aeee-fbb67db869eb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "401e47da-6d14-8023-b1d0-d37b86c8aa2a"
+      },
+      "created_time": "2026-10-22T03:50:00.000Z",
+      "last_edited_time": "2026-10-22T03:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-10-22T12:08:54.406Z"
+}

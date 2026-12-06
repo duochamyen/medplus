@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171314" />
+    <meta name="description" content="Khoa Dược — Bệnh viện Đa khoa tỉnh Tuyên Quang — 23 nhân viên." />
+    <title>Giới thiệu Khoa Dược</title>
+    <link rel="icon" href="data:," />
+    <link
+      rel="preload"
+      as="font"
+      type="font/ttf"
+      href="assets/fonts/ChakraPetch-Light.ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261116-no-intro-close-staff23-38" />
+    <link rel="stylesheet" href="assets/css/animations.css?v=20261116-no-intro-close-staff23-38" />
+    <link rel="stylesheet" href="assets/css/department.css?v=20261116-no-intro-close-staff23-38" />
+    <link rel="stylesheet" href="assets/css/font-size-adjustment.css?v=20261116-no-intro-close-staff23-38" />
+    <script src="assets/js/frame.js?v=20261116-no-intro-close-staff23-38"></script>
+  </head>
+  <body>
+
+    <main aria-label="Giới thiệu Khoa Dược">
+      <figure class="portrait" aria-label="Khoa Dược">
+        <div class="wave-layer" aria-hidden="true">
+          <span class="wave"></span>
+          <span class="wave"></span>
+          <span class="wave"></span>
+          <span class="wave"></span>
+        </div>
+        <div class="portrait-border" aria-hidden="true">
+          <span class="border-pulse"><span class="border-ring"></span></span>
+        </div>
+        <svg class="liquid-layer" viewBox="-200 -200 400 400" aria-hidden="true">
+          <defs>
+            <filter
+              id="liquid-merge"
+              x="-40%"
+              y="-40%"
+              width="180%"
+              height="180%"
+              color-interpolation-filters="sRGB"
+            >
+              <feMorphology in="SourceAlpha" operator="dilate" radius=".6" result="edge" />
+              <feFlood style="flood-color: var(--accent)" result="gold" />
+              <feComposite in="gold" in2="edge" operator="in" result="outline" />
+              <feMerge>
+                <feMergeNode in="outline" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g class="liquid-contour" filter="url(#liquid-merge)" style="fill: var(--page)">
+            <g class="liquid-bridges"></g>
+            <circle class="liquid-core" r="0" />
+            <g class="liquid-drops"></g>
+          </g>
+        </svg>
+        <div class="satellite-system" id="orbit-satellites" inert></div>
+        <div class="portrait-core">
+          <div class="portrait-frame">
+            <img
+              class="portrait-image"
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              width="1254"
+              height="1254"
+              alt="Biểu tượng Khoa Dược"
+              fetchpriority="high"
+            />
+          </div>
+          <svg class="orbit-copy" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="orbit-path" d="M 100,25 a 75,75 0 1,1 0,150 a 75,75 0 1,1 0,-150" />
+            </defs>
+            <text>
+              <textPath href="#orbit-path" textLength="471.24" lengthAdjust="spacing">
+                KHOA DƯỢC · 22 NHÂN VIÊN · KHOA DƯỢC ·
+              </textPath>
+            </text>
+          </svg>
+        </div>
+        <button
+          class="portrait-trigger"
+          type="button"
+          disabled
+          aria-label="Đang tải giới thiệu Khoa Dược"
+          aria-expanded="false"
+          aria-controls="orbit-satellites"
+        ></button>
+      </figure>
+      <p id="startup-status" role="status" hidden></p>
+    </main>
+    <dialog
+      class="section-dialog"
+      aria-labelledby="popup-title"
+      aria-describedby="popup-description"
+    >
+      <div class="popup-surface">
+        <img class="popup-cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+        <svg class="popup-loader" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="popup-loader-progress" cx="50" cy="50" r="48.5" pathLength="1" />
+        </svg>
+        <div class="popup-toolbar" inert>
+          <div class="popup-brand">
+            <span class="popup-status-dot" aria-hidden="true"></span
+            ><span>PERSONAL <span class="popup-brand-divider">/</span> PORTFOLIO</span>
+          </div>
+          <button class="popup-close" type="button" aria-label="Quay lại các mục giới thiệu" title="Quay lại (Esc)">
+            <svg class="department-close-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6 18 18M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="popup-content" inert>
+          <p class="popup-kicker"></p>
+          <h1 class="popup-title" id="popup-title"></h1>
+          <p class="popup-description" id="popup-description"></p>
+          <div class="popup-detail"></div>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="gallery-lightbox" aria-label="Ảnh lãnh đạo khoa">
+      <div class="lightbox-toolbar">
+        <p class="lightbox-title"></p>
+        <button type="button" class="icon-button" data-photo-close aria-label="Đóng ảnh"><svg class="department-close-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
+      </div>
+      <img class="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+      <div class="lightbox-footer">
+        <button type="button" class="icon-button" data-photo-step="-1" aria-label="Ảnh trước"><svg class="department-arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button
+        ><span class="lightbox-count"></span
+        ><button type="button" class="icon-button" data-photo-step="1" aria-label="Ảnh sau"><svg class="department-arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </dialog>
+    <script defer src="assets/js/orbit-label.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/background.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/liquid.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/content.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/offline-data.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/config.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/popup.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/caption-layout.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/orbit.js?v=20261116-no-intro-close-staff23-38"></script>
+    <script defer src="assets/js/main.js?v=20261116-no-intro-close-staff23-38"></script>
+  </body>
+</html>

@@ -1,0 +1,4124 @@
+{
+  "page": {
+    "object": "page",
+    "id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e",
+    "created_time": "2026-10-22T02:15:00.000Z",
+    "last_edited_time": "2026-10-22T03:00:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "21be47da-6d14-8116-8431-000b9a5b10cb",
+      "database_id": "21be47da-6d14-8185-8715-cda724accac6"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "P",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "P",
+            "href": null
+          }
+        ]
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1UDYmkEey02r8gkPMrmT2Rd3o6hX4mpmS/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Paracetamol",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Paracetamol",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "500 mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "500 mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén phân tán",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén phân tán",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "PARAZACOL DT.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "PARAZACOL DT.",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://coral-monday-f3f.notion.site/PARAZACOL-DT-eafb2a474a9d820f9cdf013fcfe9fd5e",
+    "public_url": "https://coral-monday-f3f.notion.site/PARAZACOL-DT-eafb2a474a9d820f9cdf013fcfe9fd5e",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "401e47da-6d14-803d-b4af-d2f2348473fa",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T03:00:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-10-22T07:12:47.752Z"
+        },
+        "_proxy": true,
+        "_blockId": "401e47da-6d14-803d-b4af-d2f2348473fa"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8011-9fd1-c025da3ed744",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:16:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_2",
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "PARAZACOL DT.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "PARAZACOL DT.",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-800d-b9cf-c092733fbdf3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:16:00.000Z",
+      "last_edited_time": "2026-10-22T02:16:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐỂ XA TẦM TAY TRẺ EM.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐỂ XA TẦM TAY TRẺ EM.",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "gray_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8053-916e-e2ef5812d30d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-800d-b9cf-c092733fbdf3"
+          },
+          "created_time": "2026-10-22T02:15:00.000Z",
+          "last_edited_time": "2026-10-22T02:16:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "ĐỌC KỸ HƯỚNG DẪN SỬ DỤNG TRƯỚC KHI DÙNG.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "ĐỌC KỸ HƯỚNG DẪN SỬ DỤNG TRƯỚC KHI DÙNG.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-802f-97f4-c9689304f103",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN CÔNG THỨC THUỐC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN CÔNG THỨC THUỐC:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c0-ad40-d32fbccf89da",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-802f-97f4-c9689304f103"
+          },
+          "created_time": "2026-10-22T02:19:00.000Z",
+          "last_edited_time": "2026-10-22T02:19:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "cho 1 viên nén phân tán:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "cho 1 viên nén phân tán:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-809b-b1e6-e4a7da2b5003",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-802f-97f4-c9689304f103"
+          },
+          "created_time": "2026-10-22T02:19:00.000Z",
+          "last_edited_time": "2026-10-22T02:19:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần dược chất: Paracetamol ................................................ 500 mg.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần dược chất: Paracetamol ................................................ 500 mg.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a9-81c9-ea0dc0095981",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-802f-97f4-c9689304f103"
+          },
+          "created_time": "2026-10-22T02:19:00.000Z",
+          "last_edited_time": "2026-10-22T02:19:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần tá dược: Lycatab PGS, calci carbonat, plasdone S630, kollidon® CL-F, aspartam, sucralose, talc, magnesi stearat, colloidal silicon dioxyd, croscarmellose natri, bột mùi dâu ... vừa đủ 1 viên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần tá dược: Lycatab PGS, calci carbonat, plasdone S630, kollidon® CL-F, aspartam, sucralose, talc, magnesi stearat, colloidal silicon dioxyd, croscarmellose natri, bột mùi dâu ... vừa đủ 1 viên.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80f6-ae60-fb15c978ba11",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:44:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8002-9d6b-ed92ef20ec1f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80f6-ae60-fb15c978ba11"
+          },
+          "created_time": "2026-10-22T02:44:00.000Z",
+          "last_edited_time": "2026-10-22T02:44:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viên nén dài màu trắng, hai mặt hơi lồi, một mặt có vạch phân liều, cạnh và thành viên lành lặn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viên nén dài màu trắng, hai mặt hơi lồi, một mặt có vạch phân liều, cạnh và thành viên lành lặn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80d3-8d29-c1b0bb0429ec",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:44:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80e7-bf9f-c6468eb3a7cc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80d3-8d29-c1b0bb0429ec"
+          },
+          "created_time": "2026-10-22T02:44:00.000Z",
+          "last_edited_time": "2026-10-22T02:44:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị các chứng đau và/hoặc sốt từ nhẹ đến vừa: đau đầu, đau nửa đầu, đau thần kinh, đau răng, đau bụng kinh, đau khớp và đau cơ. Giảm triệu chứng đau nhức của cảm cúm, cảm lạnh, viêm họng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị các chứng đau và/hoặc sốt từ nhẹ đến vừa: đau đầu, đau nửa đầu, đau thần kinh, đau răng, đau bụng kinh, đau khớp và đau cơ. Giảm triệu chứng đau nhức của cảm cúm, cảm lạnh, viêm họng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-805d-aef3-f46d6bbece88",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:45:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CÁCH DÙNG - LIỀU DÙNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CÁCH DÙNG - LIỀU DÙNG:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f3-abea-ce237eea50ea",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805d-aef3-f46d6bbece88"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-805d-adc6-d92939eff0b4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805d-aef3-f46d6bbece88"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người lớn và trẻ em trên 12 tuổi: 1 - 2 viên/lần, 3 - 4 lần/ngày. Liều tối đa là 8 viên/24 giờ. Thời gian cách mỗi lần uống từ 4 - 6 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người lớn và trẻ em trên 12 tuổi: 1 - 2 viên/lần, 3 - 4 lần/ngày. Liều tối đa là 8 viên/24 giờ. Thời gian cách mỗi lần uống từ 4 - 6 giờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8007-8fb6-f45f49f91734",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805d-aef3-f46d6bbece88"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": true,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-800e-9c61-ffbb7b02ea67",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805d-aef3-f46d6bbece88"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc dùng đường uống.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc dùng đường uống.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80fa-8ab1-d201dfa7268f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-805d-aef3-f46d6bbece88"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Uống trực tiếp hoặc hòa tan với khoảng 5 - 10 ml nước, khuấy đều trước khi uống.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Uống trực tiếp hoặc hòa tan với khoảng 5 - 10 ml nước, khuấy đều trước khi uống.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80a1-a5f5-d0a2a016f197",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:45:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8078-af0a-f2dc3a7ec4e8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80a1-a5f5-d0a2a016f197"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá mẫn với paracetamol hoặc với bất kỳ thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá mẫn với paracetamol hoặc với bất kỳ thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80e6-a03d-c001c889bc36",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:45:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8028-9e7a-f5ecac3ac2f2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không nên dùng cho trẻ em dưới 12 tuổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không nên dùng cho trẻ em dưới 12 tuổi.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f9-9d9a-f9804c1d7b86",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng đối với bệnh nhân suy gan, suy thận nặng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng đối với bệnh nhân suy gan, suy thận nặng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-808e-93f8-c5137826765c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Uống nhiều rượu có thể gây tăng độc tính với gan của paracetamol",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Uống nhiều rượu có thể gây tăng độc tính với gan của paracetamol",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8023-8183-dc34fb783a5a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc có chứa natri có thể bất lợi đối với bệnh nhân đang theo chế độ ăn ít muối. Ngoài ra, thuốc chứa aspartam do đó không nên sử dụng đối với bệnh nhân mắc bệnh phenylketonuria.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc có chứa natri có thể bất lợi đối với bệnh nhân đang theo chế độ ăn ít muối. Ngoài ra, thuốc chứa aspartam do đó không nên sử dụng đối với bệnh nhân mắc bệnh phenylketonuria.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8033-bc20-c2f767767374",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng nhiều chế phẩm chứa paracetamol đồng thời có thể dẫn đến hậu quả có hại (như quá liều paracetamol).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng nhiều chế phẩm chứa paracetamol đồng thời có thể dẫn đến hậu quả có hại (như quá liều paracetamol).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80b7-a7b6-ce1ed976e6d6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e6-a03d-c001c889bc36"
+          },
+          "created_time": "2026-10-22T02:45:00.000Z",
+          "last_edited_time": "2026-10-22T02:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bác sĩ cần cảnh báo bệnh nhân về các dấu hiệu của phản ứng trên da nghiêm trọng như hội chứng Stevens-Johnson (SJS), hội chứng hoại tử da nhiễm độc (TEN) hay hội chứng Lyell, hội chứng ngoại ban mụn mủ toàn thân cấp tính (AGEP).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bác sĩ cần cảnh báo bệnh nhân về các dấu hiệu của phản ứng trên da nghiêm trọng như hội chứng Stevens-Johnson (SJS), hội chứng hoại tử da nhiễm độc (TEN) hay hội chứng Lyell, hội chứng ngoại ban mụn mủ toàn thân cấp tính (AGEP).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8098-a460-cc281f6598ce",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:46:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8023-b990-ce3994bef171",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8098-a460-cc281f6598ce"
+          },
+          "created_time": "2026-10-22T02:46:00.000Z",
+          "last_edited_time": "2026-10-22T02:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai: Chưa xác định được tính an toàn của paracetamol dùng khi thai nghén liên quan đến ADR có thể có đối với phát triển thai. Do đó, chỉ nên dùng paracetamol ở người mang thai khi thật cần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai: Chưa xác định được tính an toàn của paracetamol dùng khi thai nghén liên quan đến ADR có thể có đối với phát triển thai. Do đó, chỉ nên dùng paracetamol ở người mang thai khi thật cần.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8044-b514-d0aee4516da5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8098-a460-cc281f6598ce"
+          },
+          "created_time": "2026-10-22T02:46:00.000Z",
+          "last_edited_time": "2026-10-22T02:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ cho con bú: Nghiên cứu ở mẹ cho con bú, dùng paracetamol không thấy có ADR ở trẻ nhỏ bú mẹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ cho con bú: Nghiên cứu ở mẹ cho con bú, dùng paracetamol không thấy có ADR ở trẻ nhỏ bú mẹ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-807e-8bd3-f02ba686cb00",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:47:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a0-b239-e963eeb66381",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-807e-8bd3-f02ba686cb00"
+          },
+          "created_time": "2026-10-22T02:47:00.000Z",
+          "last_edited_time": "2026-10-22T02:47:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Paracetamol không ảnh hưởng đến khả năng lái xe và vận hành máy móc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Paracetamol không ảnh hưởng đến khả năng lái xe và vận hành máy móc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8008-bd42-e60539813531",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80f4-b854-f08f0f6b9912",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cần phải chú ý đến khả năng gây hạ thân nhiệt nghiêm trọng ở người bệnh dùng đồng thời phenothiazin và liệu pháp hạ nhiệt (như paracetamol).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cần phải chú ý đến khả năng gây hạ thân nhiệt nghiêm trọng ở người bệnh dùng đồng thời phenothiazin và liệu pháp hạ nhiệt (như paracetamol).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8034-bb03-e258e27f0025",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Uống rượu quá nhiều và dài ngày có thể làm tăng nguy cơ gây độc cho gan của paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Uống rượu quá nhiều và dài ngày có thể làm tăng nguy cơ gây độc cho gan của paracetamol.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8025-aab5-ed06fcab75b3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nguy cơ paracetamol gây độc tính gan gia tăng đáng kể ở người bệnh uống liều paracetamol lớn hơn liều khuyên dùng trong khi đang dùng thuốc chống co giật hoặc isoniazid. Thường không cần giảm liều ở người bệnh dùng đồng thời liều điều trị paracetamol và thuốc chống co giật; tuy vậy, người bệnh phải hạn chế tự dùng paracetamol khi đang dùng thuốc chống co giật hoặc isoniazid.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nguy cơ paracetamol gây độc tính gan gia tăng đáng kể ở người bệnh uống liều paracetamol lớn hơn liều khuyên dùng trong khi đang dùng thuốc chống co giật hoặc isoniazid. Thường không cần giảm liều ở người bệnh dùng đồng thời liều điều trị paracetamol và thuốc chống co giật; tuy vậy, người bệnh phải hạn chế tự dùng paracetamol khi đang dùng thuốc chống co giật hoặc isoniazid.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8013-84f2-f332ee7ee170",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Probenecid có thể làm giảm đào thải paracetamol và làm tăng thời gian bán thải trong huyết tương của paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Probenecid có thể làm giảm đào thải paracetamol và làm tăng thời gian bán thải trong huyết tương của paracetamol.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802b-9a33-c44b430b15af",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Salicylamid có thể kéo dài thời gian bán thải của paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Salicylamid có thể kéo dài thời gian bán thải của paracetamol.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80e4-a796-cf23d5ae4673",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng đồng thời với các thuốc gây cảm ứng enzym (carbamazepin, phenobarbital, phenytoin, primidon, rifampicin, St. John's wort,...) có thể làm tăng độc tính gan của paracetamol do tăng chuyển hóa thuốc thành những chất độc hại với gan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng đồng thời với các thuốc gây cảm ứng enzym (carbamazepin, phenobarbital, phenytoin, primidon, rifampicin, St. John's wort,...) có thể làm tăng độc tính gan của paracetamol do tăng chuyển hóa thuốc thành những chất độc hại với gan.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80cd-adee-f39975da354c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Metoclopramid và domperidon: dùng chung có thể làm tăng tốc độ hấp thu paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Metoclopramid và domperidon: dùng chung có thể làm tăng tốc độ hấp thu paracetamol.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-802b-a178-d1d287570475",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cholestyramin: dùng chung có thể làm giảm hấp thu của paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cholestyramin: dùng chung có thể làm giảm hấp thu của paracetamol.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a4-b189-c2334e711ce8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-8008-bd42-e60539813531"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc uống chống đông máu: uống dài ngày liều cao paracetamol (4g/ngày, trong ít nhất 4 ngày) làm thay đổi nhẹ giá trị INR, tăng nguy cơ chảy máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc uống chống đông máu: uống dài ngày liều cao paracetamol (4g/ngày, trong ít nhất 4 ngày) làm thay đổi nhẹ giá trị INR, tăng nguy cơ chảy máu.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-808e-85f0-e4d684726173",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80dd-876c-fb6f1bfcfebe",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp, 1/1000 < ADR < 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp, 1/1000 < ADR < 1/100",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80ca-8fa7-f4ae070f53af",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Da: Ban da, mày đay.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Da: Ban da, mày đay.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80ac-9459-c7276a32a867",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dạ dày - ruột: buồn nôn, nôn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dạ dày - ruột: buồn nôn, nôn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80d7-ab03-e1d078d06dbb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Huyết học: loạn tạo máu (giảm bạch cầu trung tính, giảm toàn thể huyết cầu, giảm bạch cầu), thiếu máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Huyết học: loạn tạo máu (giảm bạch cầu trung tính, giảm toàn thể huyết cầu, giảm bạch cầu), thiếu máu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80fc-8a97-c6d617f1838e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận: Bệnh thận, độc tính thận khi lạm dụng dài ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận: Bệnh thận, độc tính thận khi lạm dụng dài ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80c5-ac72-dea26a025ba7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiếm gặp, ADR < 1/1000",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiếm gặp, ADR < 1/1000",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8030-a05f-e8496cc6ca70",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Da: Hội chứng Stevens - Johnson, hoại tử biểu bì nhiễm độc, hội chứng Lyell, mụn mủ ngoại ban toàn thân cấp tính.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Da: Hội chứng Stevens - Johnson, hoại tử biểu bì nhiễm độc, hội chứng Lyell, mụn mủ ngoại ban toàn thân cấp tính.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-803f-a0d9-e1f550f86b2d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khác: Phản ứng quá mẫn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khác: Phản ứng quá mẫn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80fc-ad87-fe005c396aeb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-808e-85f0-e4d684726173"
+          },
+          "created_time": "2026-10-22T02:48:00.000Z",
+          "last_edited_time": "2026-10-22T02:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-809c-8fec-e748c2dc7a6e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:49:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8026-9ad5-ce309b6c7257",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Biểu hiện:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Biểu hiện:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8022-a080-c3078f750953",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm độc paracetamol có thể do dùng một liều độc duy nhất, hoặc do uống lặp lại liều lớn paracetamol (ví dụ 7,5 - 10g mỗi ngày, trong 1 - 2 ngày) hoặc do uống thuốc dài ngày. Hoại tử gan phụ thuộc liều là tác dụng độc cấp tính nghiêm trọng nhất do quá liều, có thể gây tử vong.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm độc paracetamol có thể do dùng một liều độc duy nhất, hoặc do uống lặp lại liều lớn paracetamol (ví dụ 7,5 - 10g mỗi ngày, trong 1 - 2 ngày) hoặc do uống thuốc dài ngày. Hoại tử gan phụ thuộc liều là tác dụng độc cấp tính nghiêm trọng nhất do quá liều, có thể gây tử vong.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8028-9922-cdaa30111c07",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Buồn nôn, nôn và đau bụng thường xảy ra trong vòng 2 - 3 giờ sau khi uống liều độc của thuốc. Methemoglobin máu dẫn đến chứng xanh tím da, niêm mạc và móng tay là dấu hiệu đặc trưng của nhiễm độc cấp tính dẫn chất p-aminophenol; một lượng nhỏ sulfhemoglobin cũng có thể được sản sinh. Trẻ em có khuynh hướng tạo methemoglobin dễ hơn người lớn. Khi bị ngộ độc nặng, ban đầu có thể có kích thích hệ thần kinh trung ương, kích động và mê sảng. Tiếp theo có thể là ức chế hệ thần kinh trung ương: sững sờ, hạ thân nhiệt, mệt lả, thở nhanh, nông; mạch nhanh, yếu, không đều, huyết áp thấp và suy tuần hoàn. Trụy mạch do giảm oxy huyết tương đối và do tác dụng ức chế trung tâm, tác dụng này chỉ xảy ra với liều rất lớn. Sốc có thể xảy ra nếu giãn mạch nhiều. Cơn co giật nghẹt thở gây tử vong có thể xảy ra. Thường hôn mê xảy ra trước khi chết đột ngột hoặc sau vài ngày hôn mê.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Buồn nôn, nôn và đau bụng thường xảy ra trong vòng 2 - 3 giờ sau khi uống liều độc của thuốc. Methemoglobin máu dẫn đến chứng xanh tím da, niêm mạc và móng tay là dấu hiệu đặc trưng của nhiễm độc cấp tính dẫn chất p-aminophenol; một lượng nhỏ sulfhemoglobin cũng có thể được sản sinh. Trẻ em có khuynh hướng tạo methemoglobin dễ hơn người lớn. Khi bị ngộ độc nặng, ban đầu có thể có kích thích hệ thần kinh trung ương, kích động và mê sảng. Tiếp theo có thể là ức chế hệ thần kinh trung ương: sững sờ, hạ thân nhiệt, mệt lả, thở nhanh, nông; mạch nhanh, yếu, không đều, huyết áp thấp và suy tuần hoàn. Trụy mạch do giảm oxy huyết tương đối và do tác dụng ức chế trung tâm, tác dụng này chỉ xảy ra với liều rất lớn. Sốc có thể xảy ra nếu giãn mạch nhiều. Cơn co giật nghẹt thở gây tử vong có thể xảy ra. Thường hôn mê xảy ra trước khi chết đột ngột hoặc sau vài ngày hôn mê.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8031-beb3-c81a808622c0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dấu hiệu lâm sàng thương tổn gan trở nên rõ rệt trong vòng 2 đến 4 ngày sau khi uống liều độc. Aminotransferase huyết tương tăng (đôi khi tăng rất cao) và nồng độ bilirubin trong huyết tương cũng có thể tăng. Khi thương tổn gan lan rộng, thời gian prothrombin sẽ kéo dài. Khoảng 10% người bệnh bị ngộ độc không được điều trị đặc hiệu đã có thương tổn gan nghiêm trọng; trong đó 10 - 20% cuối cùng chết vì suy gan. Suy thận cấp cũng xảy ra ở một số người bệnh. Sinh thiết gan phát hiện hoại tử trung tâm tiểu thùy trừ vùng quanh tĩnh mạch cửa. Trường hợp không tử vong, thương tổn gan phục hồi sau nhiều tuần hoặc nhiều tháng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dấu hiệu lâm sàng thương tổn gan trở nên rõ rệt trong vòng 2 đến 4 ngày sau khi uống liều độc. Aminotransferase huyết tương tăng (đôi khi tăng rất cao) và nồng độ bilirubin trong huyết tương cũng có thể tăng. Khi thương tổn gan lan rộng, thời gian prothrombin sẽ kéo dài. Khoảng 10% người bệnh bị ngộ độc không được điều trị đặc hiệu đã có thương tổn gan nghiêm trọng; trong đó 10 - 20% cuối cùng chết vì suy gan. Suy thận cấp cũng xảy ra ở một số người bệnh. Sinh thiết gan phát hiện hoại tử trung tâm tiểu thùy trừ vùng quanh tĩnh mạch cửa. Trường hợp không tử vong, thương tổn gan phục hồi sau nhiều tuần hoặc nhiều tháng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-806c-a169-f937d4400df3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80da-92c7-e1acd9d326ce",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chẩn đoán sớm rất quan trọng trong điều trị quá liều paracetamol. Có những phương pháp xác định nhanh nồng độ thuốc trong huyết tương. Tuy vậy, không được trì hoãn điều trị trong khi chờ kết quả xét nghiệm nếu bệnh sử gợi ý là quá liều nặng. Khi nhiễm độc nặng, điều quan trọng là phải điều trị hỗ trợ tích cực. Cần rửa dạ dày trong mọi trường hợp, tốt nhất trong vòng 4 giờ sau khi uống. Phải dùng thuốc giải độc ngay lập tức, càng sớm càng tốt nếu chưa đến 36 giờ kể từ khi uống paracetamol. Liệu pháp giải độc chính là dùng những hợp chất sulfhydryl, do bổ sung dự trữ glutathion ở gan. Điều trị với N-acetylcystein có hiệu quả hơn khi cho thuốc trong thời gian dưới 10 giờ sau khi quá liều paracetamol. Có thể dùng N-acetylcystein theo đường uống hoặc đường tĩnh mạch. Chấm dứt điều trị nếu xét nghiệm paracetamol trong huyết tương cho thấy nguy cơ độc hại gan thấp. ADR của N-acetylcystein gồm ban da (mày đay, không yêu cầu phải ngừng thuốc), buồn nôn, nôn, ỉa chảy và phản ứng kiểu phản vệ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chẩn đoán sớm rất quan trọng trong điều trị quá liều paracetamol. Có những phương pháp xác định nhanh nồng độ thuốc trong huyết tương. Tuy vậy, không được trì hoãn điều trị trong khi chờ kết quả xét nghiệm nếu bệnh sử gợi ý là quá liều nặng. Khi nhiễm độc nặng, điều quan trọng là phải điều trị hỗ trợ tích cực. Cần rửa dạ dày trong mọi trường hợp, tốt nhất trong vòng 4 giờ sau khi uống. Phải dùng thuốc giải độc ngay lập tức, càng sớm càng tốt nếu chưa đến 36 giờ kể từ khi uống paracetamol. Liệu pháp giải độc chính là dùng những hợp chất sulfhydryl, do bổ sung dự trữ glutathion ở gan. Điều trị với N-acetylcystein có hiệu quả hơn khi cho thuốc trong thời gian dưới 10 giờ sau khi quá liều paracetamol. Có thể dùng N-acetylcystein theo đường uống hoặc đường tĩnh mạch. Chấm dứt điều trị nếu xét nghiệm paracetamol trong huyết tương cho thấy nguy cơ độc hại gan thấp. ADR của N-acetylcystein gồm ban da (mày đay, không yêu cầu phải ngừng thuốc), buồn nôn, nôn, ỉa chảy và phản ứng kiểu phản vệ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-808b-8666-db301d348f25",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-809c-8fec-e748c2dc7a6e"
+          },
+          "created_time": "2026-10-22T02:49:00.000Z",
+          "last_edited_time": "2026-10-22T02:49:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu không có N-acetylcystein, có thể dùng methionin. Nếu đã dùng than hoạt trước khi dùng methionin thì phải hút than hoạt ra khỏi dạ dày trước. Ngoài ra có thể dùng than hoạt và/hoặc thuốc tẩy muối do chúng có khả năng làm giảm hấp thụ paracetamol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu không có N-acetylcystein, có thể dùng methionin. Nếu đã dùng than hoạt trước khi dùng methionin thì phải hút than hoạt ra khỏi dạ dày trước. Ngoài ra có thể dùng than hoạt và/hoặc thuốc tẩy muối do chúng có khả năng làm giảm hấp thụ paracetamol.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-804d-9afa-e00ad131cf20",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC LỰC HỌC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC LỰC HỌC:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8005-b8f7-dc6dd1e48471",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mã ATC: N02BE01. Nhóm dược lý: thuốc giảm đau, hạ sốt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mã ATC: N02BE01. Nhóm dược lý: thuốc giảm đau, hạ sốt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8046-9dfc-fadafb356e5d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Paracetamol (acetaminophen hay N-acetyl-p-aminophenol) là chất chuyển hóa có hoạt tính của phenacetin, là thuốc giảm đau - hạ sốt hữu hiệu có thể thay thế aspirin; tuy vậy, khác với aspirin, paracetamol không có hiệu quả điều trị viêm. Với liều ngang nhau tính theo gam, paracetamol có tác dụng giảm đau hạ sốt tương tự aspirin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Paracetamol (acetaminophen hay N-acetyl-p-aminophenol) là chất chuyển hóa có hoạt tính của phenacetin, là thuốc giảm đau - hạ sốt hữu hiệu có thể thay thế aspirin; tuy vậy, khác với aspirin, paracetamol không có hiệu quả điều trị viêm. Với liều ngang nhau tính theo gam, paracetamol có tác dụng giảm đau hạ sốt tương tự aspirin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8027-976d-fcf67b5bc87f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Paracetamol làm giảm thân nhiệt ở người bệnh sốt, nhưng hiếm khi làm giảm thân nhiệt ở người bình thường. Thuốc tác động lên vùng dưới đồi gây hạ nhiệt, tỏa nhiệt tăng do giãn mạch và tăng lưu lượng máu ngoại biên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Paracetamol làm giảm thân nhiệt ở người bệnh sốt, nhưng hiếm khi làm giảm thân nhiệt ở người bình thường. Thuốc tác động lên vùng dưới đồi gây hạ nhiệt, tỏa nhiệt tăng do giãn mạch và tăng lưu lượng máu ngoại biên.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80da-bf2c-db425843269a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Với liều điều trị, paracetamol ít tác động đến hệ tim mạch và hô hấp, không làm thay đổi cân bằng acid - base, không gây kích ứng, loét hoặc chảy máu dạ dày như khi dùng salicylat. Tác dụng của paracetamol trên hoạt tính cyclooxygenase chưa được biết đầy đủ. Với liều 1g/ngày, paracetamol là 1 thuốc ức chế cyclooxygenase yếu. Tác dụng ức chế của paracetamol trên cyclooxygenase-1 yếu. Paracetamol thường được chọn làm thuốc giảm đau, hạ sốt, đặc biệt ở người cao tuổi và ở người có chống chỉ định dùng salicylat hoặc NSAIDs khác, như người bị hen, có tiền sử loét dạ dày tá tràng và trẻ em.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Với liều điều trị, paracetamol ít tác động đến hệ tim mạch và hô hấp, không làm thay đổi cân bằng acid - base, không gây kích ứng, loét hoặc chảy máu dạ dày như khi dùng salicylat. Tác dụng của paracetamol trên hoạt tính cyclooxygenase chưa được biết đầy đủ. Với liều 1g/ngày, paracetamol là 1 thuốc ức chế cyclooxygenase yếu. Tác dụng ức chế của paracetamol trên cyclooxygenase-1 yếu. Paracetamol thường được chọn làm thuốc giảm đau, hạ sốt, đặc biệt ở người cao tuổi và ở người có chống chỉ định dùng salicylat hoặc NSAIDs khác, như người bị hen, có tiền sử loét dạ dày tá tràng và trẻ em.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a3-81df-e3aecb18b54c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Paracetamol không có tác dụng trên sự kết tập tiểu cầu hoặc thời gian chảy máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Paracetamol không có tác dụng trên sự kết tập tiểu cầu hoặc thời gian chảy máu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8036-bc73-d4fbc7569c87",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-804d-9afa-e00ad131cf20"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Với liều điều trị, paracetamol chuyển hóa chủ yếu qua phản ứng liên hợp sulfat và glucuronid. Một lượng nhỏ chuyển thành một chất chuyển hóa độc, N-acetyl-p-benzoquinonimin (NAPQI). NAPQI được khử độc bằng glutathion và đào thải vào nước tiểu và/hoặc mật. Khi chất chuyển hóa không được liên hợp với glutathion sẽ gây độc cho các tế bào gan và gây hoại tử tế bào.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Với liều điều trị, paracetamol chuyển hóa chủ yếu qua phản ứng liên hợp sulfat và glucuronid. Một lượng nhỏ chuyển thành một chất chuyển hóa độc, N-acetyl-p-benzoquinonimin (NAPQI). NAPQI được khử độc bằng glutathion và đào thải vào nước tiểu và/hoặc mật. Khi chất chuyển hóa không được liên hợp với glutathion sẽ gây độc cho các tế bào gan và gây hoại tử tế bào.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80ad-be54-df18be942cdd",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8081-85fb-ca871cf5a1d8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ad-be54-df18be942cdd"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hấp thu: paracetamol được hấp thu nhanh và hầu như hoàn toàn qua đường tiêu hóa. Thức ăn giàu carbohydrat làm giảm tỉ lệ hấp thu. Nồng độ đỉnh trong huyết tương đạt trong vòng 30 - 60 phút sau khi uống với liều điều trị.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hấp thu: paracetamol được hấp thu nhanh và hầu như hoàn toàn qua đường tiêu hóa. Thức ăn giàu carbohydrat làm giảm tỉ lệ hấp thu. Nồng độ đỉnh trong huyết tương đạt trong vòng 30 - 60 phút sau khi uống với liều điều trị.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80ec-bb42-db396b9f4a74",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ad-be54-df18be942cdd"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phân bố: Paracetamol phân bố nhanh và đồng đều trong phần lớn các mô của cơ thể. Khoảng 25% paracetamol trong máu kết hợp với protein huyết tương.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phân bố: Paracetamol phân bố nhanh và đồng đều trong phần lớn các mô của cơ thể. Khoảng 25% paracetamol trong máu kết hợp với protein huyết tương.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8076-9f09-cd3d833bd629",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ad-be54-df18be942cdd"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thải trừ: Thời gian bán thải của paracetamol là 1,25 - 3 giờ, có thể kéo dài với liều gây độc hoặc ở người bệnh có tổn thương gan. Sau liều điều trị, có thể tìm thấy 90 - 100% thuốc trong nước tiểu trong ngày thứ nhất, chủ yếu sau khi liên hợp trong gan với acid glucuronic (khoảng 60%), acid sulfuric (khoảng 35%) hoặc cystein (khoảng 3%); cũng phát hiện thấy một lượng nhỏ những chất chuyển hóa hydroxyl - hóa và khử acetyl. Trẻ nhỏ ít khả năng liên hợp glucuronic với thuốc hơn so với người lớn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thải trừ: Thời gian bán thải của paracetamol là 1,25 - 3 giờ, có thể kéo dài với liều gây độc hoặc ở người bệnh có tổn thương gan. Sau liều điều trị, có thể tìm thấy 90 - 100% thuốc trong nước tiểu trong ngày thứ nhất, chủ yếu sau khi liên hợp trong gan với acid glucuronic (khoảng 60%), acid sulfuric (khoảng 35%) hoặc cystein (khoảng 3%); cũng phát hiện thấy một lượng nhỏ những chất chuyển hóa hydroxyl - hóa và khử acetyl. Trẻ nhỏ ít khả năng liên hợp glucuronic với thuốc hơn so với người lớn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8044-9bac-fb15482591c8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80ad-be54-df18be942cdd"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Paracetamol bị N-hydroxyl hóa bởi cytochrom P₄₅₀ để tạo nên NAPQI, một chất trung gian có tính phản ứng cao. Chất chuyển hóa này bình thường phản ứng với các nhóm sulfhydryl trong glutathion và bị khử hoạt tính. Tuy nhiên, nếu uống liều cao paracetamol, chất chuyển hóa này được tạo thành với lượng đủ để làm cạn kiệt glutathion của gan; trong tình trạng đó, NAPQI không được liên hợp với glutathion và gây độc cho tế bào gan dẫn đến viêm và có thể dẫn đến hoại tử gan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Paracetamol bị N-hydroxyl hóa bởi cytochrom P₄₅₀ để tạo nên NAPQI, một chất trung gian có tính phản ứng cao. Chất chuyển hóa này bình thường phản ứng với các nhóm sulfhydryl trong glutathion và bị khử hoạt tính. Tuy nhiên, nếu uống liều cao paracetamol, chất chuyển hóa này được tạo thành với lượng đủ để làm cạn kiệt glutathion của gan; trong tình trạng đó, NAPQI không được liên hợp với glutathion và gây độc cho tế bào gan dẫn đến viêm và có thể dẫn đến hoại tử gan.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80a8-8bcd-d446771fc315",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUY CÁCH ĐÓNG GÓI:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUY CÁCH ĐÓNG GÓI:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-80a9-8330-f85d1956fedc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80a8-8bcd-d446771fc315"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 10 vỉ x 10 viên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 10 vỉ x 10 viên.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80e3-b088-c8bf7444cab2",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐIỀU KIỆN BẢO QUẢN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐIỀU KIỆN BẢO QUẢN:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-801e-9748-e7813288af33",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e3-b088-c8bf7444cab2"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nơi khô, nhiệt độ dưới 30°C.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nơi khô, nhiệt độ dưới 30°C.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80e1-95b0-f78d8f26d93f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HẠN DÙNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HẠN DÙNG:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8046-a6f4-f7a4de059bb0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80e1-95b0-f78d8f26d93f"
+          },
+          "created_time": "2026-10-22T02:50:00.000Z",
+          "last_edited_time": "2026-10-22T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "24 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "24 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80d5-bc92-ebe5d83e27f2",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:51:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TIÊU CHUẨN CHẤT LƯỢNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "401e47da-6d14-8016-918c-e4b5abb04b5d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "401e47da-6d14-80d5-bc92-ebe5d83e27f2"
+          },
+          "created_time": "2026-10-22T02:51:00.000Z",
+          "last_edited_time": "2026-10-22T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TCCS.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TCCS.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-8096-98fa-d13c41909883",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:15:00.000Z",
+      "last_edited_time": "2026-10-22T02:15:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÊN, ĐỊA CHỈ CỦA CƠ SỞ SẢN XUẤT:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÊN, ĐỊA CHỈ CỦA CƠ SỞ SẢN XUẤT:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-804e-a039-f974736a5528",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:17:00.000Z",
+      "last_edited_time": "2026-10-22T02:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "PHARBACO",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "PHARBACO",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-801e-a432-e8d8f131edf4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:17:00.000Z",
+      "last_edited_time": "2026-10-22T02:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Công ty cổ phần Dược phẩm Trung ương I - Pharbaco",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Công ty cổ phần Dược phẩm Trung ương I - Pharbaco",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80cf-be52-d8c5a1cea9ca",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:17:00.000Z",
+      "last_edited_time": "2026-10-22T02:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "160 Tôn Đức Thắng - Hà Nội - Việt Nam",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "160 Tôn Đức Thắng - Hà Nội - Việt Nam",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80be-96b5-ca4d16fb7a40",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:17:00.000Z",
+      "last_edited_time": "2026-10-22T02:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Điện thoại: 024 - 38454561; 024 - 38454562 Fax: 024 - 38237460",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Điện thoại: 024 - 38454561; 024 - 38454562 Fax: 024 - 38237460",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "401e47da-6d14-80c2-9609-ffc6800800f7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "eafb2a47-4a9d-820f-9cdf-013fcfe9fd5e"
+      },
+      "created_time": "2026-10-22T02:17:00.000Z",
+      "last_edited_time": "2026-10-22T02:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "1fcd872b-594c-819f-ae6e-0002511134e7"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sản xuất tại: Thanh Xuân - Sóc Sơn - Hà Nội",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sản xuất tại: Thanh Xuân - Sóc Sơn - Hà Nội",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-10-22T06:12:55.483Z"
+}

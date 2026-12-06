@@ -1,0 +1,66 @@
+name: Sync Notion HDSD
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [notion-sync]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+    steps:
+      - name: 📥 Checkout repo
+        uses: actions/checkout@v4
+
+      - name: ⚙️ Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 📦 Cài đặt thư viện
+        run: npm install @notionhq/client@5
+
+      - name: 🔍 Debug Secrets
+        env:
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          echo "DB ID length: ${#NOTION_DATABASE_ID}"
+          echo "DB ID value:  ${NOTION_DATABASE_ID:0:8}..."
+          echo "Token length: ${#NOTION_TOKEN}"
+          if [ "${#NOTION_DATABASE_ID}" -ne 32 ]; then
+            echo "❌ NOTION_DATABASE_ID không hợp lệ! Cần đúng 32 ký tự."
+            exit 1
+          fi
+          if [ "${#NOTION_TOKEN}" -lt 10 ]; then
+            echo "❌ NOTION_TOKEN có vẻ bị trống hoặc sai!"
+            exit 1
+          fi
+          echo "✅ Secrets hợp lệ, tiến hành sync..."
+
+      - name: 🔄 Chạy script sync retry
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+        run: node sync-notion-retry.js
+
+      - name: 💾 Commit và push dữ liệu mới
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+          git add hdsd-data/
+          if git diff --staged --quiet; then
+            echo "⏭️ Không có dữ liệu mới"
+          else
+            git commit -m "🔄 Sync HDSD từ Notion - $(date '+%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || sleep $((i * 5))
+            done
+          fi

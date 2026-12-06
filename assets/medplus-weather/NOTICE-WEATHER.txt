@@ -1,0 +1,53 @@
+MEDPLUS — CURRENT WEATHER ASSETS, DATA SOURCES AND LICENSES
+Package review: 2026-10-24
+
+Active visual files
+- sun-real.webp and cloud-real.webp: generated illustrations in a photorealistic style, not astronomical observation photographs. Transparency preserved; WebP conversion/resizing used for web delivery. Motion is supplied by CSS/SVG. The exact generation prompts were not retained in the delivered project records; no reconstructed prompt is asserted here.
+- moon-full-nasa.jpg: unmodified NASA Scientific Visualization Studio texture, clipped by SVG at display time. Credit: NASA's Scientific Visualization Studio / Ernie Wright.
+  Texture: https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005048/phase_full.1571_print.jpg
+  Context/credit: https://svs.gsfc.nasa.gov/5587/
+  NASA media guidance: https://www.nasa.gov/nasa-brand-center/images-and-media/
+- Retired images cloud-3d.webp and moon-real.webp have been removed. They are not requested by current code.
+
+Astronomy
+- SunCalc 2.0.2 by Volodymyr Agafonkin, BSD-2-Clause. Full license: LICENSE-SUNCALC.txt.
+  Source: https://github.com/mourner/suncalc/tree/v2.0.2
+- Original astronomical algorithms retained with export syntax replaced by a browser-global wrapper; no runtime CDN.
+- Moon illumination/phase use the forecast instant. Display tilt combines bright-limb angle and the observer's parallactic angle.
+- Decorative weather icon: no eclipse, libration, telescope view or phase-specific crater-shadow simulation. It is not a claim that the Moon is above the horizon.
+- Verification reference: NASA SVS 2026 hourly moon data, https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/mooninfo_2026.json
+
+Forecast and place search
+- Forecast: Open-Meteo, https://open-meteo.com/en/docs
+- City/place search: GeoNames through Open-Meteo Geocoding, https://open-meteo.com/en/docs/geocoding-api
+- Explicit temperature_unit=celsius; every displayed temperature carries °C. Normal refresh cache: 30 minutes.
+- No Apple WeatherKit credentials or Apple Weather API integration are included.
+- Sky follows weather code and day/night, independently of website theme. Weather controls retain neutral white/blue glass styling. Clouds may cover the Sun/Moon when applicable.
+
+Vietnam locality search records
+- Derived from Open Admin Data, Vietnam Administrative Divisions, updated 2026-09-08.
+  Source: https://github.com/open-admin-data/vietnam-administrative-divisions
+  License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+- 34 province/municipality names and 3,321 ward names/codes with representative coordinates converted to compact JavaScript records for offline search. Attribution also appears in the modal.
+- Minh Xuân, Tuyên Quang: code 02215; representative point 21.829, 105.213.
+  Government reference used for the name: https://xaydungchinhsach.chinhphu.vn/sap-xep-dvhc-danh-sach-124-xa-phuong-moi-cua-tinh-tuyen-quang-119250623090353584.htm
+- Added 34 selectable province/municipality locations and 28 representative urban locations from Open-Meteo/GeoNames. Their points were checked within corresponding packaged province boundaries. The UI names the representative forecast location; it is not a province-wide average. Broad manual choices stay at their selected level.
+
+Vietnam boundary data
+- Vietnamese Provinces Database, Thang Le Quoc, MIT. Full license: vn-boundaries/LICENSE.txt.
+  Source: https://github.com/thanglequoc/vietnamese-provinces-database
+  Pinned commit: 8b78ba5118715e1fa81769286724db79346abf52
+  Input: json/vn_provinces_wards_geojson.zip
+- All 3,321 ward geometries across 34 province codes included. Polygon/MultiPolygon rings, holes and islands retained; delta encoding/compression without geometric simplification, coordinates quantized to 0.000001 degree. Encoding precision is not survey or device-GPS accuracy. This is a community reference, not a legally authoritative boundary product.
+- Each province chunk loads only when needed. The standalone preview embeds the same compressed chunks. Shared-boundary ambiguity is not resolved by arbitrarily selecting a ward.
+- fflate 0.8.3 by Arjun Barrett, MIT. Full license: LICENSE-FFLATE.txt.
+  Source: https://github.com/101arrowz/fflate/tree/v0.8.3
+  Isolated UMD wrapper supplies only the bundled boundary decoder.
+
+Location behavior
+- Device geolocation is requested only after the user presses the location button.
+- Current and saved positions covered by the packaged data are named locally by point-in-polygon; no nearest-center assignment.
+- Unresolved saved positions are not sent to the free reverse-geocoding service and are not displayed as a raw GPS coordinate label.
+- BigDataCloud free client API is a fallback only for fresh, explicitly permitted device coordinates outside coverage or when local assets fail to load.
+  https://www.bigdatacloud.com/geocoding-apis/free-reverse-geocode-to-city-api
+- No server/batch tests, saved/manual-coordinate requests or silent IP fallback are made to that client endpoint. A fresh naming failure keeps the previously selected named place and reports failure. Manual selection takes precedence over a pending location request.

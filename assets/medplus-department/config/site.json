@@ -1,0 +1,31 @@
+{
+  "title": "Giới thiệu Khoa Dược",
+  "description": "Khoa Dược · Bệnh viện Đa khoa tỉnh Tuyên Quang · 23 nhân viên.",
+  "name": "Khoa Dược",
+  "avatar": "assets/images/department-brand-type2-light.svg",
+  "avatarDark": "assets/images/department-brand-type2-dark.svg",
+  "avatarAlt": "Khoa Dược — Bệnh viện Đa khoa tỉnh Tuyên Quang",
+  "callToAction": "KHÁM PHÁ KHOA DƯỢC",
+  "colors": {
+    "page": "#f2fcef",
+    "surface": "#ffffff",
+    "ink": "#333333",
+    "muted": "#3f5f3f",
+    "accent": "#2e7d32",
+    "line": "#c4ddc2"
+  },
+  "animation": {
+    "orbitSeconds": 60,
+    "openingSeconds": 1,
+    "previewReturnMs": 1000,
+    "previewCrossfadeSeconds": 0.7,
+    "waveMs": 4000
+  },
+  "popup": {
+    "maxWidth": 800,
+    "maxHeight": 760
+  },
+  "backgroundWords": [
+    "Khoa Dược"
+  ]
+}
