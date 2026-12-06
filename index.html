@@ -103,7 +103,7 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replac
         body:not(.dark-mode)::before{background:url(bgl.webp) center center / cover no-repeat!important}
         body:not(.dark-mode) .header-main::before{background:rgba(238,250,232,0.78)!important;border:1px solid rgba(46,125,50,0.46)!important;box-shadow:0 8px 30px rgba(27,94,32,0.24),0 0 16px rgba(76,175,80,0.2),inset 0 1px 0 rgba(255,255,255,0.55)!important}
         body:not(.dark-mode) .header-title{color:#1b5e20!important;text-shadow:0 1px 0 rgba(255,255,255,0.85),0 3px 12px rgba(27,94,32,0.22)}
-        body:not(.dark-mode) .header-subtitle{color:#2e7d32!important;opacity:0.98!important;text-shadow:0 1px 0 rgba(255,255,255,0.8)}
+        body:not(.dark-mode) .header-subtitle{color:#075a8b!important;opacity:0.98!important;text-shadow:0 1px 0 rgba(255,255,255,0.8)}
         body:not(.dark-mode) .glass-card,body:not(.dark-mode) .skeleton-card{background:rgba(248,255,247,0.78)!important;border:1px solid rgba(46,125,50,0.28)!important;box-shadow:0 8px 28px rgba(27,94,32,0.18)!important}
         body:not(.dark-mode) .glass-card:hover,body:not(.dark-mode) .glass-card.card-tilt-active{background:rgba(255,255,255,0.86)!important;border-color:rgba(46,125,50,0.42)!important;box-shadow:var(--card-depth-x,0px) var(--card-depth-y,5px) 0 rgba(27,94,32,.11),0 16px 34px rgba(27,94,32,.19),0 0 0 1px rgba(255,255,255,0.72)!important}
         body:not(.dark-mode) .search-box,body:not(.dark-mode) .abc-toggle-btn,body:not(.dark-mode) .view-btn,body:not(.dark-mode) .letter-btn,body:not(.dark-mode) .group-filter-select{background-color:rgba(247,255,245,0.94)!important;border-color:rgba(46,125,50,0.36)!important;box-shadow:0 4px 18px rgba(27,94,32,0.16)!important;color:#2e7d32!important}
@@ -680,20 +680,43 @@ body.medplus-aux-open .medplus-aux-frame-wrap{
 
         .header-main{display:flex;align-items:center;justify-content:center;gap:15px;margin-bottom:30px;padding:22px 25px;position:relative;background:transparent;border:none;box-shadow:none;user-select:none;-webkit-user-select:none;}
         .header-main::before{content:'';position:absolute;inset:0;background:var(--g-bg);backdrop-filter:var(--g-blur);-webkit-backdrop-filter:var(--g-blur);border:1px solid rgba(76,175,80,0.6);box-shadow:0 8px 32px rgba(0,0,0,0.1), 0 0 20px rgba(76,175,80,0.3), inset 0 0 12px rgba(76,175,80,0.1);border-radius:var(--rad);z-index:2;}
-        .zen-logo{flex:0 0 auto;position:relative;z-index:10;overflow:visible;animation:zenBreathWiggle 8s ease-in-out infinite;transform-origin:center center;will-change:transform;}
+        .zen-logo {
+            --hospital-logo-slot: 62px;
+            --hospital-logo-size: var(--hospital-logo-slot);
+            --hospital-logo-end: 0px;
+            flex: 0 0 auto;
+            width: var(--hospital-logo-slot);
+            height: var(--hospital-logo-slot);
+            position: relative;
+            z-index: 10;
+            overflow: visible;
+            animation: zenBreathWiggle 8s ease-in-out infinite;
+            transform-origin: calc(100% - var(--hospital-logo-end) - var(--hospital-logo-size) / 2) center;
+        }
         .header-content{text-align:center;position:relative;z-index:10;}
 
-        .zen-logo img{width:84px;height:84px;display:block;position:relative;z-index:1;object-fit:contain;object-position:center;animation:none;border-radius:0;flex-shrink:0;box-shadow:none;filter:drop-shadow(0 4px 7px rgba(0,0,0,0.15))}
-        @keyframes zenBreathWiggle{
-            0%, 50%, 100% { transform: scale(1) rotate(0deg); }
-            25% { transform: scale(1.06) rotate(0deg); }
-            62% { transform: scale(1.04) rotate(0deg); } 
-            68% { transform: scale(1.09) rotate(-8deg); }
-            75% { transform: scale(1.12) rotate(8deg); }
-            82% { transform: scale(1.09) rotate(-5deg); }
-            88% { transform: scale(1.04) rotate(0deg); }
+        .zen-logo img {
+            position: absolute;
+            top: 50%;
+            right: var(--hospital-logo-end);
+            width: var(--hospital-logo-size);
+            height: var(--hospital-logo-size);
+            transform: translateY(-50%);
+            display: block;
+            z-index: 1;
+            object-fit: contain;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,.15));
         }
-        
+        @keyframes zenBreathWiggle {
+            0%, 50%, 100% { transform: scale(1) rotate(0deg); }
+            25% { transform: scale(.96) rotate(0deg); }
+            62% { transform: scale(.98) rotate(0deg); }
+            68% { transform: scale(.95) rotate(-2deg); }
+            75% { transform: scale(.95) rotate(2deg); }
+            82% { transform: scale(.96) rotate(-1deg); }
+            88% { transform: scale(.98) rotate(0deg); }
+        }
+
         .header-title{color:var(--green);font-size:clamp(20px,4.5vw,28px);font-weight:900;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:10px}
         
         .medplus-badge{background:linear-gradient(135deg,#43a047,#2e7d32);color:#fff;padding:5px 14px;border-radius:10px;font-weight:900;font-size:18px;display:inline-block;box-shadow:0 3px 10px rgba(46,125,50,0.3);position:relative;overflow:hidden}
@@ -1041,7 +1064,7 @@ html body.perf-mode #grid .glass-card.medplus-card-modal-reentry {animation:none
 
             .letter-btn{flex-shrink:0}
             .header-main{gap:8px;padding:15px 12px}
-            .zen-logo img{width:62px;height:62px}
+            .zen-logo{--hospital-logo-slot:48px}
             .header-title{flex-wrap:nowrap;font-size:clamp(14px,4.2vw,20px);gap:5px;white-space:nowrap}
             .medplus-badge{font-size:clamp(11px,3.2vw,15px);padding:3px 8px}
             .header-subtitle{font-size:11px}
@@ -8220,7 +8243,7 @@ body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-
         <div class="glass-panel header-main">
             <div class="zen-logo" style="cursor:pointer;" onclick="medplusToggleEffects()" title="Bật/tắt hiệu ứng" role="button" tabindex="0" aria-label="Bật hoặc tắt hiệu ứng" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();medplusToggleEffects();}">
                 <img id="medplusHeaderHospitalMark" src="./icons/logo-ham-yen.png"
-                     width="84" height="84" alt="Logo Bệnh viện Đa khoa khu vực Hàm Yên">
+                     width="62" height="62" alt="Logo Bệnh viện Đa khoa khu vực Hàm Yên">
             </div>
             <div class="header-content">
                 <h1 class="header-title">
@@ -8229,6 +8252,38 @@ body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-
                 <p class="header-subtitle">Khoa Dược - TTB -VTYT — BVĐK khu vực Hàm Yên</p>
             </div>
         </div>
+
+<script id="medplus-hospital-logo-fit">
+(() => {
+  const image = document.getElementById('medplusHeaderHospitalMark');
+  const header = image?.closest('.header-main');
+  const heading = header?.querySelector('.header-content');
+  if (!heading) return;
+
+  const slot = image.parentElement;
+
+  function fitHospitalLogo() {
+    const edgeInset = 2;
+    const headingGap = 6;
+    const logoRight = heading.offsetLeft - headingGap;
+    const size = Math.min(header.clientHeight - edgeInset * 2, logoRight - edgeInset);
+    if (size <= 0) return;
+
+    slot.style.setProperty('--hospital-logo-size', size + 'px');
+    slot.style.setProperty('--hospital-logo-end', slot.offsetLeft + slot.offsetWidth - logoRight + 'px');
+  }
+
+  fitHospitalLogo();
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(fitHospitalLogo);
+    observer.observe(header);
+    observer.observe(heading);
+  } else {
+    window.addEventListener('resize', fitHospitalLogo, { passive: true });
+    document.fonts?.ready.then(fitHospitalLogo);
+  }
+})();
+</script>
 
         <div class="search-wrapper" id="searchArea">
             <div class="count-badge" id="medCount">Đang tải...</div>
