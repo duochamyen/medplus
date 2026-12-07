@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<meta charset="UTF-8">
 <meta name="color-scheme" content="light">
 <script id="medplus-ham-yen-config">
 const MEDPLUS_CONFIG = Object.freeze({
@@ -14,19 +15,19 @@ const MEDPLUS_CONFIG = Object.freeze({
 window.medplusNotionImageWorkerUrl = MEDPLUS_CONFIG.notionImageWorkerUrl.replace(/\/+$/, '');
 const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replace(/\/+$/, '');
 </script>
-<link rel="manifest" href="./manifest.json">
+<link rel="manifest" href="./manifest.json?v=white-1">
 <meta name="theme-color" content="#eef2f0">
-<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Khoa Dược">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png?v=white-1">
 <link rel="preload" as="image" href="./icons/logo-ham-yen.png">
 
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>MedPlus Hàm Yên | Khoa Dược - TTB -VTYT</title>
-    <link rel="icon" sizes="any" href="./icons/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png">
+    <title>Khoa Dược</title>
+    <link rel="icon" sizes="any" href="./icons/favicon.ico?v=white-1">
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png?v=white-1">
+    <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png?v=white-1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
@@ -8541,7 +8542,7 @@ body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-
             </div>
         </div>
     </div>
-    <button id="bell-btn" title="Cài MedPlus Hàm Yên" aria-label="Cài MedPlus Hàm Yên" onclick="handleBellClick()">
+    <button id="bell-btn" title="Cài Khoa Dược" aria-label="Cài Khoa Dược" onclick="handleBellClick()">
         <svg class="bell-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
             <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
@@ -21433,8 +21434,8 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 // Ghi mốc ngay khi hướng dẫn xuất hiện: nếu người dùng đóng tab/bỏ qua, chỉ nhắc lại sau khoảng 10 ngày.
                 scheduleGuideAgain_(kind);
                 if (kind === 'install') {
-                    guideKicker.textContent = 'Cài MedPlus Hàm Yên';
-                    guideTitle.textContent = isIOS ? 'Thêm MedPlus Hàm Yên vào Màn hình chính' : 'Cài MedPlus Hàm Yên để không bỏ lỡ thuốc mới';
+                    guideKicker.textContent = 'Cài Khoa Dược';
+                    guideTitle.textContent = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : 'Cài Khoa Dược để không bỏ lỡ thuốc mới';
                     guideDesc.textContent = isIOS
                         ? 'Nhấn nút Cài đặt bên dưới để xem cách Thêm vào Màn hình chính. Sau khi mở app, nút này sẽ thành chuông để bạn bật thông báo thuốc mới cập nhật và thông báo của Khoa Dược - TTB -VTYT.'
                         : 'Nhấn nút Cài đặt bên dưới. Sau khi cài, nút này sẽ tự chuyển thành chuông; bấm chuông để nhận thông báo thuốc mới cập nhật và thông báo của Khoa Dược - TTB -VTYT.';
@@ -21472,7 +21473,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 if (!appInstalled_()) {
                     bellBtn.classList.add('install-state');
                     bellBtn.dataset.actionState = 'install';
-                    bellBtn.title = isIOS ? 'Thêm MedPlus Hàm Yên vào Màn hình chính' : 'Cài ứng dụng MedPlus Hàm Yên';
+                    bellBtn.title = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : 'Cài ứng dụng Khoa Dược';
                     bellBtn.setAttribute('aria-label', bellBtn.title);
                 } else {
                     bellBtn.dataset.actionState = 'bell';
@@ -21684,7 +21685,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             async function requestPushSubscription_() {
                 if (pushRequestPending) return;
                 if (!MEDPLUS_CONFIG.oneSignalAppId.trim()) {
-                    showModal('🔔', 'Thông báo đang được thiết lập', 'Khoa đang thiết lập dịch vụ nhận thông báo trên MedPlus.', '', null, null);
+                    showModal('🔔', 'Thông báo đang được thiết lập', 'Khoa đang thiết lập dịch vụ nhận thông báo trên app Khoa Dược.', '', null, null);
                     return;
                 }
 
@@ -21693,9 +21694,9 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 if (typeof subscription?.optIn !== 'function') {
                     const failure = window.medplusPushSetupFailure;
                     const descriptions = {
-                        sdk: 'MedPlus chưa kết nối được dịch vụ thông báo. Hãy kiểm tra kết nối mạng rồi tải lại trang.',
-                        worker: 'Trang chưa tải được thành phần nhận thông báo. Hãy mở địa chỉ MedPlus chính thức rồi tải lại trang.',
-                        setup: 'Dịch vụ thông báo chưa khởi tạo được trên địa chỉ web này. Hãy mở MedPlus từ địa chỉ chính thức.',
+                        sdk: 'Ứng dụng Khoa Dược chưa kết nối được dịch vụ thông báo. Hãy kiểm tra kết nối mạng rồi tải lại trang.',
+                        worker: 'Trang chưa tải được thành phần nhận thông báo. Hãy mở địa chỉ chính thức của app Khoa Dược rồi tải lại trang.',
+                        setup: 'Dịch vụ thông báo chưa khởi tạo được trên địa chỉ web này. Hãy mở app Khoa Dược từ địa chỉ chính thức.',
                     };
                     if (failure) {
                         showModal('🔔', 'Chưa kết nối thông báo', descriptions[failure], '', 'Tải lại trang', () => location.reload());
@@ -21705,7 +21706,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     return;
                 }
                 if (typeof oneSignal.Notifications?.isPushSupported === 'function' && !oneSignal.Notifications.isPushSupported()) {
-                    showModal('⚠️', 'Trình duyệt chưa hỗ trợ', 'Hãy mở MedPlus trên trình duyệt hỗ trợ thông báo web.', '', null, null);
+                    showModal('⚠️', 'Trình duyệt chưa hỗ trợ', 'Hãy mở app Khoa Dược trên trình duyệt hỗ trợ thông báo web.', '', null, null);
                     return;
                 }
 
@@ -21730,7 +21731,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 } else if (Notification.permission === 'denied') {
                     showModal('🔕', 'Thông báo bị chặn', 'Bạn có thể bật lại quyền thông báo trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
                 } else if (Notification.permission === 'granted') {
-                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Bạn đã cho phép thông báo. Nếu chuông vẫn chưa chuyển trạng thái, hãy tải lại trang từ địa chỉ MedPlus chính thức rồi thử bật lại.', '', 'Tải lại trang', () => location.reload());
+                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Bạn đã cho phép thông báo. Nếu chuông vẫn chưa chuyển trạng thái, hãy tải lại trang từ địa chỉ chính thức của app Khoa Dược rồi thử bật lại.', '', 'Tải lại trang', () => location.reload());
                 } else {
                     showModal('🔔', 'Chưa cấp quyền thông báo', 'Bấm Bật thông báo và chọn Cho phép khi trình duyệt hỏi.', '', 'Bật thông báo', requestPushSubscription_);
                 }
@@ -21742,9 +21743,9 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
                 if (isIOS && !appInstalled_()) {
                     showModal(
-                        '📲', 'Thêm vào Màn hình chính',
-                        'Trên iPhone/iPad, hãy thêm MedPlus Hàm Yên vào Màn hình chính trước. Sau đó mở MedPlus Hàm Yên từ biểu tượng vừa tạo để bật thông báo.',
-                        '1️⃣ Mở menu Chia sẻ của trình duyệt<br>2️⃣ Chọn “Thêm vào Màn hình chính”<br>3️⃣ Xác nhận Thêm<br>4️⃣ Mở MedPlus Hàm Yên từ Màn hình chính → bấm chuông để bật thông báo',
+                        '📲', 'Thêm Khoa Dược vào Màn hình chính',
+                        'Trên iPhone/iPad, hãy thêm Khoa Dược vào Màn hình chính trước. Sau đó mở Khoa Dược từ biểu tượng vừa tạo để bật thông báo.',
+                        '1️⃣ Mở menu Chia sẻ của trình duyệt<br>2️⃣ Chọn “Thêm vào Màn hình chính”<br>3️⃣ Kiểm tra tên “Khoa Dược” rồi chọn Thêm<br>4️⃣ Mở Khoa Dược từ Màn hình chính → bấm chuông để bật thông báo',
                         null, null
                     );
                     return;
@@ -21770,9 +21771,9 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 }
 
                 showModal(
-                    '📲', 'Cài ứng dụng MedPlus Hàm Yên',
+                    '📲', 'Cài ứng dụng Khoa Dược',
                     'Trình duyệt chưa cung cấp hộp cài đặt trực tiếp tại thời điểm này.',
-                    'Mở menu của trình duyệt và chọn “Cài đặt ứng dụng”, “Install app” hoặc “Thêm vào màn hình chính” nếu có. Sau khi cài, mở MedPlus Hàm Yên và bấm chuông để bật thông báo.',
+                    'Mở menu của trình duyệt và chọn “Cài đặt ứng dụng”, “Install app” hoặc “Thêm vào màn hình chính” nếu có. Sau khi cài, mở Khoa Dược và bấm chuông để bật thông báo.',
                     null, null
                 );
             }
@@ -21793,7 +21794,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     showModal(
                         '🔕', 'Thông báo bị chặn',
                         'Bạn đã từ chối thông báo trước đó. Để bật lại:',
-                        '1️⃣ Mở Cài đặt của trình duyệt hoặc hệ điều hành<br>2️⃣ Tìm Thông báo / Notifications<br>3️⃣ Cho phép thông báo cho MedPlus Hàm Yên<br>4️⃣ Quay lại MedPlus Hàm Yên và bấm chuông',
+                        '1️⃣ Mở Cài đặt của trình duyệt hoặc hệ điều hành<br>2️⃣ Tìm Thông báo / Notifications<br>3️⃣ Cho phép thông báo cho Khoa Dược<br>4️⃣ Quay lại Khoa Dược và bấm chuông',
                         null, null
                     );
                     return;
