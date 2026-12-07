@@ -1,4 +1,4 @@
-const CACHE_NAME = 'medplus-cache-v5.10';
+const CACHE_NAME = 'medplus-cache-v5.11';
 const SHELL_FILES = [
     './',
     'index.html',
@@ -52,7 +52,7 @@ self.addEventListener('fetch', event => {
         return response;
     });
 
-    if (request.mode === 'navigate') {
+    if (request.mode === 'navigate' || request.destination === 'manifest') {
         event.respondWith(fresh.catch(async () => {
             return await cached({ ignoreSearch: true }) || Response.error();
         }));
