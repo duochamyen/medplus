@@ -3,6 +3,91 @@
 <head>
 <meta charset="UTF-8">
 <meta name="color-scheme" content="light">
+<script id="medplus-pwa-install">
+    const MEDPLUS_PWA = (() => {
+        const installedKey = 'medplus_pwa_installed_v1';
+        const appDisplayMode = window.matchMedia('(display-mode: standalone), (display-mode: minimal-ui), (display-mode: window-controls-overlay)');
+        let installPrompt = null;
+        let installed = false;
+
+        function inAppWindow() {
+            return navigator.standalone === true || appDisplayMode.matches;
+        }
+
+        function updateInterface() {
+            window.dispatchEvent(new Event('medplus:pwa-state-change'));
+        }
+
+        function markInstalled() {
+            installPrompt = null;
+            if (installed) return;
+            installed = true;
+            try { localStorage.setItem(installedKey, '1'); } catch (error) {
+                console.warn('Không lưu được trạng thái cài ứng dụng', error);
+            }
+            updateInterface();
+        }
+
+        function isInstalled() {
+            if (inAppWindow() || installed) return true;
+            if (installPrompt) return false;
+            try { return localStorage.getItem(installedKey) === '1'; } catch {
+                return false;
+            }
+        }
+
+        function canInstall() {
+            return Boolean(installPrompt) || typeof navigator.install === 'function';
+        }
+
+        async function requestInstall() {
+            if (installPrompt) {
+                const prompt = installPrompt;
+                installPrompt = null;
+                const choice = await prompt.prompt();
+                const outcome = choice?.outcome || (await prompt.userChoice)?.outcome;
+                if (outcome === 'accepted') markInstalled();
+                return true;
+            }
+            if (typeof navigator.install !== 'function') return false;
+
+            try {
+                await navigator.install();
+            } catch (error) {
+                if (error.name === 'AbortError') return true;
+                throw error;
+            }
+            markInstalled();
+            return true;
+        }
+
+        // Capture the browser events before the rest of the home page initializes.
+        window.addEventListener('beforeinstallprompt', event => {
+            event.preventDefault();
+            if (inAppWindow()) return;
+            installPrompt = event;
+            installed = false;
+            try { localStorage.removeItem(installedKey); } catch (error) {
+                console.warn('Không cập nhật được trạng thái cài ứng dụng', error);
+            }
+            updateInterface();
+        });
+        window.addEventListener('appinstalled', markInstalled);
+        window.addEventListener('storage', event => {
+            if (event.key !== installedKey) return;
+            installed = event.newValue === '1';
+            if (installed) installPrompt = null;
+            updateInterface();
+        });
+        appDisplayMode.addEventListener?.('change', () => {
+            if (inAppWindow()) markInstalled();
+            else updateInterface();
+        });
+        if (inAppWindow()) markInstalled();
+
+        return { inAppWindow, isInstalled, canInstall, requestInstall };
+    })();
+</script>
 <script id="medplus-ham-yen-config">
 const MEDPLUS_CONFIG = Object.freeze({
     // Điền cấu hình riêng của bản Hàm Yên trước khi triển khai.
@@ -33,9 +118,6 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replac
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
     <script id="medplus-onesignal-bootstrap">
         (() => {
-            const appId = MEDPLUS_CONFIG.oneSignalAppId.trim();
-            if (!appId) return;
-
             const scope = new URL('./', document.baseURI);
             const workerUrl = new URL('OneSignalSDKWorker.js', scope);
 
@@ -44,15 +126,18 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replac
                 console.warn('Không khởi tạo được thông báo MedPlus', stage, error);
             }
 
+            // The PWA also uses this worker, even when push is not configured.
+            if (window.isSecureContext && 'serviceWorker' in navigator) {
+                navigator.serviceWorker.register(workerUrl.href, { scope: scope.pathname }).catch(error => {
+                    if (!window.medplusPushSetupFailure) reportSetupFailure('worker', error);
+                });
+            }
+
+            const appId = MEDPLUS_CONFIG.oneSignalAppId.trim();
+            if (!appId) return;
+
             window.OneSignalDeferred = window.OneSignalDeferred || [];
             window.OneSignalDeferred.push(async function (oneSignal) {
-                try {
-                    await navigator.serviceWorker.register(workerUrl.href, { scope: scope.pathname });
-                } catch (error) {
-                    reportSetupFailure('worker', error);
-                    return;
-                }
-
                 try {
                     await oneSignal.init({
                         appId,
@@ -8542,7 +8627,7 @@ body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-
             </div>
         </div>
     </div>
-    <button id="bell-btn" title="Cài Khoa Dược" aria-label="Cài Khoa Dược" onclick="handleBellClick()">
+    <button id="bell-btn" class="install-state" type="button" title="Cài Khoa Dược" aria-label="Cài Khoa Dược" onclick="handleBellClick()" disabled>
         <svg class="bell-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
             <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
@@ -20847,8 +20932,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             if (!bellBtn || !bellModal) return;
 
             const isIOS = (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) && !window.MSStream;
-            const isStandalone = window.navigator.standalone === true
-                              || window.matchMedia('(display-mode: standalone)').matches;
             const hasNotifAPI = 'Notification' in window;
             const NOTIF_KEY = 'medplus_notifications_v1';
             const NOTIF_CLEARED_AT_KEY = 'medplus_notifications_cleared_at_v1';
@@ -21382,9 +21465,8 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             const INSTALL_GUIDE_NEXT_KEY = 'medplus_install_guide_next_at_v1';
             const PUSH_GUIDE_NEXT_KEY = 'medplus_push_guide_next_at_v1';
-            const PWA_INSTALLED_KEY = 'medplus_pwa_installed_v1';
             const GUIDE_INTERVAL_MS = 10 * 24 * 60 * 60 * 1000;
-            let deferredInstallPrompt = null;
+            const INSTALL_HELP_TITLE = 'Cài ứng dụng Khoa Dược';
             let pushSubscribed = false;
             let oneSignalStateKnown = false;
             let activeGuideKind = '';
@@ -21396,8 +21478,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             const guideLater = document.getElementById('engagement-guide-later');
 
             function appInstalled_() {
-                if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) return true;
-                return !isIOS && localStorage.getItem(PWA_INSTALLED_KEY) === '1';
+                return isIOS ? MEDPLUS_PWA.inAppWindow() : MEDPLUS_PWA.isInstalled();
             }
 
             function pushReady_() {
@@ -21427,7 +21508,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             function showEngagementGuide_(kind, force) {
                 if (!guideOverlay || bellModal.classList.contains('show')) return;
                 if (!force && !guideDue_(kind)) return;
-                if (kind === 'install' && appInstalled_()) return;
+                if (kind === 'install' && (appInstalled_() || (!isIOS && !MEDPLUS_PWA.canInstall()))) return;
                 if (kind === 'push' && (!MEDPLUS_CONFIG.oneSignalAppId.trim() || !appInstalled_() || pushReady_())) return;
 
                 activeGuideKind = kind;
@@ -21473,7 +21554,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 if (!appInstalled_()) {
                     bellBtn.classList.add('install-state');
                     bellBtn.dataset.actionState = 'install';
-                    bellBtn.title = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : 'Cài ứng dụng Khoa Dược';
+                    bellBtn.title = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : INSTALL_HELP_TITLE;
                     bellBtn.setAttribute('aria-label', bellBtn.title);
                 } else {
                     bellBtn.dataset.actionState = 'bell';
@@ -21518,23 +21599,23 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 }
             }
 
-            window.addEventListener('beforeinstallprompt', function(event) {
-                event.preventDefault();
-                deferredInstallPrompt = event;
-                if (!window.matchMedia('(display-mode: standalone)').matches) {
-                    localStorage.removeItem(PWA_INSTALLED_KEY);
+            window.addEventListener('medplus:pwa-state-change', function() {
+                updateActionButtonState_();
+                const installHelpOpen = bellModal.classList.contains('show') &&
+                    document.getElementById('bm-title').textContent === INSTALL_HELP_TITLE;
+                if (appInstalled_()) {
+                    localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
+                    localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
+                    hideEngagementGuide_(false);
+                    if (installHelpOpen) window.closeBellModal();
+                    setTimeout(function() { showEngagementGuide_('push', true); }, 550);
+                } else if (MEDPLUS_PWA.canInstall()) {
+                    if (installHelpOpen) {
+                        showModal('📲', INSTALL_HELP_TITLE, 'Bấm Cài đặt để mở hộp cài của trình duyệt.', '', 'Cài đặt', handleInstallAction_);
+                    } else {
+                        maybeShowEngagementGuide_();
+                    }
                 }
-                updateActionButtonState_();
-            });
-
-            window.addEventListener('appinstalled', function() {
-                localStorage.setItem(PWA_INSTALLED_KEY, '1');
-                localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
-                localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
-                deferredInstallPrompt = null;
-                hideEngagementGuide_(false);
-                updateActionButtonState_();
-                setTimeout(function() { showEngagementGuide_('push', true); }, 550);
             });
 
             window.addEventListener('medplus:onesignal-ready', function() {
@@ -21552,9 +21633,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 syncPushSubscriptionState_();
             });
 
-            if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) {
-                localStorage.setItem(PWA_INSTALLED_KEY, '1');
-            }
             syncPushSubscriptionState_();
 
             // Khởi tạo giao diện và hướng dẫn. Không tự focus input hay mở bàn phím.
@@ -21662,13 +21740,14 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             let pushRequestPending = false;
 
-            function waitForPushSubscription_() {
-                return new Promise(resolve => {
-                    function finish() {
+            function waitForPushSubscription_(registration) {
+                return new Promise((resolve, reject) => {
+                    function finish(error) {
                         clearTimeout(timer);
                         window.removeEventListener('medplus:push-subscription-change', checkStatus);
                         window.removeEventListener('medplus:push-permission-change', checkStatus);
-                        resolve();
+                        if (error) reject(error);
+                        else resolve();
                     }
                     function checkStatus() {
                         syncPushSubscriptionState_();
@@ -21678,6 +21757,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     const timer = setTimeout(finish, 20000);
                     window.addEventListener('medplus:push-subscription-change', checkStatus);
                     window.addEventListener('medplus:push-permission-change', checkStatus);
+                    Promise.resolve(registration).then(checkStatus, finish);
                     checkStatus();
                 });
             }
@@ -21691,11 +21771,12 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
                 const oneSignal = window.MedPlusOneSignal;
                 const subscription = oneSignal?.User?.PushSubscription;
-                if (typeof subscription?.optIn !== 'function') {
+                const canOptIn = typeof subscription?.optIn === 'function';
+                if (!canOptIn && typeof oneSignal?.Notifications?.requestPermission !== 'function') {
                     const failure = window.medplusPushSetupFailure;
                     const descriptions = {
                         sdk: 'Ứng dụng Khoa Dược chưa kết nối được dịch vụ thông báo. Hãy kiểm tra kết nối mạng rồi tải lại trang.',
-                        worker: 'Trang chưa tải được thành phần nhận thông báo. Hãy mở địa chỉ chính thức của app Khoa Dược rồi tải lại trang.',
+                        worker: 'Trang chưa tải được thành phần nhận thông báo của Khoa Dược. Hãy tải lại trang rồi bật thông báo.',
                         setup: 'Dịch vụ thông báo chưa khởi tạo được trên địa chỉ web này. Hãy mở app Khoa Dược từ địa chỉ chính thức.',
                     };
                     if (failure) {
@@ -21714,10 +21795,10 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 hideEngagementGuide_(false);
                 pushRequestPending = true;
                 try {
-                    const registration = subscription.optIn();
+                    // Start the browser permission flow directly from the button click.
+                    const registration = canOptIn ? subscription.optIn() : oneSignal.Notifications.requestPermission();
                     showModal('🔔', 'Đang đăng ký thông báo', 'Nếu trình duyệt hỏi quyền thông báo, hãy chọn Cho phép.', '', null, null);
-                    await registration;
-                    await waitForPushSubscription_();
+                    await waitForPushSubscription_(registration);
                 } catch (error) {
                     console.warn('Không đăng ký được thông báo MedPlus', error);
                 } finally {
@@ -21731,17 +21812,20 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 } else if (Notification.permission === 'denied') {
                     showModal('🔕', 'Thông báo bị chặn', 'Bạn có thể bật lại quyền thông báo trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
                 } else if (Notification.permission === 'granted') {
-                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Bạn đã cho phép thông báo. Nếu chuông vẫn chưa chuyển trạng thái, hãy tải lại trang từ địa chỉ chính thức của app Khoa Dược rồi thử bật lại.', '', 'Tải lại trang', () => location.reload());
+                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Trình duyệt đã cho phép thông báo. Bấm Thử lại để hoàn tất đăng ký nhận thông báo.', '', 'Thử lại', requestPushSubscription_);
                 } else {
                     showModal('🔔', 'Chưa cấp quyền thông báo', 'Bấm Bật thông báo và chọn Cho phép khi trình duyệt hỏi.', '', 'Bật thông báo', requestPushSubscription_);
                 }
             }
 
+            let installRequestPending = false;
+
             async function handleInstallAction_() {
+                if (appInstalled_() || installRequestPending) return;
                 scheduleGuideAgain_('install');
                 hideEngagementGuide_(false);
 
-                if (isIOS && !appInstalled_()) {
+                if (isIOS) {
                     showModal(
                         '📲', 'Thêm Khoa Dược vào Màn hình chính',
                         'Trên iPhone/iPad, hãy thêm Khoa Dược vào Màn hình chính trước. Sau đó mở Khoa Dược từ biểu tượng vừa tạo để bật thông báo.',
@@ -21751,35 +21835,26 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     return;
                 }
 
-                if (deferredInstallPrompt) {
-                    const promptEvent = deferredInstallPrompt;
-                    deferredInstallPrompt = null;
-                    try {
-                        await promptEvent.prompt();
-                        const choice = await promptEvent.userChoice;
-                        if (choice && choice.outcome === 'accepted') {
-                            localStorage.setItem(PWA_INSTALLED_KEY, '1');
-                            localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
-                            localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
-                            updateActionButtonState_();
-                            setTimeout(function() { showEngagementGuide_('push', true); }, 550);
-                        }
-                    } catch (e) {
-                        console.warn('Không mở được hộp cài đặt PWA', e);
-                    }
-                    return;
+                installRequestPending = true;
+                try {
+                    if (MEDPLUS_PWA.canInstall() && bellModal.classList.contains('show')) window.closeBellModal();
+                    if (await MEDPLUS_PWA.requestInstall()) return;
+                } catch (error) {
+                    console.warn('Không mở được hộp cài đặt PWA', error);
+                } finally {
+                    installRequestPending = false;
                 }
 
                 showModal(
-                    '📲', 'Cài ứng dụng Khoa Dược',
-                    'Trình duyệt chưa cung cấp hộp cài đặt trực tiếp tại thời điểm này.',
-                    'Mở menu của trình duyệt và chọn “Cài đặt ứng dụng”, “Install app” hoặc “Thêm vào màn hình chính” nếu có. Sau khi cài, mở Khoa Dược và bấm chuông để bật thông báo.',
+                    '📲', INSTALL_HELP_TITLE,
+                    'Khi trình duyệt sẵn sàng, nút Cài đặt sẽ xuất hiện ở đây.',
+                    'Bạn cũng có thể chọn “Cài đặt ứng dụng” trong menu trình duyệt. Sau khi cài, mở Khoa Dược và bấm chuông để bật thông báo.',
                     null, null
                 );
             }
 
             window.handleBellClick = function() {
-                if (bellBtn.dataset.actionState === 'install' || !appInstalled_()) {
+                if (!appInstalled_()) {
                     handleInstallAction_();
                     return;
                 }
@@ -21816,6 +21891,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     requestPushSubscription_
                 );
             };
+            bellBtn.disabled = false;
         })();
                 // ============================================================
         // PERF MODE — Double tap/click header để tắt/bật hiệu ứng
