@@ -19,15 +19,6 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replac
 <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <link rel="preload" as="image" href="./icons/logo-ham-yen.png">
 
-<script>
-  if (MEDPLUS_CONFIG.oneSignalAppId && 'serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./OneSignalSDKWorker.js')
-        .then(reg => console.log('Service Worker registered!', reg))
-        .catch(err => console.error('Service Worker registration failed', err));
-    });
-  }
-</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
     <meta charset="UTF-8">
@@ -39,57 +30,70 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replac
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-    <script>
-        window.OneSignalDeferred = window.OneSignalDeferred || [];
-        OneSignalDeferred.push(async function(OneSignal) {
-            // 1. Khởi tạo OneSignal
-            if (!MEDPLUS_CONFIG.oneSignalAppId) return;
-            await OneSignal.init({
-                appId: MEDPLUS_CONFIG.oneSignalAppId,
-                notifyButton: { enable: false },
-                allowLocalhostAsSecureOrigin: true,
-                serviceWorkerPath: "OneSignalSDKWorker.js",
-                serviceWorkerParam: { scope: new URL("./", document.baseURI).pathname }
-            });
+    <script id="medplus-onesignal-bootstrap">
+        (() => {
+            const appId = MEDPLUS_CONFIG.oneSignalAppId.trim();
+            if (!appId) return;
 
-            // Chia sẻ trạng thái SDK cho nút hành động Cài đặt / Thông báo.
-            window.MedPlusOneSignal = OneSignal;
-            try {
-                OneSignal.User.PushSubscription.addEventListener('change', function() {
-                    window.dispatchEvent(new CustomEvent('medplus:push-subscription-change'));
-                });
-                OneSignal.Notifications.addEventListener('permissionChange', function() {
-                    window.dispatchEvent(new CustomEvent('medplus:push-permission-change'));
-                });
-            } catch (e) {
-                console.warn('Không gắn được listener trạng thái OneSignal', e);
+            const scope = new URL('./', document.baseURI);
+            const workerUrl = new URL('OneSignalSDKWorker.js', scope);
+
+            function reportSetupFailure(stage, error) {
+                window.medplusPushSetupFailure = stage;
+                console.warn('Không khởi tạo được thông báo MedPlus', stage, error);
             }
-            window.dispatchEvent(new CustomEvent('medplus:onesignal-ready'));
 
-            // 2. Lắng nghe sự kiện click thông báo ngay tại Client
-            OneSignal.Notifications.addEventListener('click', function(event) {
-                // Lấy URL từ thông báo (hỗ trợ cả launchURL và additionalData)
-                const launchUrl = event.notification.launchURL || 
-                                 (event.notification.additionalData && event.notification.additionalData.url);
-
-                // Nếu URL có chứa tham số hdsd=
-                const target = launchUrl ? new URL(launchUrl, document.baseURI) : null;
-                if (target && target.origin === location.origin && target.searchParams.has('hdsd')) {
-                    // Ngăn trình duyệt mở tab mới nếu app PWA đang chạy ngầm
-                    event.preventDefault(); 
-                    
-                    // Đẩy URL mới lên thanh địa chỉ mà không reload trang
-                    history.pushState(null, '', target.href);
-                    
-                    // Kích hoạt hàm mở popup tờ hướng dẫn sử dụng
-                    window.hdsdShareAutoOpened = false;
-                    if (typeof openSharedHDSDFromUrl === 'function') {
-                        openSharedHDSDFromUrl();
-                    }
+            window.OneSignalDeferred = window.OneSignalDeferred || [];
+            window.OneSignalDeferred.push(async function (oneSignal) {
+                try {
+                    await navigator.serviceWorker.register(workerUrl.href, { scope: scope.pathname });
+                } catch (error) {
+                    reportSetupFailure('worker', error);
+                    return;
                 }
+
+                try {
+                    await oneSignal.init({
+                        appId,
+                        notifyButton: { enable: false },
+                        allowLocalhostAsSecureOrigin: true,
+                        serviceWorkerPath: workerUrl.pathname.slice(1),
+                        serviceWorkerParam: { scope: scope.pathname },
+                    });
+                } catch (error) {
+                    reportSetupFailure('setup', error);
+                    return;
+                }
+
+                window.MedPlusOneSignal = oneSignal;
+                try {
+                    oneSignal.User.PushSubscription.addEventListener('change', () => {
+                        window.dispatchEvent(new CustomEvent('medplus:push-subscription-change'));
+                    });
+                    oneSignal.Notifications.addEventListener('permissionChange', () => {
+                        window.dispatchEvent(new CustomEvent('medplus:push-permission-change'));
+                    });
+                    oneSignal.Notifications.addEventListener('click', event => {
+                        const url = event.notification.launchURL || event.notification.additionalData?.url;
+                        if (!url) return;
+                        const target = new URL(url, document.baseURI);
+                        if (target.origin !== location.origin || !target.searchParams.has('hdsd')) return;
+                        event.preventDefault?.();
+                        history.pushState(null, '', target.href);
+                        window.hdsdShareAutoOpened = false;
+                        if (typeof openSharedHDSDFromUrl === 'function') openSharedHDSDFromUrl();
+                    });
+                } catch (error) {
+                    console.warn('Không theo dõi được trạng thái thông báo MedPlus', error);
+                }
+                window.dispatchEvent(new CustomEvent('medplus:onesignal-ready'));
             });
-        });
+
+            const sdk = document.createElement('script');
+            sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+            sdk.addEventListener('error', error => reportSetupFailure('sdk', error), { once: true });
+            document.head.appendChild(sdk);
+        })();
     </script>
     <style>
         /* GIỮ NGUYÊN CSS GỐC CỦA BẠN */
@@ -21392,7 +21396,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function appInstalled_() {
                 if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) return true;
-                return localStorage.getItem(PWA_INSTALLED_KEY) === '1';
+                return !isIOS && localStorage.getItem(PWA_INSTALLED_KEY) === '1';
             }
 
             function pushReady_() {
@@ -21423,7 +21427,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 if (!guideOverlay || bellModal.classList.contains('show')) return;
                 if (!force && !guideDue_(kind)) return;
                 if (kind === 'install' && appInstalled_()) return;
-                if (kind === 'push' && (!MEDPLUS_CONFIG.oneSignalAppId || !appInstalled_() || pushReady_())) return;
+                if (kind === 'push' && (!MEDPLUS_CONFIG.oneSignalAppId.trim() || !appInstalled_() || pushReady_())) return;
 
                 activeGuideKind = kind;
                 // Ghi mốc ngay khi hướng dẫn xuất hiện: nếu người dùng đóng tab/bỏ qua, chỉ nhắc lại sau khoảng 10 ngày.
@@ -21488,12 +21492,11 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function syncPushSubscriptionState_() {
                 try {
-                    const os = window.MedPlusOneSignal;
-                    if (os && os.User && os.User.PushSubscription) {
-                        pushSubscribed = os.User.PushSubscription.optedIn === true;
-                        oneSignalStateKnown = true;
-                    }
-                } catch (e) {
+                    const subscription = window.MedPlusOneSignal?.User?.PushSubscription;
+                    oneSignalStateKnown = Boolean(subscription);
+                    pushSubscribed = subscription?.optedIn === true && Boolean(subscription.id);
+                } catch (error) {
+                    oneSignalStateKnown = false;
                     pushSubscribed = false;
                 }
                 updateActionButtonState_();
@@ -21656,48 +21659,80 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 openBellModal();
             }
 
-            async function waitForPushSubscription_(attempts) {
-                for (let i = 0; i < attempts; i++) {
-                    syncPushSubscriptionState_();
-                    if (pushReady_()) return true;
-                    await new Promise(function(resolve) { setTimeout(resolve, 450); });
-                }
-                return pushReady_();
+            let pushRequestPending = false;
+
+            function waitForPushSubscription_() {
+                return new Promise(resolve => {
+                    function finish() {
+                        clearTimeout(timer);
+                        window.removeEventListener('medplus:push-subscription-change', checkStatus);
+                        window.removeEventListener('medplus:push-permission-change', checkStatus);
+                        resolve();
+                    }
+                    function checkStatus() {
+                        syncPushSubscriptionState_();
+                        if (pushReady_() || Notification.permission === 'denied') finish();
+                    }
+
+                    const timer = setTimeout(finish, 20000);
+                    window.addEventListener('medplus:push-subscription-change', checkStatus);
+                    window.addEventListener('medplus:push-permission-change', checkStatus);
+                    checkStatus();
+                });
             }
 
             async function requestPushSubscription_() {
-                if (!MEDPLUS_CONFIG.oneSignalAppId) {
-                    showModal('🔔', 'Thông báo đẩy', 'Thông báo đẩy đang chờ cấu hình OneSignal.', '', null, null);
+                if (pushRequestPending) return;
+                if (!MEDPLUS_CONFIG.oneSignalAppId.trim()) {
+                    showModal('🔔', 'Thông báo đang được thiết lập', 'Khoa đang thiết lập dịch vụ nhận thông báo trên MedPlus.', '', null, null);
                     return;
                 }
-                scheduleGuideAgain_('push');
-                hideEngagementGuide_(false);
-                try {
-                    const os = window.MedPlusOneSignal;
-                    if (os && os.Notifications && typeof os.Notifications.isPushSupported === 'function' && !os.Notifications.isPushSupported()) {
-                        showModal('⚠️', 'Không hỗ trợ', 'Trình duyệt này hiện không hỗ trợ Web Push.', '', null, null);
-                        return;
+
+                const oneSignal = window.MedPlusOneSignal;
+                const subscription = oneSignal?.User?.PushSubscription;
+                if (typeof subscription?.optIn !== 'function') {
+                    const failure = window.medplusPushSetupFailure;
+                    const descriptions = {
+                        sdk: 'MedPlus chưa kết nối được dịch vụ thông báo. Hãy kiểm tra kết nối mạng rồi tải lại trang.',
+                        worker: 'Trang chưa tải được thành phần nhận thông báo. Hãy mở địa chỉ MedPlus chính thức rồi tải lại trang.',
+                        setup: 'Dịch vụ thông báo chưa khởi tạo được trên địa chỉ web này. Hãy mở MedPlus từ địa chỉ chính thức.',
+                    };
+                    if (failure) {
+                        showModal('🔔', 'Chưa kết nối thông báo', descriptions[failure], '', 'Tải lại trang', () => location.reload());
+                    } else {
+                        showModal('🔔', 'Đang kết nối thông báo', 'Hãy đợi vài giây rồi thử bật thông báo.', '', 'Thử lại', requestPushSubscription_);
                     }
-                    if (os && os.User && os.User.PushSubscription && typeof os.User.PushSubscription.optIn === 'function') {
-                        await os.User.PushSubscription.optIn();
-                    } else if (os && os.Notifications && typeof os.Notifications.requestPermission === 'function') {
-                        await os.Notifications.requestPermission();
-                    } else if (hasNotifAPI && Notification.permission !== 'granted') {
-                        await Notification.requestPermission();
-                    }
-                } catch (e) {
-                    console.warn('Không đăng ký được thông báo', e);
+                    return;
+                }
+                if (typeof oneSignal.Notifications?.isPushSupported === 'function' && !oneSignal.Notifications.isPushSupported()) {
+                    showModal('⚠️', 'Trình duyệt chưa hỗ trợ', 'Hãy mở MedPlus trên trình duyệt hỗ trợ thông báo web.', '', null, null);
+                    return;
                 }
 
-                const subscribed = await waitForPushSubscription_(16);
-                updateActionButtonState_();
-                if (subscribed) {
+                scheduleGuideAgain_('push');
+                hideEngagementGuide_(false);
+                pushRequestPending = true;
+                try {
+                    const registration = subscription.optIn();
+                    showModal('🔔', 'Đang đăng ký thông báo', 'Nếu trình duyệt hỏi quyền thông báo, hãy chọn Cho phép.', '', null, null);
+                    await registration;
+                    await waitForPushSubscription_();
+                } catch (error) {
+                    console.warn('Không đăng ký được thông báo MedPlus', error);
+                } finally {
+                    pushRequestPending = false;
+                    syncPushSubscriptionState_();
+                }
+
+                if (pushReady_()) {
                     localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
                     showModal('✅', 'Đã bật thông báo!', 'Bạn sẽ nhận thông báo khi có thuốc mới cập nhật và các thông báo của Khoa Dược - TTB -VTYT. Bấm nút chuông để xem thông báo gần đây.', '', null, null);
-                } else if (hasNotifAPI && Notification.permission === 'denied') {
-                    showModal('🔕', 'Thông báo bị chặn', 'Quyền thông báo đang bị chặn. Bạn có thể bật lại trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
+                } else if (Notification.permission === 'denied') {
+                    showModal('🔕', 'Thông báo bị chặn', 'Bạn có thể bật lại quyền thông báo trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
+                } else if (Notification.permission === 'granted') {
+                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Bạn đã cho phép thông báo. Nếu chuông vẫn chưa chuyển trạng thái, hãy tải lại trang từ địa chỉ MedPlus chính thức rồi thử bật lại.', '', 'Tải lại trang', () => location.reload());
                 } else {
-                    showModal('🔔', 'Chưa đăng ký thông báo', 'Chưa hoàn tất đăng ký nhận thông báo. Bạn có thể bấm nút chuông để thử lại.', '', null, null);
+                    showModal('🔔', 'Chưa cấp quyền thông báo', 'Bấm Bật thông báo và chọn Cho phép khi trình duyệt hỏi.', '', 'Bật thông báo', requestPushSubscription_);
                 }
             }
 
