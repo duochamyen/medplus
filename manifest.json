@@ -1,6 +1,7 @@
 {
   "name": "Khoa Dược",
   "short_name": "Khoa Dược",
+  "id": "/",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fcf7",
