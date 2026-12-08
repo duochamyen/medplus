@@ -1,6 +1,93 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<script id="medplus-pwa-install">
+    const MEDPLUS_PWA = (() => {
+        const installedKey = 'medplus_pwa_installed_v1';
+        const appDisplayMode = window.matchMedia('(display-mode: standalone), (display-mode: minimal-ui), (display-mode: window-controls-overlay)');
+        let installPrompt = null;
+        let installed = false;
+
+        function inAppWindow() {
+            return navigator.standalone === true || appDisplayMode.matches;
+        }
+
+        function updateInterface() {
+            window.dispatchEvent(new Event('medplus:pwa-state-change'));
+        }
+
+        function markInstalled() {
+            installPrompt = null;
+            if (installed) return;
+            installed = true;
+            try { localStorage.setItem(installedKey, '1'); } catch (error) {
+                console.warn('Không lưu được trạng thái cài ứng dụng', error);
+            }
+            updateInterface();
+        }
+
+        function isInstalled() {
+            if (inAppWindow() || installed) return true;
+            if (installPrompt) return false;
+            try { return localStorage.getItem(installedKey) === '1'; } catch {
+                return false;
+            }
+        }
+
+        function canInstall() {
+            return Boolean(installPrompt) || typeof navigator.install === 'function';
+        }
+
+        async function requestInstall() {
+            if (installPrompt) {
+                const prompt = installPrompt;
+                installPrompt = null;
+                const choice = await prompt.prompt();
+                const outcome = choice?.outcome || (await prompt.userChoice)?.outcome;
+                if (outcome === 'accepted') markInstalled();
+                return true;
+            }
+            if (typeof navigator.install !== 'function') return false;
+
+            try {
+                await navigator.install();
+            } catch (error) {
+                if (error.name === 'AbortError') return true;
+                throw error;
+            }
+            markInstalled();
+            return true;
+        }
+
+        // Capture the browser events before the rest of the home page initializes.
+        window.addEventListener('beforeinstallprompt', event => {
+            event.preventDefault();
+            if (inAppWindow()) return;
+            installPrompt = event;
+            installed = false;
+            try { localStorage.removeItem(installedKey); } catch (error) {
+                console.warn('Không cập nhật được trạng thái cài ứng dụng', error);
+            }
+            updateInterface();
+        });
+        window.addEventListener('appinstalled', markInstalled);
+        window.addEventListener('storage', event => {
+            if (event.key !== installedKey) return;
+            installed = event.newValue === '1';
+            if (installed) installPrompt = null;
+            updateInterface();
+        });
+        appDisplayMode.addEventListener?.('change', () => {
+            if (inAppWindow()) markInstalled();
+            else updateInterface();
+        });
+        if (inAppWindow()) markInstalled();
+
+        return { inAppWindow, isInstalled, canInstall, requestInstall };
+    })();
+</script>
 <script id="medplus-ham-yen-config">
 const MEDPLUS_CONFIG = Object.freeze({
     // Điền cấu hình riêng của bản Hàm Yên trước khi triển khai.
@@ -8,91 +95,91 @@ const MEDPLUS_CONFIG = Object.freeze({
     geminiWorkerUrl: '',
     oneSignalAppId: '9a3806bf-2185-4cab-a100-300960a7d014',
     notionImageWorkerUrl: 'https://notion.duochamyen.workers.dev',
-    resourcesWorkerUrl: '',
-    contactUrl: ''
+    resourcesWorkerUrl: 'https://curly-mouse-065c.duochamyen.workers.dev'
 });
 window.medplusNotionImageWorkerUrl = MEDPLUS_CONFIG.notionImageWorkerUrl.replace(/\/+$/, '');
-const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.replace(/\/+$/, '');
+const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.trim().replace(/\/+$/, '');
 </script>
-<link rel="manifest" href="./manifest.json">
-<!-- Khi điện thoại ở Light Mode -->
-<meta name="theme-color" content="#eef2f0" media="(prefers-color-scheme: light)">
-<!-- Khi điện thoại ở Dark Mode -->
-<meta name="theme-color" content="#020810" media="(prefers-color-scheme: dark)">
-<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.json?v=white-1">
+<meta name="theme-color" content="#eef2f0">
+<meta name="apple-mobile-web-app-title" content="Khoa Dược">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png?v=white-1">
 <link rel="preload" as="image" href="./icons/logo-ham-yen.png">
 
-<script>
-  if (MEDPLUS_CONFIG.oneSignalAppId && 'serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./OneSignalSDKWorker.js')
-        .then(reg => console.log('Service Worker registered!', reg))
-        .catch(err => console.error('Service Worker registration failed', err));
-    });
-  }
-</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>MedPlus Hàm Yên | Khoa Dược - TTB -VTYT</title>
-    <link rel="icon" sizes="any" href="./icons/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png">
+    <title>Khoa Dược</title>
+    <link rel="icon" sizes="any" href="./icons/favicon.ico?v=white-1">
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png?v=white-1">
+    <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png?v=white-1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-    <script>
-        window.OneSignalDeferred = window.OneSignalDeferred || [];
-        OneSignalDeferred.push(async function(OneSignal) {
-            // 1. Khởi tạo OneSignal
-            if (!MEDPLUS_CONFIG.oneSignalAppId) return;
-            await OneSignal.init({
-                appId: MEDPLUS_CONFIG.oneSignalAppId,
-                notifyButton: { enable: false },
-                allowLocalhostAsSecureOrigin: true,
-                serviceWorkerPath: "OneSignalSDKWorker.js",
-                serviceWorkerParam: { scope: new URL("./", document.baseURI).pathname }
-            });
+    <script id="medplus-onesignal-bootstrap">
+        (() => {
+            const scope = new URL('./', document.baseURI);
+            const workerUrl = new URL('OneSignalSDKWorker.js', scope);
 
-            // Chia sẻ trạng thái SDK cho nút hành động Cài đặt / Thông báo.
-            window.MedPlusOneSignal = OneSignal;
-            try {
-                OneSignal.User.PushSubscription.addEventListener('change', function() {
-                    window.dispatchEvent(new CustomEvent('medplus:push-subscription-change'));
-                });
-                OneSignal.Notifications.addEventListener('permissionChange', function() {
-                    window.dispatchEvent(new CustomEvent('medplus:push-permission-change'));
-                });
-            } catch (e) {
-                console.warn('Không gắn được listener trạng thái OneSignal', e);
+            function reportSetupFailure(stage, error) {
+                window.medplusPushSetupFailure = stage;
+                console.warn('Không khởi tạo được thông báo MedPlus', stage, error);
             }
-            window.dispatchEvent(new CustomEvent('medplus:onesignal-ready'));
 
-            // 2. Lắng nghe sự kiện click thông báo ngay tại Client
-            OneSignal.Notifications.addEventListener('click', function(event) {
-                // Lấy URL từ thông báo (hỗ trợ cả launchURL và additionalData)
-                const launchUrl = event.notification.launchURL || 
-                                 (event.notification.additionalData && event.notification.additionalData.url);
+            // The PWA also uses this worker, even when push is not configured.
+            if (window.isSecureContext && 'serviceWorker' in navigator) {
+                navigator.serviceWorker.register(workerUrl.href, { scope: scope.pathname }).catch(error => {
+                    if (!window.medplusPushSetupFailure) reportSetupFailure('worker', error);
+                });
+            }
 
-                // Nếu URL có chứa tham số hdsd=
-                const target = launchUrl ? new URL(launchUrl, document.baseURI) : null;
-                if (target && target.origin === location.origin && target.searchParams.has('hdsd')) {
-                    // Ngăn trình duyệt mở tab mới nếu app PWA đang chạy ngầm
-                    event.preventDefault(); 
-                    
-                    // Đẩy URL mới lên thanh địa chỉ mà không reload trang
-                    history.pushState(null, '', target.href);
-                    
-                    // Kích hoạt hàm mở popup tờ hướng dẫn sử dụng
-                    window.hdsdShareAutoOpened = false;
-                    if (typeof openSharedHDSDFromUrl === 'function') {
-                        openSharedHDSDFromUrl();
-                    }
+            const appId = MEDPLUS_CONFIG.oneSignalAppId.trim();
+            if (!appId) return;
+
+            window.OneSignalDeferred = window.OneSignalDeferred || [];
+            window.OneSignalDeferred.push(async function (oneSignal) {
+                try {
+                    await oneSignal.init({
+                        appId,
+                        notifyButton: { enable: false },
+                        allowLocalhostAsSecureOrigin: true,
+                        serviceWorkerPath: workerUrl.pathname.slice(1),
+                        serviceWorkerParam: { scope: scope.pathname },
+                    });
+                } catch (error) {
+                    reportSetupFailure('setup', error);
+                    return;
                 }
+
+                window.MedPlusOneSignal = oneSignal;
+                try {
+                    oneSignal.User.PushSubscription.addEventListener('change', () => {
+                        window.dispatchEvent(new CustomEvent('medplus:push-subscription-change'));
+                    });
+                    oneSignal.Notifications.addEventListener('permissionChange', () => {
+                        window.dispatchEvent(new CustomEvent('medplus:push-permission-change'));
+                    });
+                    oneSignal.Notifications.addEventListener('click', event => {
+                        const url = event.notification.launchURL || event.notification.additionalData?.url;
+                        if (!url) return;
+                        const target = new URL(url, document.baseURI);
+                        if (target.origin !== location.origin || !target.searchParams.has('hdsd')) return;
+                        event.preventDefault?.();
+                        history.pushState(null, '', target.href);
+                        window.hdsdShareAutoOpened = false;
+                        if (typeof openSharedHDSDFromUrl === 'function') openSharedHDSDFromUrl();
+                    });
+                } catch (error) {
+                    console.warn('Không theo dõi được trạng thái thông báo MedPlus', error);
+                }
+                window.dispatchEvent(new CustomEvent('medplus:onesignal-ready'));
             });
-        });
+
+            const sdk = document.createElement('script');
+            sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+            sdk.addEventListener('error', error => reportSetupFailure('sdk', error), { once: true });
+            document.head.appendChild(sdk);
+        })();
     </script>
     <style>
         /* GIỮ NGUYÊN CSS GỐC CỦA BẠN */
@@ -106,7 +193,7 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.replace(/\/+$
         body:not(.dark-mode)::before{background:url(bgl.webp) center center / cover no-repeat!important}
         body:not(.dark-mode) .header-main::before{background:rgba(238,250,232,0.78)!important;border:1px solid rgba(46,125,50,0.46)!important;box-shadow:0 8px 30px rgba(27,94,32,0.24),0 0 16px rgba(76,175,80,0.2),inset 0 1px 0 rgba(255,255,255,0.55)!important}
         body:not(.dark-mode) .header-title{color:#1b5e20!important;text-shadow:0 1px 0 rgba(255,255,255,0.85),0 3px 12px rgba(27,94,32,0.22)}
-        body:not(.dark-mode) .header-subtitle{color:#2e7d32!important;opacity:0.98!important;text-shadow:0 1px 0 rgba(255,255,255,0.8)}
+        body:not(.dark-mode) .header-subtitle{color:#075a8b!important;opacity:0.98!important;text-shadow:0 1px 0 rgba(255,255,255,0.8)}
         body:not(.dark-mode) .glass-card,body:not(.dark-mode) .skeleton-card{background:rgba(248,255,247,0.78)!important;border:1px solid rgba(46,125,50,0.28)!important;box-shadow:0 8px 28px rgba(27,94,32,0.18)!important}
         body:not(.dark-mode) .glass-card:hover,body:not(.dark-mode) .glass-card.card-tilt-active{background:rgba(255,255,255,0.86)!important;border-color:rgba(46,125,50,0.42)!important;box-shadow:var(--card-depth-x,0px) var(--card-depth-y,5px) 0 rgba(27,94,32,.11),0 16px 34px rgba(27,94,32,.19),0 0 0 1px rgba(255,255,255,0.72)!important}
         body:not(.dark-mode) .search-box,body:not(.dark-mode) .abc-toggle-btn,body:not(.dark-mode) .view-btn,body:not(.dark-mode) .letter-btn,body:not(.dark-mode) .group-filter-select{background-color:rgba(247,255,245,0.94)!important;border-color:rgba(46,125,50,0.36)!important;box-shadow:0 4px 18px rgba(27,94,32,0.16)!important;color:#2e7d32!important}
@@ -131,198 +218,6 @@ const MEDPLUS_RESOURCES_WORKER = MEDPLUS_CONFIG.resourcesWorkerUrl.replace(/\/+$
 
         .glass-panel{background:var(--g-bg);backdrop-filter:var(--g-blur);-webkit-backdrop-filter:var(--g-blur);border:1px solid var(--g-border);box-shadow:var(--shadow);border-radius:var(--rad)}
 
-
-/* Hàm Yên launch and header identity. */
-.medplus-launch-intro {
-  position: fixed;
-  inset: 0;
-  z-index: 12050;
-  display: grid;
-  place-items: center;
-  padding: max(28px, env(safe-area-inset-top, 0px)) 20px
-    max(56px, env(safe-area-inset-bottom, 0px));
-  isolation: isolate;
-  overflow: hidden;
-  touch-action: none;
-  color: #164229;
-}
-
-.medplus-launch-intro[hidden] { display: none; }
-
-.medplus-launch-intro::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: radial-gradient(ellipse at 50% 38%, #f2fff3 0%, #def5e3 50%, #a9d7b6 100%);
-  transition: opacity .58s ease;
-}
-
-body.dark-mode .medplus-launch-intro { color: #ebf9ee; }
-body.dark-mode .medplus-launch-intro::before {
-  background: radial-gradient(ellipse at 50% 37%, #315d42 0%, #173927 53%, #081c13 100%);
-}
-
-.medplus-launch-intro-stage {
-  display: grid;
-  justify-items: center;
-  gap: clamp(15px, 3vmin, 23px);
-  width: min(100%, 640px);
-  text-align: center;
-}
-
-.medplus-launch-logo-frame {
-  width: clamp(96px, 34vmin, 158px);
-  aspect-ratio: 1;
-}
-
-.medplus-hospital-mark {
-  display: block;
-  object-fit: contain;
-  background: transparent;
-}
-
-.medplus-launch-logo {
-  width: 100%;
-  height: 100%;
-  filter: drop-shadow(0 6px 12px rgba(14, 59, 34, .18));
-  animation: medplusHospitalMarkIn .36s ease-out both;
-}
-
-.medplus-launch-copy {
-  transition: opacity .25s ease, transform .3s ease;
-  animation: medplusHospitalTitleIn .45s .1s ease-out both;
-}
-
-.medplus-launch-title {
-  margin: 0;
-  font-size: clamp(1.17rem, 4.4vw, 2.35rem);
-  line-height: 1.22;
-  font-weight: 800;
-  text-wrap: balance;
-}
-
-.medplus-launch-credit {
-  margin: .7rem 0 0;
-  font-size: .78rem;
-  opacity: .78;
-}
-
-.medplus-launch-skip {
-  position: absolute;
-  right: max(20px, env(safe-area-inset-right, 0px));
-  bottom: max(20px, env(safe-area-inset-bottom, 0px));
-  padding: .52rem .9rem;
-  border: 1px solid currentColor;
-  border-radius: 99px;
-  color: inherit;
-  background: transparent;
-  font: inherit;
-  font-size: .84rem;
-  cursor: pointer;
-}
-
-.medplus-launch-skip:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-.medplus-launch-intro.medplus-launch-departing::before,
-.medplus-launch-intro.medplus-launch-departing .medplus-launch-copy,
-.medplus-launch-intro.medplus-launch-departing .medplus-launch-skip { opacity: 0; }
-.medplus-launch-intro.medplus-launch-departing .medplus-launch-copy {
-  animation: none;
-  transform: translateY(-4px);
-}
-
-.medplus-launch-flyer {
-  position: fixed;
-  z-index: 12080;
-  top: 0;
-  left: 0;
-  max-width: none;
-  max-height: none;
-  pointer-events: none;
-  transform-origin: top left;
-  will-change: transform;
-  animation: none;
-}
-
-body.medplus-launch-intro-running {
-  overflow: hidden !important;
-}
-
-body:is(.medplus-launch-intro-running, .medplus-launch-logo-in-flight) .header-main .zen-logo {
-  animation: none !important;
-  transform: none !important;
-}
-
-body:is(.medplus-launch-intro-running, .medplus-launch-logo-in-flight) #medplusHeaderHospitalMark,
-body.dark-mode:is(.medplus-launch-intro-running, .medplus-launch-logo-in-flight) .header-main .zen-logo::before {
-  opacity: 0 !important;
-}
-
-@media (max-height: 460px) {
-  .medplus-launch-intro-stage { gap: 12px; }
-  .medplus-launch-logo-frame { width: clamp(80px, 33vmin, 122px); }
-  .medplus-launch-title { font-size: clamp(1.12rem, 4vw, 1.65rem); }
-}
-
-@keyframes medplusHospitalMarkIn {
-  from { opacity: 0; transform: scale(.94); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes medplusHospitalTitleIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .medplus-launch-intro::before,
-  .medplus-launch-copy,
-  .medplus-launch-logo { animation: none; transition: none; }
-}
-
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) #medplusDesktopNav > button,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) #medplusDesktopNav > .medplus-nav-search-wrap,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) .medplus-nav-badge{
-  opacity:0!important;animation:none!important;filter:none!important;
-}
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) .medplus-mobile-actions{
-  opacity:0!important;transform:translate3d(0,-7px,0)!important;pointer-events:none!important;animation:none!important;
-}
-/* Hiệu ứng một lần của card/skeleton cũng không chạy mất phía sau intro. */
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) .glass-card,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-shell) .skeleton-el{
-  animation-play-state:paused!important;
-}
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-count) .count-badge{
-  opacity:0!important;transform:translate3d(0,8px,0) scale(.96)!important;animation:none!important;
-}
-body.medplus-launch-phase-count .count-badge{animation:medplusPostIntroCountBadgeIn .58s cubic-bezier(.22,1,.36,1) both}
-body.medplus-launch-phase-shell .medplus-mobile-actions{animation:medplusPostIntroMobileActionsIn .52s cubic-bezier(.22,1,.36,1) both}
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-tools) .iv-badge-btn{
-  animation-play-state:paused,paused!important;opacity:0!important;
-}
-body.medplus-launch-phase-tools .iv-badge-btn:nth-child(1){animation-delay:.00s,3.00s!important}
-body.medplus-launch-phase-tools .iv-badge-btn:nth-child(2){animation-delay:.10s,3.15s!important}
-body.medplus-launch-phase-tools .iv-badge-btn:nth-child(3){animation-delay:.20s,3.30s!important}
-body.medplus-launch-phase-tools .iv-badge-btn:nth-child(4){animation-delay:.30s,3.45s!important}
-/* Các animation nền/chu kỳ không tiêu hao thời gian trong intro; chỉ bắt đầu sau khi logo đã hạ cánh. */
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .iv-badge-btn .syringe-icon,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .iv-badge-btn .tk-icon,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .zen-logo,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .medplus-badge::after,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) #chat-widget-btn,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .new-badge,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .new-badge::before,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .new-badge::after,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .leaf,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .star,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .shooting-star,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .planet,
-body.medplus-launch-orchestrated:not(.medplus-launch-phase-steady) .product-grid.list-view .marquee-track{
-  animation-play-state:paused!important;
-}
-@keyframes medplusPostIntroCountBadgeIn{0%{opacity:0;transform:translate3d(0,8px,0) scale(.96)}100%{opacity:1;transform:none}}
-@keyframes medplusPostIntroMobileActionsIn{0%{opacity:0;transform:translate3d(0,-7px,0) scale(.97)}100%{opacity:1;transform:none}}
 
 :root{
   --medplus-nav-height:52px;
@@ -516,131 +411,7 @@ body{
   border-color:rgba(255,255,255,.48);
 }
 
-/* Nút chuyển ngày/đêm mới, dùng lại toggleTheme() và tông màu navbar truyền thống. */
-.medplus-app-nav .medplus-theme-control{
-  position:relative;
-  z-index:1;
-  display:inline-flex;
-  align-items:center;
-  justify-content:space-between;
-  box-sizing:border-box;
-  flex:0 0 56px;
-  width:56px;
-  height:32px;
-  padding:3px;
-  margin-left:3px;
-  border:1px solid rgba(46,125,50,.24);
-  border-radius:999px;
-  background:rgba(255,255,255,.45);
-  color:#2e7d32;
-  box-shadow:0 2px 8px rgba(27,94,32,.10),inset 0 1px 0 rgba(255,255,255,.65);
-  font:inherit;
-  cursor:pointer;
-  appearance:none;
-  -webkit-appearance:none;
-  -webkit-tap-highlight-color:transparent;
-  transition:background .22s ease, border-color .22s ease,box-shadow .22s ease;
-}
-.medplus-app-nav .medplus-theme-control::after{content:none}
-.medplus-app-nav .medplus-theme-control:hover{
-  background:rgba(255,255,255,.66);
-  box-shadow:0 3px 12px rgba(27,94,32,.16),inset 0 1px 0 rgba(255,255,255,.75);
-  transform:none;
-}
-.medplus-app-nav .medplus-theme-control:focus-visible{
-  outline:2px solid #43a047;
-  outline-offset:2px;
-}
-.medplus-theme-choice{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  flex:0 0 24px;
-  width:24px;
-  height:24px;
-  border-radius:50%;
-  color:inherit;
-  opacity:.55;
-  line-height:0;
-  transition:opacity .2s ease,background .2s ease,box-shadow .2s ease,color .2s ease;
-}
-.medplus-theme-choice svg{display:block;width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-body:not(.dark-mode) .medplus-theme-sun,
-body.dark-mode .medplus-theme-moon{
-  background:#fff;
-  color:#1b5e20;
-  opacity:1;
-  box-shadow:0 1px 5px rgba(0,0,0,.16);
-}
-body.dark-mode .medplus-app-nav .medplus-theme-control{
-  background:rgba(8,20,42,.68);
-  border-color:rgba(80,220,180,.28);
-  color:#50dcb4;
-  box-shadow:none;
-}
-body.dark-mode .medplus-app-nav .medplus-theme-control:hover{background:rgba(20,45,80,.84)}
-body.dark-mode .medplus-theme-moon{
-  background:rgba(80,220,180,.19);
-  color:#84f3d0;
-  box-shadow:0 0 0 1px rgba(80,220,180,.28);
-}
-/* Trang phụ có thể ép màu navbar sáng ngay cả khi nội dung đang ở Dark Mode. */
-body.medplus-nav-light-only .medplus-app-nav .medplus-theme-control{
-  background:rgba(255,255,255,.45)!important;
-  border-color:rgba(46,125,50,.24)!important;
-  color:#2e7d32!important;
-  box-shadow:0 2px 8px rgba(27,94,32,.10)!important;
-}
-body.medplus-nav-light-only .medplus-theme-choice:is(.medplus-theme-sun,.medplus-theme-moon){color:#2e7d32}
-body.medplus-nav-light-only.dark-mode .medplus-theme-moon{
-  background:rgba(46,125,50,.12);
-  color:#1b5e20;
-  box-shadow:0 0 0 1px rgba(46,125,50,.18);
-}
-/* Control shrinks in the existing navbar flex row; only sections with theme support expose it. */
-.medplus-app-nav .medplus-theme-control{
-  max-width:56px;
-  animation:none!important; /* unaffected by general navbar entrance sequence */
-  overflow:hidden;
-  transform:translateX(0);
-  opacity:1;
-  visibility:visible;
-  transition:max-width .30s cubic-bezier(.2,.8,.2,1),
-    flex-basis .30s cubic-bezier(.2,.8,.2,1), width .30s cubic-bezier(.2,.8,.2,1),
-    margin .30s cubic-bezier(.2,.8,.2,1), padding .30s cubic-bezier(.2,.8,.2,1),
-    border-width .30s cubic-bezier(.2,.8,.2,1), opacity .20s ease,
-    transform .30s cubic-bezier(.2,.8,.2,1), visibility 0s linear 0s,
-    background .22s ease, box-shadow .22s ease;
-}
-body.medplus-theme-unavailable .medplus-app-nav .medplus-theme-control{
-  flex-basis:0;
-  width:0;
-  max-width:0;
-  padding:0;
-  border-width:0;
-  margin-left:-5px;
-  opacity:0;
-  visibility:hidden;
-  transform:translateX(10px);
-  pointer-events:none;
-  transition:max-width .30s cubic-bezier(.2,.8,.2,1),
-    flex-basis .30s cubic-bezier(.2,.8,.2,1), width .30s cubic-bezier(.2,.8,.2,1),
-    margin .30s cubic-bezier(.2,.8,.2,1), padding .30s cubic-bezier(.2,.8,.2,1),
-    border-width .30s cubic-bezier(.2,.8,.2,1), opacity .20s ease,
-    transform .30s cubic-bezier(.2,.8,.2,1), visibility 0s linear .30s;
-}
-/* Mobile has an 8px flex gap; remove the unused gap along with the hidden button. */
-body.medplus-theme-unavailable .medplus-mobile-actions .medplus-theme-control{
-  margin-left:-8px;
-}
-@media(prefers-reduced-motion:reduce){
-  .medplus-app-nav .medplus-theme-control,
-  body.medplus-theme-unavailable .medplus-app-nav .medplus-theme-control{
-    transition:none!important;
-  }
-}
-
-/* Dải PC hẹp vẫn đủ chỗ cho 7 nút cũ và nút chuyển sáng/tối. */
+/* Dải PC hẹp vẫn đủ chỗ cho các mục điều hướng. */
 @media(min-width:1100px) and (max-width:1240px){
   #medplusDesktopNav{gap:3px}
   #medplusDesktopNav > button[data-medplus-nav]{padding-left:7px;padding-right:7px;font-size:.74rem}
@@ -999,23 +770,46 @@ body.medplus-aux-open .medplus-aux-frame-wrap{
 
         .header-main{display:flex;align-items:center;justify-content:center;gap:15px;margin-bottom:30px;padding:22px 25px;position:relative;background:transparent;border:none;box-shadow:none;user-select:none;-webkit-user-select:none;}
         .header-main::before{content:'';position:absolute;inset:0;background:var(--g-bg);backdrop-filter:var(--g-blur);-webkit-backdrop-filter:var(--g-blur);border:1px solid rgba(76,175,80,0.6);box-shadow:0 8px 32px rgba(0,0,0,0.1), 0 0 20px rgba(76,175,80,0.3), inset 0 0 12px rgba(76,175,80,0.1);border-radius:var(--rad);z-index:2;}
-        .zen-logo{position:relative;z-index:10;overflow:visible;animation:zenBreathWiggle 8s ease-in-out infinite;transform-origin:center center;will-change:transform;}
+        .zen-logo {
+            --hospital-logo-slot: 62px;
+            --hospital-logo-size: var(--hospital-logo-slot);
+            --hospital-logo-end: 0px;
+            flex: 0 0 auto;
+            width: var(--hospital-logo-slot);
+            height: var(--hospital-logo-slot);
+            position: relative;
+            z-index: 10;
+            overflow: visible;
+            animation: zenBreathWiggle 8s ease-in-out infinite;
+            transform-origin: calc(100% - var(--hospital-logo-end) - var(--hospital-logo-size) / 2) center;
+        }
         .header-content{text-align:center;position:relative;z-index:10;}
 
-        .zen-logo img{width:62px;height:62px;display:block;position:relative;z-index:1;object-fit:contain;object-position:center;animation:none;border-radius:0;flex-shrink:0;box-shadow:none;filter:drop-shadow(0 4px 7px rgba(0,0,0,0.15))}
-        @keyframes zenBreathWiggle{
-            0%, 50%, 100% { transform: scale(1) rotate(0deg); }
-            25% { transform: scale(1.06) rotate(0deg); }
-            62% { transform: scale(1.04) rotate(0deg); } 
-            68% { transform: scale(1.09) rotate(-8deg); }
-            75% { transform: scale(1.12) rotate(8deg); }
-            82% { transform: scale(1.09) rotate(-5deg); }
-            88% { transform: scale(1.04) rotate(0deg); }
+        .zen-logo img {
+            position: absolute;
+            top: 50%;
+            right: var(--hospital-logo-end);
+            width: var(--hospital-logo-size);
+            height: var(--hospital-logo-size);
+            transform: translateY(-50%);
+            display: block;
+            z-index: 1;
+            object-fit: contain;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,.15));
         }
-        
+        @keyframes zenBreathWiggle {
+            0%, 50%, 100% { transform: scale(1) rotate(0deg); }
+            25% { transform: scale(.96) rotate(0deg); }
+            62% { transform: scale(.98) rotate(0deg); }
+            68% { transform: scale(.95) rotate(-2deg); }
+            75% { transform: scale(.95) rotate(2deg); }
+            82% { transform: scale(.96) rotate(-1deg); }
+            88% { transform: scale(.98) rotate(0deg); }
+        }
+
         .header-title{color:var(--green);font-size:clamp(20px,4.5vw,28px);font-weight:900;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:10px}
         
-        .medplus-badge{background:linear-gradient(135deg,#43a047,#2e7d32);color:#fff;padding:5px 14px;border-radius:10px;font-weight:900;font-size:18px;display:inline-block;box-shadow:0 3px 10px rgba(46,125,50,0.3);position:relative;overflow:hidden}
+        .medplus-badge{background:linear-gradient(135deg,#43a047,#2e7d32);color:#ffd36b;text-shadow:0 1px 2px #173f25;padding:5px 14px;border-radius:10px;font-weight:900;font-size:18px;display:inline-block;box-shadow:0 3px 10px rgba(46,125,50,0.3);position:relative;overflow:hidden}
         .medplus-badge::after{content:'';position:absolute;top: -150%; left: -150%; width: 300%; height: 300%;background: linear-gradient(135deg, transparent, rgba(255,255,255,0.5), transparent);animation: badgeSweepDiagonal 4s ease-in-out infinite;}
         @keyframes badgeSweepDiagonal{0%{ top: -150%; left: -150%; }30%, 100%{ top: 100%; left: 100%; }}
         .header-subtitle{color:var(--green);font-size:13px;margin-top:4px;opacity:0.85;font-weight:600;letter-spacing:0.5px}
@@ -1360,7 +1154,7 @@ html body.perf-mode #grid .glass-card.medplus-card-modal-reentry {animation:none
 
             .letter-btn{flex-shrink:0}
             .header-main{gap:8px;padding:15px 12px}
-            .zen-logo img{width:48px;height:48px}
+            .zen-logo{--hospital-logo-slot:48px}
             .header-title{flex-wrap:nowrap;font-size:clamp(14px,4.2vw,20px);gap:5px;white-space:nowrap}
             .medplus-badge{font-size:clamp(11px,3.2vw,15px);padding:3px 8px}
             .header-subtitle{font-size:11px}
@@ -8275,7 +8069,6 @@ body{padding:0!important}
 body.medplus-aux-open #medplusMainScroll{visibility:hidden;pointer-events:none}
 body.modal-open #medplusMainScroll,
 body.bell-modal-open #medplusMainScroll,
-body.medplus-launch-intro-running #medplusMainScroll{overflow-y:hidden;pointer-events:none}
 body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-gap,0px)}
 </style>
 <link rel="stylesheet" href="assets/medplus-brand/brand.css?v=20261028n1">
@@ -8397,42 +8190,7 @@ body.modal-open #medplusMainScroll{padding-right:var(--medplus-locked-scrollbar-
 </style>
 
 </head>
-<body class="medplus-launch-orchestrated medplus-launch-intro-running">
-
-    <div class="medplus-launch-intro" id="medplusLaunchIntro" role="region" aria-labelledby="medplusIntroTitle">
-      <div class="medplus-launch-intro-stage">
-        <div class="medplus-launch-logo-frame">
-          <img id="medplusIntroLogo" class="medplus-hospital-mark medplus-launch-logo" src="./icons/logo-ham-yen.png" alt="" width="500" height="500" fetchpriority="high">
-        </div>
-        <div class="medplus-launch-copy">
-          <h1 class="medplus-launch-title" id="medplusIntroTitle">Bệnh viện Đa khoa khu vực Hàm Yên</h1>
-          <p class="medplus-launch-credit">Made by DS.Ngọc Anh</p>
-        </div>
-        <button type="button" id="medplusSkipIntro" class="medplus-launch-skip">Bỏ qua</button>
-      </div>
-    </div>
-<script>
-// Let the homepage continue if the launch controller cannot finish.
-window.setTimeout(() => {
-    if (window.medplusIntroFinished) return;
-    window.medplusIntroFinished = true;
-    const overlay = document.getElementById('medplusLaunchIntro');
-    overlay.hidden = true;
-    overlay.setAttribute('aria-hidden', 'true');
-    document.getElementById('medplusIntroLogo')?.remove();
-    document.body.classList.remove('medplus-launch-intro-running', 'medplus-launch-logo-in-flight');
-    document.body.classList.add('medplus-post-intro-ready');
-    document.getElementById('medplusAppNav')?.classList.add('mw-logo-ready');
-    for (const phase of ['shell', 'count', 'tools', 'steady', 'ambient', 'badge-pop']) {
-        const className = 'medplus-launch-phase-' + phase;
-        if (document.body.classList.contains(className)) continue;
-        document.body.classList.add(className);
-        window.dispatchEvent(new CustomEvent(className, { detail: { phase } }));
-    }
-    window.dispatchEvent(new CustomEvent('medplus-launch-intro-finished'));
-}, 4200);
-</script>
-
+<body>
 
     <!-- medplus-scene-leaves-in-home -->
     <div id="perf-toast"><span id="perf-toast-icon">⚡</span> <span id="perf-toast-msg">Đã tắt hiệu ứng — tiết kiệm pin</span></div>
@@ -8481,19 +8239,11 @@ window.setTimeout(() => {
     <button type="button" data-medplus-nav="lichtruc" onclick="medplusNavSwitch('lichtruc')"><span class="medplus-nav-label">LỊCH TRỰC</span></button>
     <button type="button" data-medplus-nav="lienhe" onclick="medplusNavSwitch('lienhe')"><span class="medplus-nav-label">LIÊN HỆ</span></button>
   
-    <button type="button" class="medplus-theme-control" id="medplusDesktopThemeToggle" onclick="toggleTheme()" aria-label="Chuyển giao diện sáng hoặc tối" title="Chuyển giao diện sáng/tối">
-      <span class="medplus-theme-choice medplus-theme-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></span>
-      <span class="medplus-theme-choice medplus-theme-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.1A8.6 8.6 0 0 1 8.9 3.4 8.6 8.6 0 1 0 20.6 15.1Z"></path></svg></span>
-    </button>
   </nav>
 
   <div class="medplus-mobile-actions medplus-controls-outline" id="medplusMobileActions">
     <!-- medplus-search-mobile-in-dock -->
 
-    <button type="button" class="medplus-theme-control" id="medplusMobileThemeToggle" onclick="toggleTheme()" aria-label="Chuyển giao diện sáng hoặc tối" title="Chuyển giao diện sáng/tối">
-      <span class="medplus-theme-choice medplus-theme-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></span>
-      <span class="medplus-theme-choice medplus-theme-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.1A8.6 8.6 0 0 1 8.9 3.4 8.6 8.6 0 1 0 20.6 15.1Z"></path></svg></span>
-    </button>
 
     <button type="button" class="medplus-hamburger" id="medplusHamburgerBtn" aria-label="Mở menu điều hướng">
       <span></span><span></span><span></span>
@@ -8579,12 +8329,11 @@ window.setTimeout(() => {
 
     <main id="medplusMainScroll" aria-label="Tra cứu thuốc" tabindex="0">
 <div class="nature-background" id="leaf-container"></div>
-<div class="night-background" id="night-container" style="display:none;"></div>
     <div class="container">
         <div class="glass-panel header-main">
             <div class="zen-logo" style="cursor:pointer;" onclick="medplusToggleEffects()" title="Bật/tắt hiệu ứng" role="button" tabindex="0" aria-label="Bật hoặc tắt hiệu ứng" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();medplusToggleEffects();}">
-                <img id="medplusHeaderHospitalMark" class="medplus-hospital-mark"
-                     src="./icons/logo-ham-yen.png" alt="Logo Bệnh viện Đa khoa khu vực Hàm Yên">
+                <img id="medplusHeaderHospitalMark" src="./icons/logo-ham-yen.png"
+                     width="62" height="62" alt="Logo Bệnh viện Đa khoa khu vực Hàm Yên">
             </div>
             <div class="header-content">
                 <h1 class="header-title">
@@ -8593,6 +8342,38 @@ window.setTimeout(() => {
                 <p class="header-subtitle">Khoa Dược - TTB -VTYT — BVĐK khu vực Hàm Yên</p>
             </div>
         </div>
+
+<script id="medplus-hospital-logo-fit">
+(() => {
+  const image = document.getElementById('medplusHeaderHospitalMark');
+  const header = image?.closest('.header-main');
+  const heading = header?.querySelector('.header-content');
+  if (!heading) return;
+
+  const slot = image.parentElement;
+
+  function fitHospitalLogo() {
+    const edgeInset = 2;
+    const headingGap = 6;
+    const logoRight = heading.offsetLeft - headingGap;
+    const size = Math.min(header.clientHeight - edgeInset * 2, logoRight - edgeInset);
+    if (size <= 0) return;
+
+    slot.style.setProperty('--hospital-logo-size', size + 'px');
+    slot.style.setProperty('--hospital-logo-end', slot.offsetLeft + slot.offsetWidth - logoRight + 'px');
+  }
+
+  fitHospitalLogo();
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(fitHospitalLogo);
+    observer.observe(header);
+    observer.observe(heading);
+  } else {
+    window.addEventListener('resize', fitHospitalLogo, { passive: true });
+    document.fonts?.ready.then(fitHospitalLogo);
+  }
+})();
+</script>
 
         <div class="search-wrapper" id="searchArea">
             <div class="count-badge" id="medCount">Đang tải...</div>
@@ -8846,7 +8627,7 @@ window.setTimeout(() => {
             </div>
         </div>
     </div>
-    <button id="bell-btn" title="Cài MedPlus Hàm Yên" aria-label="Cài MedPlus Hàm Yên" onclick="handleBellClick()">
+    <button id="bell-btn" class="install-state" type="button" title="Cài Khoa Dược" aria-label="Cài Khoa Dược" onclick="handleBellClick()" disabled>
         <svg class="bell-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
             <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
@@ -8960,311 +8741,6 @@ function medplusMainScrollTo_(position,y){
 }
 </script>
 <script>
-        // =========================================================================
-        // PRE-WARM: Khởi tạo sao trước khi user toggle, kết hợp ÉP BIÊN DỊCH CSS
-        // Đã tối ưu số lượng sao trên Mobile là 88
-        // =========================================================================
-        function initNightBackground() {
-            const nightContainer = document.getElementById('night-container');
-            if (!nightContainer || nightContainer.innerHTML !== '') return;
-
-            const frag = document.createDocumentFragment();
-
-            // Mobile/tablet dùng mật độ sao nhẹ như mobile; PC giữ mật độ cao hơn.
-            const isMobileOrTabletNight = window.innerWidth <= 600 ||
-                (window.matchMedia && window.matchMedia('(pointer: coarse) and (max-width: 1366px)').matches);
-            const starCount = isMobileOrTabletNight ? 44 : 88;
-
-            for (let i = 0; i < starCount; i++) {
-                const s = document.createElement('div');
-                s.className = 'star';
-                const size = (Math.random() * 2 + 1).toFixed(2) + 'px';
-                // 70% sao tập trung ở 40% trên, 30% còn lại trải đều
-                const starTop = Math.random() < 0.70
-                    ? (Math.random() * 40).toFixed(2)
-                    : (40 + Math.random() * 60).toFixed(2);
-                s.style.cssText = [
-                    'left:' + (Math.random() * 100).toFixed(2) + '%',
-                    'top:' + starTop + '%',
-                    'width:' + size,
-                    'height:' + size,
-                    'animation-duration:' + (Math.random() * 3 + 1.5).toFixed(2) + 's',
-                    'animation-delay:' + (Math.random() * 2).toFixed(2) + 's'
-                ].join(';');
-                frag.appendChild(s);
-            }
-
-            for (let i = 0; i < 3; i++) {
-                const ss = document.createElement('div');
-                const fromRight = Math.random() > 0.5;
-                ss.className = fromRight ? 'shooting-star right-to-left' : 'shooting-star left-to-right';
-                const leftVal = fromRight
-                    ? (Math.random() * 50 + 50).toFixed(1) + '%'
-                    : (Math.random() * 50 - 20).toFixed(1) + '%';
-                ss.style.cssText = [
-                    'left:' + leftVal,
-                    'top:' + (Math.random() * -20 - 10).toFixed(1) + '%',
-                    'animation-duration:' + (Math.random() * 5 + 6).toFixed(2) + 's',
-                    'animation-delay:' + (Math.random() * 5).toFixed(2) + 's'
-                ].join(';');
-                frag.appendChild(ss);
-            }
-
-            // Thêm các hành tinh vào PC (Sao thổ random độ cao)
-            if (window.innerWidth > 1024) {
-                let saturnTop = Math.floor(Math.random() * 35 + 15) + '%'; // Chiều cao ngẫu nhiên từ 15% đến 50%
-                const planets = [
-                    { className: 'planet planet-mars', top: '12%', anim: 'planetMoveRight 180s linear infinite' },
-                    { className: 'planet planet-jupiter', top: '65%', anim: 'planetMoveLeft 240s linear infinite' },
-                    { className: 'planet planet-saturn', top: saturnTop, anim: 'planetMoveRight 300s linear infinite' },
-                    { className: 'planet planet-moon', top: '80%', anim: 'planetMoveRight 150s linear infinite' },
-                    { className: 'planet planet-pluto', top: '22%', anim: 'planetMoveLeft 280s linear infinite' },
-                    { className: 'planet planet-neptune', top: '50%', anim: 'planetMoveLeft 200s linear infinite' }
-                ];
-
-                planets.forEach(p => {
-                    const el = document.createElement('div');
-                    el.className = p.className;
-                    el.style.top = p.top;
-                    el.style.animation = p.anim;
-                    el.style.animationDelay = `-${Math.random() * 150}s`; // Khởi tạo vị trí ngẫu nhiên trên quỹ đạo
-                    frag.appendChild(el);
-                });
-            }
-
-            nightContainer.appendChild(frag);
-
-            // MẸO 1: THOÁT BẪY LAYOUT THRASING
-            // Kích hoạt display: block từ sớm, nhưng vẫn giữ đúng trạng thái theme hiện tại.
-            const shouldShowNight = document.body.classList.contains('dark-mode') && !document.body.classList.contains('perf-mode');
-            nightContainer.style.display = 'block';
-            nightContainer.style.opacity = shouldShowNight ? '1' : '0';
-            nightContainer.style.visibility = shouldShowNight ? 'visible' : 'hidden';
-
-            // MẸO 2: CSS PRE-WARMING (TUYỆT KỸ CHỐNG JANK)
-            // Thêm class dark-mode tạm thời để ép CPU tính layout, nhưng giữ nguyên trạng thái theme hiện tại.
-            const wasDarkMode = document.body.classList.contains('dark-mode');
-            document.body.classList.add('dark-mode');
-            void document.body.offsetHeight; 
-            if (!wasDarkMode) document.body.classList.remove('dark-mode');
-        }
-
-        if ('requestIdleCallback' in window) {
-            requestIdleCallback(initNightBackground, { timeout: 2000 });
-        } else {
-            setTimeout(initNightBackground, 1200);
-        }
-
-        // =========================================================================
-        // AUTO THEME — 19:00 bật Dark Mode, 06:00 quay về Light/System Theme
-        // Ghi nhớ lựa chọn thủ công theo từng khung giờ rồi tự xóa khi sang khung mới
-        // =========================================================================
-        const AUTO_DARK_START_HOUR = 19;
-        const AUTO_LIGHT_START_HOUR = 6;
-        const THEME_OVERRIDE_KEY = 'medplus_theme_override_window';
-        const systemThemeQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-        let autoThemeTimer = null;
-
-        function ymd(date) {
-            const y = date.getFullYear();
-            const m = String(date.getMonth() + 1).padStart(2, '0');
-            const d = String(date.getDate()).padStart(2, '0');
-            return y + '-' + m + '-' + d;
-        }
-
-        function isAutoDarkTime(date = new Date()) {
-            const hour = date.getHours();
-            return hour >= AUTO_DARK_START_HOUR || hour < AUTO_LIGHT_START_HOUR;
-        }
-
-        function getThemeWindow(date = new Date()) {
-            const hour = date.getHours();
-
-            if (hour >= AUTO_DARK_START_HOUR) {
-                return {
-                    id: 'night-' + ymd(date),
-                    defaultDark: true
-                };
-            }
-
-            if (hour < AUTO_LIGHT_START_HOUR) {
-                const startDate = new Date(date);
-                startDate.setDate(startDate.getDate() - 1);
-                return {
-                    id: 'night-' + ymd(startDate),
-                    defaultDark: true
-                };
-            }
-
-            return {
-                id: 'day-' + ymd(date),
-                defaultDark: !!(systemThemeQuery && systemThemeQuery.matches)
-            };
-        }
-
-        function readThemeOverride(windowId) {
-            try {
-                const raw = localStorage.getItem(THEME_OVERRIDE_KEY);
-                if (!raw) return null;
-
-                const saved = JSON.parse(raw);
-                if (!saved || saved.windowId !== windowId || (saved.theme !== 'dark' && saved.theme !== 'light')) {
-                    localStorage.removeItem(THEME_OVERRIDE_KEY);
-                    return null;
-                }
-
-                return saved.theme;
-            } catch (e) {
-                try { localStorage.removeItem(THEME_OVERRIDE_KEY); } catch (_) {}
-                return null;
-            }
-        }
-
-        function saveThemeOverride(windowId, isDark) {
-            try {
-                localStorage.setItem(THEME_OVERRIDE_KEY, JSON.stringify({
-                    windowId: windowId,
-                    theme: isDark ? 'dark' : 'light'
-                }));
-            } catch (e) {}
-        }
-
-        function shouldUseDarkMode(date = new Date()) {
-            const win = getThemeWindow(date);
-            const overrideTheme = readThemeOverride(win.id);
-            if (overrideTheme) return overrideTheme === 'dark';
-            return win.defaultDark;
-        }
-
-        function syncThemeBackgrounds(isDark) {
-            const body = document.body;
-            const nightContainer = document.getElementById('night-container');
-            const leafContainer = document.getElementById('leaf-container');
-
-            if (body.classList.contains('perf-mode')) {
-                if (leafContainer) leafContainer.style.display = 'none';
-                if (nightContainer) nightContainer.style.display = 'none';
-                return;
-            }
-
-            if (leafContainer) leafContainer.style.display = '';
-            if (nightContainer) nightContainer.style.display = 'block';
-
-            if (isDark) {
-                if (leafContainer) {
-                    leafContainer.style.transition = 'opacity 0.3s ease';
-                    leafContainer.style.opacity = '0';
-                    setTimeout(() => { leafContainer.style.visibility = 'hidden'; }, 300);
-                }
-                if (nightContainer) {
-                    nightContainer.style.visibility = 'visible';
-                    requestAnimationFrame(() => {
-                        requestAnimationFrame(() => {
-                            nightContainer.style.transition = 'opacity 0.4s ease';
-                            nightContainer.style.opacity = '1';
-                        });
-                    });
-                }
-            } else {
-                if (nightContainer) {
-                    nightContainer.style.transition = 'opacity 0.3s ease';
-                    nightContainer.style.opacity = '0';
-                    setTimeout(() => { nightContainer.style.visibility = 'hidden'; }, 300);
-                }
-                if (leafContainer) {
-                    leafContainer.style.visibility = 'visible';
-                    requestAnimationFrame(() => {
-                        requestAnimationFrame(() => {
-                            leafContainer.style.transition = 'opacity 0.4s ease';
-                            leafContainer.style.opacity = '1';
-                        });
-                    });
-                }
-            }
-        }
-
-        function applyTheme(isDark, options = {}) {
-            const body = document.body;
-            // External embedded sections have no dark UI; do not modify the saved user preference.
-            if (body.classList.contains('medplus-theme-unavailable')) isDark = false;
-            const changed = body.classList.contains('dark-mode') !== isDark;
-
-            if (changed && !options.noTransition) body.classList.add('dm-transitioning');
-            body.classList.toggle('dark-mode', isDark);
-            syncThemeBackgrounds(isDark);
-            try {
-                window.dispatchEvent(new CustomEvent('medplus-theme-applied', { detail: { dark: !!isDark } }));
-            } catch (e) {}
-            if (changed && !options.noTransition) {
-                setTimeout(() => body.classList.remove('dm-transitioning'), 420);
-            }
-        }
-
-        function getNextThemeBoundary(date = new Date()) {
-            const nextChange = new Date(date);
-            if (isAutoDarkTime(date)) {
-                nextChange.setHours(AUTO_LIGHT_START_HOUR, 0, 0, 0);
-                if (nextChange <= date) nextChange.setDate(nextChange.getDate() + 1);
-            } else {
-                nextChange.setHours(AUTO_DARK_START_HOUR, 0, 0, 0);
-            }
-            return nextChange;
-        }
-
-        function scheduleAutoTheme() {
-            clearTimeout(autoThemeTimer);
-
-            const now = new Date();
-            applyTheme(shouldUseDarkMode(now));
-
-            const nextChange = getNextThemeBoundary(now);
-            autoThemeTimer = setTimeout(scheduleAutoTheme, Math.max(1000, nextChange.getTime() - now.getTime()));
-        }
-
-        function initAutoTheme() {
-            scheduleAutoTheme();
-            if (systemThemeQuery) {
-                const onSystemThemeChange = () => scheduleAutoTheme();
-                if (systemThemeQuery.addEventListener) {
-                    systemThemeQuery.addEventListener('change', onSystemThemeChange);
-                } else if (systemThemeQuery.addListener) {
-                    systemThemeQuery.addListener(onSystemThemeChange);
-                }
-            }
-            document.addEventListener('visibilitychange', function() {
-                if (!document.hidden) scheduleAutoTheme();
-            });
-        }
-
-        // Bấm logo để đổi ngay; lựa chọn được ghi nhớ tạm thời đến hết khung hiện tại.
-        function toggleTheme() {
-            if (document.body.classList.contains('medplus-theme-unavailable')) return;
-            const now = new Date();
-            const win = getThemeWindow(now);
-            const nextIsDark = !document.body.classList.contains('dark-mode');
-            saveThemeOverride(win.id, nextIsDark);
-            applyTheme(nextIsDark);
-            clearTimeout(autoThemeTimer);
-
-            const nextChange = getNextThemeBoundary(now);
-            autoThemeTimer = setTimeout(scheduleAutoTheme, Math.max(1000, nextChange.getTime() - now.getTime()));
-        }
-
-        function applyThemeFromDuocthuChild(isDark) {
-            const now = new Date();
-            const win = getThemeWindow(now);
-            saveThemeOverride(win.id, !!isDark);
-            applyTheme(!!isDark);
-            clearTimeout(autoThemeTimer);
-            const nextChange = getNextThemeBoundary(now);
-            autoThemeTimer = setTimeout(scheduleAutoTheme, Math.max(1000, nextChange.getTime() - now.getTime()));
-        }
-
-        window.medplusApplyThemeFromDuocthuChild = applyThemeFromDuocthuChild;
-
-        initAutoTheme();
-
-
         // =========================================================================
         // KHAI BÁO BIẾN TOÀN CỤC
         // =========================================================================
@@ -14931,8 +14407,6 @@ async function tryRelevantLocalSourcesBeforeAI_(question, selectedDrugs, drugSou
         // =========================================================================
         // CÁC HÀM XỬ LÝ LOGIC UI & AI
         // =========================================================================
-        let medplusCounterPendingTarget_ = null;
-        let medplusCounterPhaseReady_ = !document.getElementById('medplusLaunchIntro');
         let medplusCounterRaf_ = 0;
 
         function runMedplusCounter_(target) {
@@ -14952,21 +14426,8 @@ async function tryRelevantLocalSourcesBeforeAI_(question, selectedDrugs, drugSou
         }
 
         function animateCounter(target) {
-            medplusCounterPendingTarget_ = Number(target) || 0;
-            if (!medplusCounterPhaseReady_) return;
-            const nextTarget = medplusCounterPendingTarget_;
-            medplusCounterPendingTarget_ = null;
-            runMedplusCounter_(nextTarget);
+            runMedplusCounter_(Number(target) || 0);
         }
-
-        window.addEventListener('medplus-launch-phase-count', function() {
-            medplusCounterPhaseReady_ = true;
-            if (medplusCounterPendingTarget_ !== null) {
-                const target = medplusCounterPendingTarget_;
-                medplusCounterPendingTarget_ = null;
-                runMedplusCounter_(target);
-            }
-        }, { once: true });
 
         function setView(view) {
             currentView = view;
@@ -15801,7 +15262,7 @@ async function tryRelevantLocalSourcesBeforeAI_(question, selectedDrugs, drugSou
     const replayClass='medplus-card-modal-reentry';
     const staticClass='medplus-card-modal-static';
     function canReplay(){return !document.hidden&&!(reduced&&reduced.matches)&&
-        !['perf-mode','page-hidden','chat-open','medplus-launch-intro-running'].some(name=>document.body.classList.contains(name));}
+        !['perf-mode','page-hidden','chat-open'].some(name=>document.body.classList.contains(name));}
     function release(state,animate){
         if(!state)return;
         if(selected===state)selected=null;
@@ -21292,78 +20753,13 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
         (function() {
             const mobileAmbientQuery_ = window.matchMedia ? window.matchMedia('(max-width: 600px)') : null;
             const MOBILE_AMBIENT_REST_MS_ = 120000;
-            const MOBILE_SHOOTING_WAVE_COUNT_ = 3;
-            const MOBILE_SHOOTING_WAVE_GAP_MS_ = 12000;
-            const mobileShootingWaveTimers_ = [];
             const mobileAmbientChannels_ = [
                 /* 36s chỉ là cửa sổ điều phối; badge/sao nhấp nháy tự dừng sau đúng 3 vòng. */
                 { className: 'mobile-accent-burst-active', burstMs: 36000, timer: 0, active: false, nextAt: 0 },
                 { className: 'mobile-leaf-burst-active', burstMs: 92000, timer: 0, active: false, nextAt: 0 }
             ];
-            /* v11.0.123: hiệu ứng hữu hạn trên mobile chỉ bắt đầu sau khi cả app load xong và intro kết thúc. */
-            const mobileAmbientWaitsForIntro_ = window.top === window.self && !!document.getElementById('medplusLaunchIntro');
-            let mobileAmbientIntroReady_ = !mobileAmbientWaitsForIntro_;
             let mobileAmbientLoadReady_ = document.readyState === 'complete';
             let mobileAmbientStarted_ = false;
-
-            function clearMobileShootingWaveTimers_() {
-                while (mobileShootingWaveTimers_.length) {
-                    clearTimeout(mobileShootingWaveTimers_.pop());
-                }
-            }
-
-            function stopMobileShootingWaves_() {
-                clearMobileShootingWaveTimers_();
-                document.querySelectorAll('.shooting-star.mobile-shooting-wave-active').forEach(function(star) {
-                    star.classList.remove('mobile-shooting-wave-active');
-                });
-            }
-
-            function runMobileShootingWave_() {
-                if (!mobileAmbientIntroReady_ || !mobileAmbientLoadReady_ || !isMobileAmbientViewport_() || document.hidden || !document.body.classList.contains('dark-mode')) {
-                    document.querySelectorAll('.shooting-star.mobile-shooting-wave-active').forEach(function(star) {
-                        star.classList.remove('mobile-shooting-wave-active');
-                    });
-                    return;
-                }
-
-                const stars = Array.from(document.querySelectorAll('.shooting-star'));
-                if (!stars.length) return;
-
-                stars.forEach(function(star) {
-                    star.classList.remove('mobile-shooting-wave-active');
-                });
-                /* Buộc trình duyệt chốt trạng thái dừng trước khi khởi động đợt mới, tránh animation cũ bị nối tiếp. */
-                if (stars[0]) void stars[0].offsetWidth;
-
-                /* Mỗi đợt ngẫu nhiên 1-3 sao; 2-3 sao cùng rơi vẫn là một đợt. */
-                const count = Math.min(stars.length, 1 + Math.floor(Math.random() * 3));
-                const picked = stars.slice().sort(function() { return Math.random() - 0.5; }).slice(0, count);
-
-                picked.forEach(function(star) {
-                    const fromRight = Math.random() > 0.5;
-                    star.classList.toggle('right-to-left', fromRight);
-                    star.classList.toggle('left-to-right', !fromRight);
-                    star.style.left = fromRight
-                        ? (Math.random() * 50 + 50).toFixed(1) + '%'
-                        : (Math.random() * 50 - 20).toFixed(1) + '%';
-                    star.style.top = (Math.random() * -20 - 10).toFixed(1) + '%';
-                    star.style.setProperty('--mobile-shoot-duration', (Math.random() * 5 + 6).toFixed(2) + 's');
-                    star.classList.add('mobile-shooting-wave-active');
-                });
-            }
-
-            function startMobileShootingWaves_() {
-                stopMobileShootingWaves_();
-                for (let wave = 0; wave < MOBILE_SHOOTING_WAVE_COUNT_; wave++) {
-                    const delay = wave * MOBILE_SHOOTING_WAVE_GAP_MS_;
-                    if (delay === 0) {
-                        runMobileShootingWave_();
-                    } else {
-                        mobileShootingWaveTimers_.push(setTimeout(runMobileShootingWave_, delay));
-                    }
-                }
-            }
 
             function isMobileAmbientViewport_() {
                 return mobileAmbientQuery_ ? mobileAmbientQuery_.matches : window.innerWidth <= 600;
@@ -21382,14 +20778,13 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function scheduleMobileAmbientChannel_(channel, delay) {
                 clearMobileAmbientChannelTimer_(channel);
-                if (!mobileAmbientIntroReady_ || !mobileAmbientLoadReady_ || !isMobileAmbientViewport_() || document.hidden) return;
+                if (!mobileAmbientLoadReady_ || !isMobileAmbientViewport_() || document.hidden) return;
                 const wait = Math.max(0, Number(delay) || 0);
                 channel.timer = setTimeout(function() { beginMobileAmbientChannel_(channel); }, wait);
             }
 
             function endMobileAmbientChannel_(channel) {
                 clearMobileAmbientChannelTimer_(channel);
-                if (channel.className === 'mobile-accent-burst-active') stopMobileShootingWaves_();
                 setMobileAmbientChannelClass_(channel, false);
                 channel.nextAt = Date.now() + MOBILE_AMBIENT_REST_MS_;
                 scheduleMobileAmbientChannel_(channel, MOBILE_AMBIENT_REST_MS_);
@@ -21397,19 +20792,16 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function beginMobileAmbientChannel_(channel) {
                 clearMobileAmbientChannelTimer_(channel);
-                if (!mobileAmbientIntroReady_ || !mobileAmbientLoadReady_ || !isMobileAmbientViewport_() || document.hidden) {
-                    if (channel.className === 'mobile-accent-burst-active') stopMobileShootingWaves_();
+                if (!mobileAmbientLoadReady_ || !isMobileAmbientViewport_() || document.hidden) {
                     setMobileAmbientChannelClass_(channel, false);
                     return;
                 }
                 setMobileAmbientChannelClass_(channel, true);
-                if (channel.className === 'mobile-accent-burst-active') startMobileShootingWaves_();
                 channel.nextAt = 0;
                 channel.timer = setTimeout(function() { endMobileAmbientChannel_(channel); }, channel.burstMs);
             }
 
             function pauseMobileAmbientForHiddenPage_() {
-                stopMobileShootingWaves_();
                 const now = Date.now();
                 mobileAmbientChannels_.forEach(function(channel) {
                     clearMobileAmbientChannelTimer_(channel);
@@ -21424,7 +20816,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function resumeMobileAmbientForVisiblePage_() {
                 if (document.hidden) return;
-                if (!mobileAmbientIntroReady_ || !mobileAmbientLoadReady_) return;
+                if (!mobileAmbientLoadReady_) return;
                 if (!mobileAmbientStarted_) {
                     maybeStartInitialMobileAmbientBursts_();
                     return;
@@ -21444,7 +20836,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function onMobileAmbientViewportChange_() {
                 if (!isMobileAmbientViewport_()) {
-                    stopMobileShootingWaves_();
                     mobileAmbientChannels_.forEach(function(channel) {
                         clearMobileAmbientChannelTimer_(channel);
                         setMobileAmbientChannelClass_(channel, false);
@@ -21470,17 +20861,11 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             }
 
             function maybeStartInitialMobileAmbientBursts_() {
-                if (mobileAmbientStarted_ || !mobileAmbientIntroReady_ || !mobileAmbientLoadReady_) return;
+                if (mobileAmbientStarted_ || !mobileAmbientLoadReady_) return;
                 if (!isMobileAmbientViewport_() || document.hidden) return;
                 mobileAmbientStarted_ = true;
                 mobileAmbientChannels_.forEach(beginMobileAmbientChannel_);
             }
-
-            /* Hai cổng độc lập: load tạo xong sao/lá + phase ambient do timeline intro phát. Không tiêu hao lượt trong lúc intro/landing. */
-            window.addEventListener('medplus-launch-phase-ambient', function() {
-                mobileAmbientIntroReady_ = true;
-                maybeStartInitialMobileAmbientBursts_();
-            }, { once: true });
 
             if (document.readyState === 'complete') {
                 mobileAmbientLoadReady_ = true;
@@ -21547,8 +20932,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             if (!bellBtn || !bellModal) return;
 
             const isIOS = (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) && !window.MSStream;
-            const isStandalone = window.navigator.standalone === true
-                              || window.matchMedia('(display-mode: standalone)').matches;
             const hasNotifAPI = 'Notification' in window;
             const NOTIF_KEY = 'medplus_notifications_v1';
             const NOTIF_CLEARED_AT_KEY = 'medplus_notifications_cleared_at_v1';
@@ -22082,9 +21465,8 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             const INSTALL_GUIDE_NEXT_KEY = 'medplus_install_guide_next_at_v1';
             const PUSH_GUIDE_NEXT_KEY = 'medplus_push_guide_next_at_v1';
-            const PWA_INSTALLED_KEY = 'medplus_pwa_installed_v1';
             const GUIDE_INTERVAL_MS = 10 * 24 * 60 * 60 * 1000;
-            let deferredInstallPrompt = null;
+            const INSTALL_HELP_TITLE = 'Cài ứng dụng Khoa Dược';
             let pushSubscribed = false;
             let oneSignalStateKnown = false;
             let activeGuideKind = '';
@@ -22096,8 +21478,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             const guideLater = document.getElementById('engagement-guide-later');
 
             function appInstalled_() {
-                if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) return true;
-                return localStorage.getItem(PWA_INSTALLED_KEY) === '1';
+                return isIOS ? MEDPLUS_PWA.inAppWindow() : MEDPLUS_PWA.isInstalled();
             }
 
             function pushReady_() {
@@ -22127,15 +21508,15 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             function showEngagementGuide_(kind, force) {
                 if (!guideOverlay || bellModal.classList.contains('show')) return;
                 if (!force && !guideDue_(kind)) return;
-                if (kind === 'install' && appInstalled_()) return;
-                if (kind === 'push' && (!MEDPLUS_CONFIG.oneSignalAppId || !appInstalled_() || pushReady_())) return;
+                if (kind === 'install' && (appInstalled_() || (!isIOS && !MEDPLUS_PWA.canInstall()))) return;
+                if (kind === 'push' && (!MEDPLUS_CONFIG.oneSignalAppId.trim() || !appInstalled_() || pushReady_())) return;
 
                 activeGuideKind = kind;
                 // Ghi mốc ngay khi hướng dẫn xuất hiện: nếu người dùng đóng tab/bỏ qua, chỉ nhắc lại sau khoảng 10 ngày.
                 scheduleGuideAgain_(kind);
                 if (kind === 'install') {
-                    guideKicker.textContent = 'Cài MedPlus Hàm Yên';
-                    guideTitle.textContent = isIOS ? 'Thêm MedPlus Hàm Yên vào Màn hình chính' : 'Cài MedPlus Hàm Yên để không bỏ lỡ thuốc mới';
+                    guideKicker.textContent = 'Cài Khoa Dược';
+                    guideTitle.textContent = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : 'Cài Khoa Dược để không bỏ lỡ thuốc mới';
                     guideDesc.textContent = isIOS
                         ? 'Nhấn nút Cài đặt bên dưới để xem cách Thêm vào Màn hình chính. Sau khi mở app, nút này sẽ thành chuông để bạn bật thông báo thuốc mới cập nhật và thông báo của Khoa Dược - TTB -VTYT.'
                         : 'Nhấn nút Cài đặt bên dưới. Sau khi cài, nút này sẽ tự chuyển thành chuông; bấm chuông để nhận thông báo thuốc mới cập nhật và thông báo của Khoa Dược - TTB -VTYT.';
@@ -22173,7 +21554,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 if (!appInstalled_()) {
                     bellBtn.classList.add('install-state');
                     bellBtn.dataset.actionState = 'install';
-                    bellBtn.title = isIOS ? 'Thêm MedPlus Hàm Yên vào Màn hình chính' : 'Cài ứng dụng MedPlus Hàm Yên';
+                    bellBtn.title = isIOS ? 'Thêm Khoa Dược vào Màn hình chính' : INSTALL_HELP_TITLE;
                     bellBtn.setAttribute('aria-label', bellBtn.title);
                 } else {
                     bellBtn.dataset.actionState = 'bell';
@@ -22193,12 +21574,11 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function syncPushSubscriptionState_() {
                 try {
-                    const os = window.MedPlusOneSignal;
-                    if (os && os.User && os.User.PushSubscription) {
-                        pushSubscribed = os.User.PushSubscription.optedIn === true;
-                        oneSignalStateKnown = true;
-                    }
-                } catch (e) {
+                    const subscription = window.MedPlusOneSignal?.User?.PushSubscription;
+                    oneSignalStateKnown = Boolean(subscription);
+                    pushSubscribed = subscription?.optedIn === true && Boolean(subscription.id);
+                } catch (error) {
+                    oneSignalStateKnown = false;
                     pushSubscribed = false;
                 }
                 updateActionButtonState_();
@@ -22206,16 +21586,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             }
 
             function maybeShowEngagementGuide_() {
-                if (document.body && document.body.classList.contains('medplus-launch-orchestrated') && !document.body.classList.contains('medplus-launch-phase-steady')) {
-                    if (!maybeShowEngagementGuide_._waitingLaunchSteady) {
-                        maybeShowEngagementGuide_._waitingLaunchSteady = true;
-                        window.addEventListener('medplus-launch-phase-steady', function() {
-                            maybeShowEngagementGuide_._waitingLaunchSteady = false;
-                            maybeShowEngagementGuide_();
-                        }, { once: true });
-                    }
-                    return;
-                }
                 if (document.hidden || bellModal.classList.contains('show') || (guideOverlay && guideOverlay.classList.contains('show'))) return;
                 updateActionButtonState_();
                 if (!appInstalled_()) {
@@ -22229,23 +21599,23 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 }
             }
 
-            window.addEventListener('beforeinstallprompt', function(event) {
-                event.preventDefault();
-                deferredInstallPrompt = event;
-                if (!window.matchMedia('(display-mode: standalone)').matches) {
-                    localStorage.removeItem(PWA_INSTALLED_KEY);
+            window.addEventListener('medplus:pwa-state-change', function() {
+                updateActionButtonState_();
+                const installHelpOpen = bellModal.classList.contains('show') &&
+                    document.getElementById('bm-title').textContent === INSTALL_HELP_TITLE;
+                if (appInstalled_()) {
+                    localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
+                    localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
+                    hideEngagementGuide_(false);
+                    if (installHelpOpen) window.closeBellModal();
+                    setTimeout(function() { showEngagementGuide_('push', true); }, 550);
+                } else if (MEDPLUS_PWA.canInstall()) {
+                    if (installHelpOpen) {
+                        showModal('📲', INSTALL_HELP_TITLE, 'Bấm Cài đặt để mở hộp cài của trình duyệt.', '', 'Cài đặt', handleInstallAction_);
+                    } else {
+                        maybeShowEngagementGuide_();
+                    }
                 }
-                updateActionButtonState_();
-            });
-
-            window.addEventListener('appinstalled', function() {
-                localStorage.setItem(PWA_INSTALLED_KEY, '1');
-                localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
-                localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
-                deferredInstallPrompt = null;
-                hideEngagementGuide_(false);
-                updateActionButtonState_();
-                setTimeout(function() { showEngagementGuide_('push', true); }, 550);
             });
 
             window.addEventListener('medplus:onesignal-ready', function() {
@@ -22263,9 +21633,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 syncPushSubscriptionState_();
             });
 
-            if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) {
-                localStorage.setItem(PWA_INSTALLED_KEY, '1');
-            }
             syncPushSubscriptionState_();
 
             // Khởi tạo giao diện và hướng dẫn. Không tự focus input hay mở bàn phím.
@@ -22371,94 +21738,123 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 openBellModal();
             }
 
-            async function waitForPushSubscription_(attempts) {
-                for (let i = 0; i < attempts; i++) {
-                    syncPushSubscriptionState_();
-                    if (pushReady_()) return true;
-                    await new Promise(function(resolve) { setTimeout(resolve, 450); });
-                }
-                return pushReady_();
+            let pushRequestPending = false;
+
+            function waitForPushSubscription_(registration) {
+                return new Promise((resolve, reject) => {
+                    function finish(error) {
+                        clearTimeout(timer);
+                        window.removeEventListener('medplus:push-subscription-change', checkStatus);
+                        window.removeEventListener('medplus:push-permission-change', checkStatus);
+                        if (error) reject(error);
+                        else resolve();
+                    }
+                    function checkStatus() {
+                        syncPushSubscriptionState_();
+                        if (pushReady_() || Notification.permission === 'denied') finish();
+                    }
+
+                    const timer = setTimeout(finish, 20000);
+                    window.addEventListener('medplus:push-subscription-change', checkStatus);
+                    window.addEventListener('medplus:push-permission-change', checkStatus);
+                    Promise.resolve(registration).then(checkStatus, finish);
+                    checkStatus();
+                });
             }
 
             async function requestPushSubscription_() {
-                if (!MEDPLUS_CONFIG.oneSignalAppId) {
-                    showModal('🔔', 'Thông báo đẩy', 'Thông báo đẩy đang chờ cấu hình OneSignal.', '', null, null);
+                if (pushRequestPending) return;
+                if (!MEDPLUS_CONFIG.oneSignalAppId.trim()) {
+                    showModal('🔔', 'Thông báo đang được thiết lập', 'Khoa đang thiết lập dịch vụ nhận thông báo trên app Khoa Dược.', '', null, null);
                     return;
                 }
-                scheduleGuideAgain_('push');
-                hideEngagementGuide_(false);
-                try {
-                    const os = window.MedPlusOneSignal;
-                    if (os && os.Notifications && typeof os.Notifications.isPushSupported === 'function' && !os.Notifications.isPushSupported()) {
-                        showModal('⚠️', 'Không hỗ trợ', 'Trình duyệt này hiện không hỗ trợ Web Push.', '', null, null);
-                        return;
+
+                const oneSignal = window.MedPlusOneSignal;
+                const subscription = oneSignal?.User?.PushSubscription;
+                const canOptIn = typeof subscription?.optIn === 'function';
+                if (!canOptIn && typeof oneSignal?.Notifications?.requestPermission !== 'function') {
+                    const failure = window.medplusPushSetupFailure;
+                    const descriptions = {
+                        sdk: 'Ứng dụng Khoa Dược chưa kết nối được dịch vụ thông báo. Hãy kiểm tra kết nối mạng rồi tải lại trang.',
+                        worker: 'Trang chưa tải được thành phần nhận thông báo của Khoa Dược. Hãy tải lại trang rồi bật thông báo.',
+                        setup: 'Dịch vụ thông báo chưa khởi tạo được trên địa chỉ web này. Hãy mở app Khoa Dược từ địa chỉ chính thức.',
+                    };
+                    if (failure) {
+                        showModal('🔔', 'Chưa kết nối thông báo', descriptions[failure], '', 'Tải lại trang', () => location.reload());
+                    } else {
+                        showModal('🔔', 'Đang kết nối thông báo', 'Hãy đợi vài giây rồi thử bật thông báo.', '', 'Thử lại', requestPushSubscription_);
                     }
-                    if (os && os.User && os.User.PushSubscription && typeof os.User.PushSubscription.optIn === 'function') {
-                        await os.User.PushSubscription.optIn();
-                    } else if (os && os.Notifications && typeof os.Notifications.requestPermission === 'function') {
-                        await os.Notifications.requestPermission();
-                    } else if (hasNotifAPI && Notification.permission !== 'granted') {
-                        await Notification.requestPermission();
-                    }
-                } catch (e) {
-                    console.warn('Không đăng ký được thông báo', e);
+                    return;
+                }
+                if (typeof oneSignal.Notifications?.isPushSupported === 'function' && !oneSignal.Notifications.isPushSupported()) {
+                    showModal('⚠️', 'Trình duyệt chưa hỗ trợ', 'Hãy mở app Khoa Dược trên trình duyệt hỗ trợ thông báo web.', '', null, null);
+                    return;
                 }
 
-                const subscribed = await waitForPushSubscription_(16);
-                updateActionButtonState_();
-                if (subscribed) {
+                scheduleGuideAgain_('push');
+                hideEngagementGuide_(false);
+                pushRequestPending = true;
+                try {
+                    // Start the browser permission flow directly from the button click.
+                    const registration = canOptIn ? subscription.optIn() : oneSignal.Notifications.requestPermission();
+                    showModal('🔔', 'Đang đăng ký thông báo', 'Nếu trình duyệt hỏi quyền thông báo, hãy chọn Cho phép.', '', null, null);
+                    await waitForPushSubscription_(registration);
+                } catch (error) {
+                    console.warn('Không đăng ký được thông báo MedPlus', error);
+                } finally {
+                    pushRequestPending = false;
+                    syncPushSubscriptionState_();
+                }
+
+                if (pushReady_()) {
                     localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
                     showModal('✅', 'Đã bật thông báo!', 'Bạn sẽ nhận thông báo khi có thuốc mới cập nhật và các thông báo của Khoa Dược - TTB -VTYT. Bấm nút chuông để xem thông báo gần đây.', '', null, null);
-                } else if (hasNotifAPI && Notification.permission === 'denied') {
-                    showModal('🔕', 'Thông báo bị chặn', 'Quyền thông báo đang bị chặn. Bạn có thể bật lại trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
+                } else if (Notification.permission === 'denied') {
+                    showModal('🔕', 'Thông báo bị chặn', 'Bạn có thể bật lại quyền thông báo trong cài đặt của trình duyệt hoặc hệ điều hành.', '', null, null);
+                } else if (Notification.permission === 'granted') {
+                    showModal('🔔', 'Đang chờ xác nhận đăng ký', 'Trình duyệt đã cho phép thông báo. Bấm Thử lại để hoàn tất đăng ký nhận thông báo.', '', 'Thử lại', requestPushSubscription_);
                 } else {
-                    showModal('🔔', 'Chưa đăng ký thông báo', 'Chưa hoàn tất đăng ký nhận thông báo. Bạn có thể bấm nút chuông để thử lại.', '', null, null);
+                    showModal('🔔', 'Chưa cấp quyền thông báo', 'Bấm Bật thông báo và chọn Cho phép khi trình duyệt hỏi.', '', 'Bật thông báo', requestPushSubscription_);
                 }
             }
 
+            let installRequestPending = false;
+
             async function handleInstallAction_() {
+                if (appInstalled_() || installRequestPending) return;
                 scheduleGuideAgain_('install');
                 hideEngagementGuide_(false);
 
-                if (isIOS && !appInstalled_()) {
+                if (isIOS) {
                     showModal(
-                        '📲', 'Thêm vào Màn hình chính',
-                        'Trên iPhone/iPad, hãy thêm MedPlus Hàm Yên vào Màn hình chính trước. Sau đó mở MedPlus Hàm Yên từ biểu tượng vừa tạo để bật thông báo.',
-                        '1️⃣ Mở menu Chia sẻ của trình duyệt<br>2️⃣ Chọn “Thêm vào Màn hình chính”<br>3️⃣ Xác nhận Thêm<br>4️⃣ Mở MedPlus Hàm Yên từ Màn hình chính → bấm chuông để bật thông báo',
+                        '📲', 'Thêm Khoa Dược vào Màn hình chính',
+                        'Trên iPhone/iPad, hãy thêm Khoa Dược vào Màn hình chính trước. Sau đó mở Khoa Dược từ biểu tượng vừa tạo để bật thông báo.',
+                        '1️⃣ Mở menu Chia sẻ của trình duyệt<br>2️⃣ Chọn “Thêm vào Màn hình chính”<br>3️⃣ Kiểm tra tên “Khoa Dược” rồi chọn Thêm<br>4️⃣ Mở Khoa Dược từ Màn hình chính → bấm chuông để bật thông báo',
                         null, null
                     );
                     return;
                 }
 
-                if (deferredInstallPrompt) {
-                    const promptEvent = deferredInstallPrompt;
-                    deferredInstallPrompt = null;
-                    try {
-                        await promptEvent.prompt();
-                        const choice = await promptEvent.userChoice;
-                        if (choice && choice.outcome === 'accepted') {
-                            localStorage.setItem(PWA_INSTALLED_KEY, '1');
-                            localStorage.removeItem(INSTALL_GUIDE_NEXT_KEY);
-                            localStorage.removeItem(PUSH_GUIDE_NEXT_KEY);
-                            updateActionButtonState_();
-                            setTimeout(function() { showEngagementGuide_('push', true); }, 550);
-                        }
-                    } catch (e) {
-                        console.warn('Không mở được hộp cài đặt PWA', e);
-                    }
-                    return;
+                installRequestPending = true;
+                try {
+                    if (MEDPLUS_PWA.canInstall() && bellModal.classList.contains('show')) window.closeBellModal();
+                    if (await MEDPLUS_PWA.requestInstall()) return;
+                } catch (error) {
+                    console.warn('Không mở được hộp cài đặt PWA', error);
+                } finally {
+                    installRequestPending = false;
                 }
 
                 showModal(
-                    '📲', 'Cài ứng dụng MedPlus Hàm Yên',
-                    'Trình duyệt chưa cung cấp hộp cài đặt trực tiếp tại thời điểm này.',
-                    'Mở menu của trình duyệt và chọn “Cài đặt ứng dụng”, “Install app” hoặc “Thêm vào màn hình chính” nếu có. Sau khi cài, mở MedPlus Hàm Yên và bấm chuông để bật thông báo.',
+                    '📲', INSTALL_HELP_TITLE,
+                    'Khi trình duyệt sẵn sàng, nút Cài đặt sẽ xuất hiện ở đây.',
+                    'Bạn cũng có thể chọn “Cài đặt ứng dụng” trong menu trình duyệt. Sau khi cài, mở Khoa Dược và bấm chuông để bật thông báo.',
                     null, null
                 );
             }
 
             window.handleBellClick = function() {
-                if (bellBtn.dataset.actionState === 'install' || !appInstalled_()) {
+                if (!appInstalled_()) {
                     handleInstallAction_();
                     return;
                 }
@@ -22473,7 +21869,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     showModal(
                         '🔕', 'Thông báo bị chặn',
                         'Bạn đã từ chối thông báo trước đó. Để bật lại:',
-                        '1️⃣ Mở Cài đặt của trình duyệt hoặc hệ điều hành<br>2️⃣ Tìm Thông báo / Notifications<br>3️⃣ Cho phép thông báo cho MedPlus Hàm Yên<br>4️⃣ Quay lại MedPlus Hàm Yên và bấm chuông',
+                        '1️⃣ Mở Cài đặt của trình duyệt hoặc hệ điều hành<br>2️⃣ Tìm Thông báo / Notifications<br>3️⃣ Cho phép thông báo cho Khoa Dược<br>4️⃣ Quay lại Khoa Dược và bấm chuông',
                         null, null
                     );
                     return;
@@ -22495,6 +21891,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     requestPushSubscription_
                 );
             };
+            bellBtn.disabled = false;
         })();
                 // ============================================================
         // PERF MODE — Double tap/click header để tắt/bật hiệu ứng
@@ -22516,17 +21913,9 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 const body = document.body;
                 const isPerfOn = body.classList.toggle('perf-mode');
                 const leafContainer = document.getElementById('leaf-container');
-                const nightContainer = document.getElementById('night-container');
-                if (isPerfOn) {
-                    showToast('Đã tắt hiệu ứng — máy chạy mát hơn', '⚡');
-                    if (leafContainer) leafContainer.style.display = 'none';
-                    if (nightContainer) nightContainer.style.display = 'none';
-                } else {
-                    showToast('Đã bật lại hiệu ứng', '✨');
-                    const isDark = body.classList.contains('dark-mode');
-                    if (leafContainer) leafContainer.style.display = isDark ? 'none' : '';
-                    if (nightContainer) nightContainer.style.display = isDark ? '' : 'none';
-                }
+                if (leafContainer) leafContainer.style.display = isPerfOn ? 'none' : '';
+                if (isPerfOn) showToast('Đã tắt hiệu ứng — máy chạy mát hơn', '⚡');
+                else showToast('Đã bật lại hiệu ứng', '✨');
             }
 
             window.medplusToggleEffects = togglePerfMode;
@@ -22570,14 +21959,18 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 </script>
 <script>
 (() => {
+  function resourcePageUrl(slug){
+    return MEDPLUS_RESOURCES_WORKER ? MEDPLUS_RESOURCES_WORKER + '/' + encodeURIComponent(slug) : '';
+  }
+
   const MEDPLUSNAVURLS = {
     medplus: './',
     duocthu: './tra-cuu-duoc-thu.html',
-    chuyenmon: MEDPLUS_RESOURCES_WORKER && MEDPLUS_RESOURCES_WORKER + '/c%E1%BA%ADp-nh%E1%BA%ADt-chuy%C3%AAn-m%C3%B4n',
-    phacdieutri: MEDPLUS_RESOURCES_WORKER && MEDPLUS_RESOURCES_WORKER + '/ph%C3%A1c-%C4%91%E1%BB%93-%C4%91i%E1%BB%81u-tr%E1%BB%8B',
-    canhgiacduoc: MEDPLUS_RESOURCES_WORKER && MEDPLUS_RESOURCES_WORKER + '/c%E1%BA%A3nh-gi%C3%A1c-d%C6%B0%E1%BB%A3c',
-    lichtruc: './tools/lichtruc/index.html',
-    lienhe: MEDPLUS_CONFIG.contactUrl
+    chuyenmon: resourcePageUrl('cập-nhật-chuyên-môn'),
+    phacdieutri: resourcePageUrl('phác-đồ-điều-trị'),
+    canhgiacduoc: resourcePageUrl('cảnh-giác-dược'),
+    lichtruc: resourcePageUrl('lịch-trực'),
+    lienhe: resourcePageUrl('liên-hệ')
   };
 
   const nav = document.getElementById('medplusAppNav');
@@ -22595,75 +21988,13 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
   let lastIndexNavClickAt = 0;
   let preloadedAuxFrames = false;
 
-  function isMedplusDuocthuThemeDark(){
-    return document.body.classList.contains('dark-mode');
-  }
-
-  function syncMedplusDuocthuIframeTheme(frame){
-    if (!frame || frame.dataset.navId !== 'duocthu') return;
-    const isDark = isMedplusDuocthuThemeDark();
-    frame.style.colorScheme = isDark ? 'dark' : 'light';
-    try {
-      if (frame.contentWindow) {
-        frame.contentWindow.postMessage({ type: 'MEDPLUS_THEME_SYNC', darkMode: isDark, source: 'medplus-parent' }, '*');
-      }
-    } catch(e) {}
-    try {
-      const doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
-      if (!doc || !doc.documentElement) return;
-      doc.documentElement.classList.toggle('dark-mode', isDark);
-      if (doc.body) {
-        doc.body.classList.toggle('dark-mode', isDark);
-        doc.body.dataset.medplusParentTheme = isDark ? 'dark' : 'light';
-      }
-    } catch(e) {}
-  }
-
-  function syncActiveMedplusDuocthuTheme(){
-    if (auxFrames.duocthu) syncMedplusDuocthuIframeTheme(auxFrames.duocthu);
-  }
-
-  function applyMedplusThemeFromDuocthuMessage(isDark){
-    // Ignore notifications from an inactive/preloaded Pharmacopoeia iframe.
-    if (currentNav !== 'duocthu') return;
-    const dark = !!isDark;
-    if (typeof window.medplusApplyThemeFromDuocthuChild === 'function') {
-      window.medplusApplyThemeFromDuocthuChild(dark);
-    } else {
-      document.body.classList.toggle('dark-mode', dark);
-      try {
-        window.dispatchEvent(new CustomEvent('medplus-theme-applied', { detail: { dark: dark } }));
-      } catch(e) {}
-    }
-    const forceLightNav = currentNav !== 'medplus' && currentNav !== 'duocthu';
-    document.body.classList.toggle('medplus-nav-light-only', forceLightNav);
-    document.body.classList.toggle('medplus-nav-duocthu-sync', !forceLightNav && (activeAuxId === 'duocthu' || currentNav === 'duocthu'));
-    setTimeout(syncActiveMedplusDuocthuTheme, 0);
-  }
-
-  window.addEventListener('message', function(event){
-    const data = event && event.data ? event.data : null;
-    if (!data || data.type !== 'MEDPLUS_DUOCTHU_THEME_CHANGE') return;
-    if (auxFrames.duocthu && event.source && event.source !== auxFrames.duocthu.contentWindow) return;
-    applyMedplusThemeFromDuocthuMessage(data.darkMode);
-  });
-
   function setActiveNav(id){
     document.querySelectorAll('[data-medplus-nav]').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-medplus-nav') === id);
     });
     const forceLightNav = id !== 'medplus' && id !== 'duocthu';
     document.body.classList.toggle('medplus-nav-light-only', forceLightNav);
-    document.body.classList.toggle('medplus-theme-unavailable', forceLightNav);
-    document.body.classList.toggle('medplus-nav-duocthu-sync', !forceLightNav && id === 'duocthu');
-    // Immediately use light UI for unsupported sections. Restore the saved/auto preference on return.
-    const targetDark = !forceLightNav && shouldUseDarkMode();
-    if (document.body.classList.contains('dark-mode') !== targetDark) applyTheme(targetDark);
-    document.querySelectorAll('.medplus-theme-control').forEach(function(control){
-      control.setAttribute('aria-hidden', String(forceLightNav));
-      control.tabIndex = forceLightNav ? -1 : 0;
-    });
-    if (id === 'duocthu') syncActiveMedplusDuocthuTheme();
+    document.body.classList.toggle('medplus-nav-duocthu-sync', id === 'duocthu');
   }
 
   function closeMedplusMobileMenu(){
@@ -22753,6 +22084,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
     frame.dataset.expectedSrc = MEDPLUSNAVURLS[id];
     frame.title = 'Trang ' + id;
     frame.loading = 'eager';
+    frame.style.colorScheme = 'light';
     frame.setAttribute('sandbox', 'allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox');
     frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
     const source = MEDPLUSNAVURLS[id];
@@ -22764,7 +22096,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
     frame.addEventListener('load', () => {
       hardenMedplusAuxIframeScroll(frame);
-      syncMedplusDuocthuIframeTheme(frame);
       notifyMedplusAuxFrameActivity_(frame, frame.dataset.navId === activeAuxId && document.body.classList.contains('medplus-aux-open'));
       if (frame.dataset.navId === activeAuxId) loadingFromIndexNav = false;
     });
@@ -22793,7 +22124,6 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
     setTimeout(() => {
       hardenMedplusAuxIframeScroll(frame);
-      syncMedplusDuocthuIframeTheme(frame);
     }, 120);
   }
 
@@ -22940,7 +22270,6 @@ updateNavbarSearchVisibility(id);
   function playDesktopNavbarEntrance(){
     const desktopNav = document.getElementById('medplusDesktopNav');
     const logoWrap = document.querySelector('.medplus-nav-logo-wrap');
-    if (document.body && document.body.classList.contains('medplus-launch-orchestrated') && !document.body.classList.contains('medplus-launch-phase-shell')) return;
     if (!desktopNav || !isDesktopNavbarMotionMode()) return;
 
     desktopNav.classList.remove('nav-desktop-entering');
@@ -22969,7 +22298,6 @@ updateNavbarSearchVisibility(id);
 
   function playMobileNavbarBadgeEntrance(force){
     const logoWrap = document.querySelector('.medplus-nav-logo-wrap');
-    if (document.body && document.body.classList.contains('medplus-launch-orchestrated') && !document.body.classList.contains('medplus-launch-phase-shell')) return;
     if (!logoWrap || !isMobileNavbarMotionMode()) return;
 
     // Mobile có thể phát sinh resize/load lại do thanh địa chỉ trình duyệt,
@@ -23007,7 +22335,7 @@ updateNavbarSearchVisibility(id);
     playMobileNavbarBadgeEntrance._wasMobile = isMobileNow;
   });
 
-  function playNavbarEntranceAfterLaunchIntro(){
+  function playNavbarEntrance(){
     playDesktopNavbarEntrance();
     playMobileNavbarBadgeEntrance();
   }
@@ -23015,11 +22343,7 @@ updateNavbarSearchVisibility(id);
   window.addEventListener('load', () => {
     scheduleMedplusAuxPreload();
     updateNavbarSearchVisibility(currentNav || 'medplus');
-    if (document.body && document.body.classList.contains('medplus-launch-orchestrated') && !document.body.classList.contains('medplus-launch-phase-shell')) {
-      window.addEventListener('medplus-launch-phase-shell', playNavbarEntranceAfterLaunchIntro, {once:true});
-    } else {
-      playNavbarEntranceAfterLaunchIntro();
-    }
+    playNavbarEntrance();
   });
 
   updateNavbarSearchVisibility(currentNav || 'medplus');
@@ -23577,19 +22901,6 @@ updateNavbarSearchVisibility(id);
   });
 
 
-  window.addEventListener('medplus-theme-applied', syncActiveMedplusDuocthuTheme);
-  if (window.MutationObserver && document.body) {
-    const medplusDuocthuThemeObserver = new MutationObserver(function(mutations){
-      for (const m of mutations) {
-        if (m.type === 'attributes' && m.attributeName === 'class') {
-          syncActiveMedplusDuocthuTheme();
-          break;
-        }
-      }
-    });
-    medplusDuocthuThemeObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-  }
-
 })();
 </script>
 
@@ -23629,15 +22940,7 @@ updateNavbarSearchVisibility(id);
     setTimeout(stopBadgeSlideClass, 0);
   }, { once: true });
 
-  function startBadgePopFromLaunchTimeline(){
-    if (document.body && document.body.classList.contains('medplus-launch-orchestrated') && !document.body.classList.contains('medplus-launch-phase-badge-pop')) {
-      window.addEventListener('medplus-launch-phase-badge-pop', startBadgePopNow, {once:true});
-    } else {
-      startBadgePopNow();
-    }
-  }
-
-  window.addEventListener('load', startBadgePopFromLaunchTimeline, { once: true });
+  window.addEventListener('load', startBadgePopNow, { once: true });
 
   window.addEventListener('resize', function(){
     stopBadgeSlideClass();
@@ -25520,15 +24823,11 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
   const root = $('medplusHerbalBrand');
   const nav = $('medplusAppNav');
   const navSvg = $('medplusHospitalNavLogo');
-  const overlay = $('medplusLaunchIntro');
-  const logo = $('medplusIntroLogo');
-  const headerMark = $('medplusHeaderHospitalMark');
-  if (!root || !nav || !navSvg || !overlay || !logo || !headerMark) return;
+  if (!root || !nav || !navSvg) return;
 
   const body = document.body;
   const wrap = root.parentElement;
   const brandRegion = root.closest('#medplusNavBrandCluster') || wrap;
-  const weather = $('medplusWeatherButton');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const cssVar = (element, name, value) => {
     if (element.style.getPropertyValue(name) !== value) element.style.setProperty(name, value);
@@ -25600,133 +24899,6 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
   const lerp=(a,b,p)=>a+(b-a)*p;
   const set=(el,key,value)=>{if(el&&el.getAttribute(key)!==String(value))el.setAttribute(key,value);};
 
-  // The dark navbar reuses the approved vector outlines and fixed-star drawing plan.
-  const cosmicData={"end":12.252069866462293,"first":1.6,"nodes":[[548,179,4.5],[537,131,5],[552,91,7],[591,56,10],[636,48,7],[680,75,11],[559,53,5],[591,22,12],[613,91,6],[649,89,4.5],[76,224,6],[55,190,5],[66,156,10],[38,220,8],[165.396216,244.93526400000002,4],[338,241,4.5],[555.375,234.25,5],[754,241,6]],"lines":[{"fromIndex":0,"toIndex":1,"from":[548,179],"to":[537,131],"curve":null,"d":"M548 179L537 131","start":1.6,"duration":0.44,"length":49.244289008980516,"width":2.8},{"fromIndex":1,"toIndex":2,"from":[537,131],"to":[552,91],"curve":null,"d":"M537 131L552 91","start":2.115,"duration":0.44,"length":42.720018726587654,"width":2.8},{"fromIndex":2,"toIndex":6,"from":[552,91],"to":[559,53],"curve":null,"d":"M552 91L559 53","start":2.6300000000000003,"duration":0.44,"length":38.63935817272331,"width":2.8},{"fromIndex":6,"toIndex":7,"from":[559,53],"to":[591,22],"curve":null,"d":"M559 53L591 22","start":3.1450000000000005,"duration":0.44,"length":44.553338819890925,"width":2.8},{"fromIndex":2,"toIndex":3,"from":[552,91],"to":[591,56],"curve":null,"d":"M552 91L591 56","start":3.7450000000000006,"duration":0.44,"length":52.4022900262956,"width":2.8},{"fromIndex":3,"toIndex":4,"from":[591,56],"to":[636,48],"curve":null,"d":"M591 56L636 48","start":4.260000000000001,"duration":0.44,"length":45.70557952810576,"width":2.8},{"fromIndex":4,"toIndex":5,"from":[636,48],"to":[680,75],"curve":null,"d":"M636 48L680 75","start":4.775,"duration":0.44,"length":51.62363799656122,"width":2.8},{"fromIndex":3,"toIndex":8,"from":[591,56],"to":[613,91],"curve":null,"d":"M591 56L613 91","start":5.375,"duration":0.44,"length":41.340053217188775,"width":2.8},{"fromIndex":8,"toIndex":9,"from":[613,91],"to":[649,89],"curve":null,"d":"M613 91L649 89","start":5.89,"duration":0.44,"length":36.05551275463989,"width":2.8},{"fromIndex":12,"toIndex":11,"from":[66,156],"to":[55,190],"curve":null,"d":"M66 156L55 190","start":6.55,"duration":0.44,"length":35.73513677041127,"width":2.8},{"fromIndex":11,"toIndex":10,"from":[55,190],"to":[76,224],"curve":null,"d":"M55 190L76 224","start":7.0649999999999995,"duration":0.44,"length":39.96248240537617,"width":2.8},{"fromIndex":10,"toIndex":13,"from":[76,224],"to":[38,220],"curve":null,"d":"M76 224L38 220","start":7.579999999999999,"duration":0.44,"length":38.2099463490856,"width":2.8},{"fromIndex":10,"toIndex":14,"from":[76,224],"to":[165.396216,244.93526400000002],"curve":[[76,224],[101.46000000000001,236.92],[132.1184,242.7644],[165.396216,244.935264]],"d":"M76 224C101.46000000000001 236.92 132.1184 242.7644 165.396216 244.935264","start":8.18,"duration":0.5602246393291528,"length":92.43706548931021,"width":3.2},{"fromIndex":14,"toIndex":15,"from":[165.396216,244.93526400000002],"to":[338,241],"curve":[[165.396216,244.935264],[219.6916,248.4772],[280.96,242.24],[338,241]],"d":"M165.396216 244.935264C219.6916 248.4772 280.96 242.24 338 241","start":8.815224639329152,"duration":1.046845227133141,"length":172.72946247696825,"width":3.2},{"fromIndex":15,"toIndex":16,"from":[338,241],"to":[555.375,234.25],"curve":[[338,241],[417,239],[487.75,235.5],[555.375,234.25]],"d":"M338 241C417 239 487.75 235.5 555.375 234.25","start":9.937069866462293,"duration":1.12,"length":217.48185676118393,"width":3.2},{"fromIndex":16,"toIndex":17,"from":[555.375,234.25],"to":[754,241],"curve":[[555.375,234.25],[623,233],[687.5,234],[754,241]],"d":"M555.375 234.25C623 233 687.5 234 754 241","start":11.132069866462293,"duration":1.12,"length":198.8700628091942,"width":3.2}]};
-  const cosmicHref='assets/medplus-brand/nebula-dark.webp?v=20261028i1';
-  const cosmicMode=()=>body.classList.contains('dark-mode')&&!body.classList.contains('medplus-nav-light-only');
-  const cosmicColors={blue:'#8ecbff',white:'#ecfff8',warm:'#f5dda5'};
-  function cosmicMake(tag,attrs={}){
-    const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
-    for(const [key,value] of Object.entries(attrs))set(el,key,value);return el;
-  }
-  function createCosmicArt(svg,prefix){
-    if(!svg)return null;
-    // Give the compact navbar constellation clearer points and connections.
-    const compact=prefix==='kd-nav-cosmic'||prefix==='kd-detail-cosmic';
-    const starScale=compact?1.35:1,lineScale=compact?1.7:1;
-    const defs=svg.querySelector('defs')||svg.insertBefore(cosmicMake('defs'),svg.firstChild);
-    // The nebula fills the navbar height independently of the logo's aspect ratio.
-    const backdrop=prefix==='kd-nav-cosmic'?cosmicMake('svg',{'class':'kd-navbar-nebula-backdrop',viewBox:'20 8 980 396',preserveAspectRatio:'none','aria-hidden':'true',focusable:'false'}):null;
-    const cloudDefs=backdrop?cosmicMake('defs'):defs,cloudHeight=backdrop?396:243;
-    for(const [name,color] of Object.entries(cosmicColors)){
-      const gradient=cosmicMake('radialGradient',{id:prefix+'-'+name,cx:'.5',cy:'.5',r:'.5'});
-      for(const [offset,fill,opacity] of [[0,'#ffffff',1],[.055,'#ffffff',1],[.11,color,.94],[.23,color,compact?.5:.38],[.48,color,compact?.15:.11],[1,color,0]])gradient.appendChild(cosmicMake('stop',{offset,'stop-color':fill,'stop-opacity':opacity}));
-      defs.appendChild(gradient);
-    }
-    const fadeX=cosmicMake('linearGradient',{id:prefix+'-fade-x',gradientUnits:'userSpaceOnUse',x1:20,y1:0,x2:1000,y2:0});
-    const fadeY=cosmicMake('linearGradient',{id:prefix+'-fade-y',gradientUnits:'userSpaceOnUse',x1:0,y1:8,x2:0,y2:8+cloudHeight});
-    for(const gradient of [fadeX,fadeY])for(const [offset,opacity] of [[0,0],[backdrop&&gradient===fadeY?.19:.12,1],[backdrop&&gradient===fadeY?.81:.86,1],[1,0]])gradient.appendChild(cosmicMake('stop',{offset,'stop-color':'#ffffff','stop-opacity':opacity}));
-    cloudDefs.appendChild(fadeX);cloudDefs.appendChild(fadeY);
-    for(const axis of ['x','y']){
-      const mask=cosmicMake('mask',{id:prefix+'-mask-'+axis,maskUnits:'userSpaceOnUse',x:20,y:8,width:980,height:cloudHeight});
-      mask.appendChild(cosmicMake('rect',{x:20,y:8,width:980,height:cloudHeight,fill:'url(#'+prefix+'-fade-'+axis+')'}));cloudDefs.appendChild(mask);
-    }
-    const filter=cosmicMake('filter',{id:prefix+'-flow',x:'-10%',y:'-10%',width:'120%',height:'120%'});
-    const turbulence=cosmicMake('feTurbulence',{type:'fractalNoise',baseFrequency:'.012 .018',numOctaves:2,seed:21,result:'flow'});
-    filter.appendChild(turbulence);filter.appendChild(cosmicMake('feDisplacementMap',{in:'SourceGraphic',in2:'flow',scale:6,xChannelSelector:'R',yChannelSelector:'G'}));cloudDefs.appendChild(filter);
-    let clusterField=null;
-    if(backdrop){
-      // Remove the photograph's dark field so clouds blend even beyond the navbar glass.
-      const gas=cosmicMake('filter',{id:prefix+'-gas',x:0,y:0,width:'100%',height:'100%','color-interpolation-filters':'sRGB'});
-      gas.appendChild(cosmicMake('feColorMatrix',{type:'matrix',values:'1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  .3 .85 .45 0 -.075'}));cloudDefs.appendChild(gas);
-      const glow=cosmicMake('radialGradient',{id:prefix+'-cluster-glow',cx:'.5',cy:'.5',r:'.5'});
-      for(const [offset,opacity] of [[0,1],[.28,.94],[.58,.62],[.82,.22],[1,0]])glow.appendChild(cosmicMake('stop',{offset,'stop-color':'#ffffff','stop-opacity':opacity}));
-      cloudDefs.appendChild(glow);
-      const fringe=cosmicMake('filter',{id:prefix+'-cluster-fringe',x:'-25%',y:'-25%',width:'150%',height:'150%'});
-      fringe.appendChild(cosmicMake('feTurbulence',{type:'fractalNoise',baseFrequency:'.009 .016',numOctaves:2,seed:37,result:'wisps'}));
-      fringe.appendChild(cosmicMake('feDisplacementMap',{in:'SourceGraphic',in2:'wisps',scale:54,xChannelSelector:'R',yChannelSelector:'G'}));
-      fringe.appendChild(cosmicMake('feGaussianBlur',{stdDeviation:7}));cloudDefs.appendChild(fringe);
-      const shape=cosmicMake('mask',{id:prefix+'-cluster-mask',maskUnits:'userSpaceOnUse',x:20,y:8,width:980,height:cloudHeight});
-      const clusters=cosmicMake('g',{'class':'kd-nebula-clusters',filter:'url(#'+prefix+'-cluster-fringe)'});
-      for(const [cx,cy,rx,ry,angle,opacity] of [[246,230,254,202,-16,.9],[572,155,255,226,21,1],[832,245,228,172,-12,.82]])clusters.appendChild(cosmicMake('ellipse',{cx,cy,rx,ry,transform:`rotate(${angle} ${cx} ${cy})`,fill:'url(#'+prefix+'-cluster-glow)',opacity}));
-      shape.appendChild(clusters);cloudDefs.appendChild(shape);
-      clusterField=cosmicMake('g',{mask:'url(#'+prefix+'-cluster-mask)'});
-    }
-    const group=cosmicMake('g',{'class':'kd-navbar-cosmic','data-kd-cosmic':'',opacity:1});
-    const featherX=cosmicMake('g',{mask:'url(#'+prefix+'-mask-x)'}),featherY=cosmicMake('g',{mask:'url(#'+prefix+'-mask-y)'});
-    const clouds=cosmicMake('g',{'class':'kd-navbar-nebula',filter:'url(#'+prefix+'-flow)'}),nebula=[];
-    for(const [i,opacity] of [[0,.34],[1,.14]]){
-      const image=cosmicMake('image',{href:cosmicHref,x:i?-90:-45,y:i?-74:-40,width:i?1180:1110,height:backdrop?(i?540:500):(i?400:330),preserveAspectRatio:'xMidYMid slice',opacity});if(backdrop)set(image,'filter','url(#'+prefix+'-gas)');clouds.appendChild(image);nebula.push(image);
-    }
-    if(clusterField){clusterField.appendChild(clouds);featherY.appendChild(clusterField);}
-    else featherY.appendChild(clouds);
-    featherX.appendChild(featherY);
-    if(backdrop){backdrop.appendChild(cloudDefs);backdrop.appendChild(featherX);svg.parentElement.insertBefore(backdrop,svg);}
-    else group.appendChild(featherX);
-    const paths=cosmicData.lines.map((line,index)=>{
-      const path=cosmicMake('path',{'data-kd-connection':index,d:line.d,fill:'none',stroke:cosmicColors.blue,'stroke-width':line.width*lineScale,'stroke-linecap':'round','stroke-linejoin':'round',opacity:0});group.appendChild(path);return path;
-    });
-    const stars=cosmicData.nodes.map(([x,y,r],index)=>{
-      const color=index===7||index===13?'warm':index%3===0?'white':'blue';
-      const star=cosmicMake('g',{'data-kd-star':index,transform:`translate(${x} ${y})`,opacity:0});
-      star.appendChild(cosmicMake('circle',{r:r*1.7*starScale,fill:'url(#'+prefix+'-'+color+')'}));
-      star.appendChild(cosmicMake('circle',{r:compact?Math.max(1.6,r*.22):Math.max(.75,r*.13),fill:'#ffffff'}));
-      const flare=cosmicMake('circle',{r:r*1.7*1.35*starScale,fill:'url(#'+prefix+'-white)',opacity:0});star.appendChild(flare);group.appendChild(star);return {star,flare};
-    });
-    const pen=cosmicMake('g',{'data-kd-pen':'',opacity:0});
-    pen.appendChild(cosmicMake('circle',{r:3.6*1.7*starScale,fill:'url(#'+prefix+'-white)'}));pen.appendChild(cosmicMake('circle',{r:compact?1.2:.75,fill:'#ffffff'}));group.appendChild(pen);
-    svg.insertBefore(group,svg.querySelector('[data-kd-letter]'));
-    return {group,paths,stars,pen,nebula,clouds,turbulence,prefix,backdrop,lineOpacity:compact?.94:.8};
-  }
-  function cosmicCurve(points,t){
-    const a=1-t;return [0,1].map(k=>a*a*a*points[0][k]+3*a*a*t*points[1][k]+3*a*t*t*points[2][k]+t*t*t*points[3][k]);
-  }
-  function cosmicCurvePart(points,t){
-    const mix=(a,b)=>a.map((v,k)=>v+(b[k]-v)*t);
-    const a=mix(points[0],points[1]),b=mix(points[1],points[2]),c=mix(points[2],points[3]);
-    const d=mix(a,b),e=mix(b,c);return [points[0],a,d,mix(d,e)];
-  }
-  function cosmicCurvePath(a){return `M${a[0].join(' ')}C${a[1].join(' ')} ${a[2].join(' ')} ${a[3].join(' ')}`;}
-  let cosmicLastMode=null,cosmicCycle=-1,cosmicOrigin=0,cosmicPhase=0;
-  function cosmicClock(t,animated){
-    const mode=cosmicMode(),staticReady=reducedMotion.matches||body.classList.contains('perf-mode');
-    const clock=animated?t:navClock,cycle=Math.floor(clock/48);
-    if(mode!==cosmicLastMode||cycle!==cosmicCycle||clock<cosmicOrigin){
-      cosmicOrigin=mode&&cosmicLastMode!==null&&cycle===cosmicCycle&&clock>=cosmicOrigin?clock:cycle*48;
-      cosmicLastMode=mode;cosmicCycle=cycle;
-    }
-    cosmicPhase=staticReady?cosmicData.end+1:Math.max(0,clock-cosmicOrigin);
-    return {mode,phase:cosmicPhase,animated:!staticReady};
-  }
-  function renderCosmic(art,t,animated,warp=true){
-    if(!art)return;
-    const drawTime=animated?t:cosmicData.end+1;
-    let active=null;
-    for(let i=0;i<cosmicData.lines.length;i++){
-      const line=cosmicData.lines[i],p=clamp((drawTime-line.start)/line.duration),path=art.paths[i];
-      set(path,'opacity',p>0?art.lineOpacity:0);
-      if(p<=0||p>=1){set(path,'d',line.d);continue;}
-      const point=line.curve?cosmicCurve(line.curve,p):line.from.map((v,k)=>v+(line.to[k]-v)*p);
-      set(path,'d',line.curve?cosmicCurvePath(cosmicCurvePart(line.curve,p)):`M${line.from.join(' ')}L${point.join(' ')}`);active=point;
-    }
-    set(art.pen,'opacity',active?.82:0);if(active)set(art.pen,'transform',`translate(${active[0]} ${active[1]})`);
-    const ready=animated?smooth((drawTime-cosmicData.end)/.7):1;
-    for(let i=0;i<art.stars.length;i++){
-      const appear=animated?ease((drawTime-.06-(i%6)*.055)/.42):1;
-      const twinkle=animated?.68+.17*Math.sin(drawTime*(1.38+i%4*.27)+i*1.61)+.11*Math.sin(drawTime*(2.73+i%3*.43)+i*5.17):.88;
-      const flash=animated?Math.pow(Math.sin(Math.PI*clamp((drawTime-cosmicData.end-.07-i*.035)/.8)),2)*.28:0;
-      let arrival=0;if(animated)for(const line of cosmicData.lines)if(line.toIndex===i){const age=drawTime-line.start-line.duration;if(age>=0&&age<.48)arrival=Math.max(arrival,Math.sin(age/.48*Math.PI)*.26);}
-      set(art.stars[i].star,'opacity',Math.min(1,appear*((1-ready)*.65+ready*twinkle+flash+arrival)));
-      const glint=animated?ready*Math.pow(Math.max(0,Math.sin(drawTime*(.78+i%3*.11)+i*1.91)),14)*.22:0;
-      set(art.stars[i].flare,'opacity',glint);
-    }
-    const time=animated?drawTime:0;
-    set(art.nebula[0],'transform',`translate(${18*Math.sin(time*.13)} ${7*Math.cos(time*.11)})`);
-    set(art.nebula[1],'transform',`translate(${-24*Math.sin(time*.08+1.7)} ${10*Math.cos(time*.09+.5)})`);
-    set(art.clouds,'filter',animated&&warp?'url(#'+art.prefix+'-flow)':'none');
-    set(art.turbulence,'baseFrequency',`${.012+.001*Math.sin(time*.07)} ${.018+.0015*Math.cos(time*.06)}`);
-  }
-
   function bindArt(svg){
     return {svg,letters:Array.from(svg.querySelectorAll('[data-kd-letter]')).map(el=>({el,index:+el.getAttribute('data-kd-letter'),paths:Array.from(el.querySelectorAll('path')).map(path=>({path,length:+path.getAttribute('data-length')}))})),
       leaves:Array.from(svg.querySelectorAll('[data-kd-leaf]')).map(el=>({el,name:el.getAttribute('data-kd-leaf'),x:+el.getAttribute('data-anchor-x'),y:+el.getAttribute('data-anchor-y')})),
@@ -25738,9 +24910,9 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
     0:{x:144,y:159,entryNav:1.66,repeat:8.2,duration:1.14},
     4:{x:611,y:159,entryNav:2.74,repeat:15.4,duration:1.24}
   };
-  function turnLetter(letter,t,animated,isNav){
+  function turnLetter(letter,t,animated){
     const plan=letterTurns[letter.index];
-    if(!animated||!isNav||!plan){set(letter.el,'transform','translate(0 0)');return;}
+    if(!animated||!plan){set(letter.el,'transform','translate(0 0)');return;}
     let age=t-plan.entryNav;
     if(t>=plan.repeat)age=(t-plan.repeat)%14.4;
     if(age<0||age>=plan.duration){set(letter.el,'transform','translate(0 0)');return;}
@@ -25789,29 +24961,27 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
       set(leaf.el,'transform',`translate(${leaf.x} ${leaf.y}) rotate(${sway}) scale(${Math.max(.0001,sx)} ${Math.max(.0001,p)}) translate(${-leaf.x} ${-leaf.y})`);
     }
   }
-  function renderArt(art,t,animated,isNav=false){
-    const swept=!isNav&&animated&&t>=5.85&&t<6.75;
+  function renderArt(art,t,animated){
     for(const letter of art.letters){
       const start=.22+letter.index*.14,draw=animated?ease((t-start)/1.0):1,fill=animated?smooth((t-start-.62)/.6):1;
-      set(letter.el,'fill',swept?'url(#kd-intro-shine)':'var(--kd-ink)');
+      set(letter.el,'fill','var(--kd-ink)');
       set(letter.el,'fill-opacity',fill);set(letter.el,'stroke-opacity',draw>0?1-fill:0);
       for(const {path,length} of letter.paths){set(path,'stroke-dasharray',length+' '+length);set(path,'stroke-dashoffset',length*(1-draw));}
-      turnLetter(letter,t,animated,isNav);
+      turnLetter(letter,t,animated);
     }
     renderFoliage(art.leaves,t,animated);
     for(const plus of art.pluses){
       const p=animated?clamp((t-(plus.name==='top'?2.8:3.0))/1.1):1,q=ease(p);
-      let dx=(plus.name==='top'?140:110)*(1-q),dy=(plus.name==='top'?42:-32)*(1-q)-Math.sin(Math.PI*p)*(isNav?12:66);
+      let dx=(plus.name==='top'?140:110)*(1-q),dy=(plus.name==='top'?42:-32)*(1-q)-Math.sin(Math.PI*p)*12;
       let angle=(1-q)*(plus.name==='top'?270:-230),scale=.5+.5*q;
       const dance=plusDance(plus,t,animated,p>=1);dx+=dance.dx;dy+=dance.dy;angle+=dance.angle;
-      if(isNav)dy=Math.max(-18,dy);
+      dy=Math.max(-18,dy);
       set(plus.el,'opacity',p>0?1:0);set(plus.el,'transform',`translate(${plus.x+dx} ${plus.y+dy}) rotate(${angle}) scale(${scale}) translate(${-plus.x} ${-plus.y})`);
     }
   }
 
   const navArt = bindArt(navSvg);
-  const navCosmic = createCosmicArt(navSvg, 'kd-nav-cosmic');
-  let navClock = cosmicMode() ? cosmicData.end + 1 : 4.1;
+  let navClock = 4.1;
   let navFrame = 0;
   let navOrigin = 0;
   let lastNavDraw = -Infinity;
@@ -25820,13 +24990,8 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
   function drawNavbar(t, animated) {
     const phase = t % 48;
     const fade = animated && phase > 47.45 ? 1 - smooth((phase - 47.45) / .55) : 1;
-    renderArt(navArt, phase, animated, true);
+    renderArt(navArt, phase, animated);
     set(navSvg, 'opacity', fade);
-    set(navCosmic.backdrop, 'opacity', fade);
-    if (cosmicMode()) {
-      const cosmic = animated ? cosmicClock(t, true) : { phase: 0, animated: false };
-      renderCosmic(navCosmic, cosmic.phase, cosmic.animated);
-    }
   }
 
   function tickNavbar(now) {
@@ -25844,7 +25009,7 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
   }
 
   function syncNavbar() {
-    const paused = !window.medplusIntroFinished || !navVisible || document.hidden || reducedMotion.matches ||
+    const paused = !navVisible || document.hidden || reducedMotion.matches ||
       nav.classList.contains('nav-hidden') ||
       ['perf-mode', 'page-hidden', 'modal-open', 'bell-modal-open', 'chat-open', 'kd-weather-modal-open']
         .some(name => body.classList.contains(name));
@@ -25860,113 +25025,15 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
     }
   }
 
-  const readingTime = 1350;
-  const flightTime = 660;
-  let pauseTimer;
-  let flightFrame;
-
-  function emitPhase(name) {
-    const className = 'medplus-launch-phase-' + name;
-    if (body.classList.contains(className)) return;
-    body.classList.add(className);
-    window.dispatchEvent(new CustomEvent('medplus-launch-phase-' + name, { detail: { phase: name } }));
-    if (name === 'shell') window.dispatchEvent(new CustomEvent('medplus-launch-reveal-start', { detail: { phase: name } }));
-  }
-
-  function prepareHeader() {
-    emitPhase('shell');
-    nav.classList.add('mw-logo-ready');
-    if (weather) weather.removeAttribute('aria-hidden');
-    measureBrand();
-  }
-
-  function finishIntro() {
-    if (window.medplusIntroFinished) return;
-    window.medplusIntroFinished = true;
-    window.clearTimeout(pauseTimer);
-    window.cancelAnimationFrame(flightFrame);
-    body.classList.remove('medplus-launch-intro-running', 'medplus-launch-logo-in-flight');
-    body.classList.add('medplus-post-intro-ready');
-    prepareHeader();
-    overlay.hidden = true;
-    overlay.setAttribute('aria-hidden', 'true');
-    logo.remove();
-    for (const name of ['count', 'tools']) emitPhase(name);
-    window.dispatchEvent(new CustomEvent('medplus-launch-intro-finished'));
-    const pace = reducedMotion.matches || document.hidden ? 0 : 1;
-    for (const [name, delay] of [['steady', 120], ['ambient', 240], ['badge-pop', 480]]) {
-      window.setTimeout(() => emitPhase(name), pace * delay);
-    }
-  }
-
-  function startFlight() {
-    if (window.medplusIntroFinished) return;
-    const source = logo.getBoundingClientRect();
-    if (!logo.naturalWidth || !source.width || !source.height) {
-      finishIntro();
-      return;
-    }
-
-    // Lay out the header before measuring the landing position.
-    body.classList.add('medplus-launch-logo-in-flight');
-    body.classList.remove('medplus-launch-intro-running');
-    prepareHeader();
-    overlay.classList.add('medplus-launch-departing');
-    logo.classList.add('medplus-launch-flyer');
-    logo.style.width = source.width + 'px';
-    logo.style.height = source.height + 'px';
-    logo.style.transform = 'translate3d(' + source.left + 'px,' + source.top + 'px,0)';
-    body.appendChild(logo);
-
-    let firstFrame;
-    function renderFlight(now) {
-      if (window.medplusIntroFinished) return;
-      if (firstFrame === undefined) firstFrame = now;
-      const progress = Math.min((now - firstFrame) / flightTime, 1);
-      const blend = progress * progress * (3 - 2 * progress);
-      const target = headerMark.getBoundingClientRect();
-      if (!target.width || !target.height) {
-        finishIntro();
-        return;
-      }
-      // The slot may move as the viewport changes during flight.
-      const arc = Math.sin(Math.PI * progress) * Math.min(22, Math.abs(target.left - source.left) * .05);
-      const x = source.left + (target.left - source.left) * blend;
-      const y = source.top + (target.top - source.top) * blend - arc;
-      const scaleX = 1 + (target.width / source.width - 1) * blend;
-      const scaleY = 1 + (target.height / source.height - 1) * blend;
-      logo.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) scale(' + scaleX + ',' + scaleY + ')';
-      if (progress === 1) finishIntro();
-      else flightFrame = window.requestAnimationFrame(renderFlight);
-    }
-    flightFrame = window.requestAnimationFrame(renderFlight);
-  }
-
-  $('medplusSkipIntro').addEventListener('click', finishIntro);
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') finishIntro();
-  });
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) finishIntro();
-    syncNavbar();
-  });
-  const onMotionPreferenceChange = () => {
-    if (reducedMotion.matches) finishIntro();
-    syncNavbar();
-  };
-  if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', onMotionPreferenceChange);
-  else reducedMotion.addListener(onMotionPreferenceChange);
-  window.addEventListener('pagehide', () => {
-    finishIntro();
-    pauseNavbar();
-  });
+  document.addEventListener('visibilitychange', syncNavbar);
+  if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', syncNavbar);
+  else reducedMotion.addListener(syncNavbar);
+  window.addEventListener('pagehide', pauseNavbar);
   window.addEventListener('pageshow', () => {
     queueLayout();
     syncNavbar();
   });
-  window.addEventListener('medplus-launch-intro-finished', syncNavbar);
   window.addEventListener('medplus-replay-navbar-logo', () => {
-    if (!window.medplusIntroFinished) return;
     pauseNavbar();
     navClock = 0;
     syncNavbar();
@@ -25997,12 +25064,12 @@ const MEDPLUS_PROTECTION = window.MEDPLUS_PROTECTION = {
     nav.addEventListener(event, queueLayout, true);
   }
   document.fonts?.ready.then(queueLayout);
-  measureBrand();
-  syncNavbar();
 
-  if (window.medplusIntroFinished) return;
-  if (reducedMotion.matches || document.hidden || body.classList.contains('perf-mode')) finishIntro();
-  else pauseTimer = window.setTimeout(startFlight, readingTime);
+  nav.classList.add('mw-logo-ready');
+  $('medplusWeatherButton')?.removeAttribute('aria-hidden');
+  measureBrand();
+  drawNavbar(navClock, false);
+  syncNavbar();
 })();
 </script>
 <script src="assets/medplus-weather/vn-wards.js?v=20261024w6"></script>

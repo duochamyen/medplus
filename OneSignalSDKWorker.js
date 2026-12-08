@@ -1,68 +1,65 @@
-const CACHE_NAME = 'medplus-cache-v5.9'; // Nhớ tăng số này mỗi lần cập nhật app
-const urlsToCache = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/icons/icon-192x192.png',
-  '/tools/ks/ks.webp',
-  '/tools/tiemtruyen/tiem.webp',
-  '/tools/ttthuoc/TTthuoc.webp',
-  '/tools/tuongki/tuongki.webp'
+const CACHE_NAME = 'medplus-cache-v5.11';
+const SHELL_FILES = [
+    './',
+    'index.html',
+    'manifest.json',
+    'icons/icon-192x192.png',
+    'tools/ks/ks.webp',
+    'tools/tiemtruyen/tiem.webp',
+    'tools/ttthuoc/TTthuoc.webp',
+    'tools/tuongki/tuongki.webp',
 ];
 
-// ─── INSTALL: Lưu cache và bỏ qua chờ đợi ──────────────────
+async function cacheAppShell() {
+    const cache = await caches.open(CACHE_NAME);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 2500);
+    try {
+        await Promise.allSettled(SHELL_FILES.map(path => {
+            const url = new URL(path, self.registration.scope);
+            return cache.add(new Request(url, { cache: 'reload', signal: controller.signal }));
+        }));
+    } finally {
+        clearTimeout(timeout);
+    }
+}
+
 self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(urlsToCache))
-  );
-  self.skipWaiting();
+    // Offline files are optional during push worker installation.
+    event.waitUntil(cacheAppShell().catch(() => {}).then(() => self.skipWaiting()));
 });
 
-// ─── ACTIVATE: Xóa cache cũ, chiếm quyền điều khiển ngay ───
 self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(
-        keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k))
-      )
-    ).then(() => self.clients.claim()) 
-  );
+    const cleanup = caches.keys().then(keys => Promise.all(
+        keys.filter(key => key.startsWith('medplus-cache-') && key !== CACHE_NAME)
+            .map(key => caches.delete(key))
+    )).catch(() => {});
+    event.waitUntil(Promise.all([self.clients.claim(), cleanup]));
 });
 
-// ─── FETCH: Stale-While-Revalidate ─────────────────────────
 self.addEventListener('fetch', event => {
-  // Bỏ qua các request của OneSignal để tránh lỗi thông báo
-  if (event.request.url.includes('onesignal.com')) {
-    return;
-  }
-  
-  // Chỉ cache các request dạng GET (bỏ qua POST, PUT...)
-  if (event.request.method !== 'GET') {
-    return;
-  }
+    const { request } = event;
+    if (request.method !== 'GET' || request.cache === 'no-store' ||
+            new URL(request.url).origin !== self.location.origin) return;
 
-  event.respondWith(
-    caches.open(CACHE_NAME).then(cache => {
-      return cache.match(event.request).then(cachedResponse => {
-        
-        // Ngầm tải bản mới nhất từ mạng (Network) về
-        const fetchedResponse = fetch(event.request).then(networkResponse => {
-          // Chỉ lưu đè vào cache nếu file tải về thành công và hợp lệ
-          if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
-            cache.put(event.request, networkResponse.clone());
-          }
-          return networkResponse;
-        }).catch(() => {
-          // Xử lý khi mất mạng (hiện tại bỏ qua, app vẫn xài bản cache)
-        });
+    const cache = caches.open(CACHE_NAME).catch(() => null);
+    const cached = options => cache.then(bucket => bucket?.match(request, options)).catch(() => undefined);
+    const fresh = fetch(request).then(async response => {
+        if (response.ok && response.type === 'basic') {
+            const bucket = await cache;
+            if (bucket) await bucket.put(request, response.clone()).catch(() => {});
+        }
+        return response;
+    });
 
-        // Ưu tiên trả về bản Cache ngay lập tức để app tải nhanh như chớp.
-        // Nếu Cache chưa có (người dùng mới vào lần đầu), thì chờ bản tải từ Network.
-        return cachedResponse || fetchedResponse;
-      });
-    })
-  );
+    if (request.mode === 'navigate' || request.destination === 'manifest') {
+        event.respondWith(fresh.catch(async () => {
+            return await cached({ ignoreSearch: true }) || Response.error();
+        }));
+    } else {
+        event.waitUntil(fresh.catch(() => {}));
+        event.respondWith(cached().then(response => response || fresh.catch(() => Response.error())));
+    }
 });
 
-// ─── ONESIGNAL SDK IMPORT ──────────────────────────────────
-importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
+importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');
