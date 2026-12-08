@@ -205,13 +205,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:30:44.933Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "21be47da-6d14-8164-a85d-c102c30d5088"
+        "_blockId": "d7cb2a47-4a9d-83d3-89e5-81910e1f316d"
       },
       "archived": false
     },

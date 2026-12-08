@@ -182,13 +182,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T20:54:30.412Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "254e47da-6d14-8184-bc76-fa0d2aa2a0f4"
+        "_blockId": "afcb2a47-4a9d-82bd-a36a-816cc7845ae2"
       },
       "archived": false
     },
@@ -6332,13 +6330,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.733Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-8091-88e0-ffa57af9b7c9"
+            "_blockId": "228b2a47-4a9d-82a2-8952-01ddb0fc8b1a"
           },
           "archived": false
         },
@@ -6363,13 +6359,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.735Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-8023-ac4e-fd1ecbab16d2"
+            "_blockId": "82fb2a47-4a9d-8258-aef9-012675d11aa6"
           },
           "archived": false
         },
@@ -6394,13 +6388,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.729Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-80e4-bc3f-dca7e60bba96"
+            "_blockId": "156b2a47-4a9d-8303-9684-01e047b0ece2"
           },
           "archived": false
         },
@@ -6425,13 +6417,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.731Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-80fc-92bd-ff8754fbe137"
+            "_blockId": "fdcb2a47-4a9d-82c3-b360-01d2fa1be9f6"
           },
           "archived": false
         },
@@ -6456,13 +6446,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.731Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-80c6-8656-ca22f64509a0"
+            "_blockId": "29eb2a47-4a9d-830c-b8da-01b317849e75"
           },
           "archived": false
         },
@@ -6487,13 +6475,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.739Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-8037-88c9-f68bdd402680"
+            "_blockId": "701b2a47-4a9d-83bb-8654-010e3e2ecb1b"
           },
           "archived": false
         },
@@ -6518,13 +6504,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T20:54:37.733Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "254e47da-6d14-8010-830d-c423ebc86308"
+            "_blockId": "280b2a47-4a9d-8388-a0dd-016aa573feb5"
           },
           "archived": false
         },

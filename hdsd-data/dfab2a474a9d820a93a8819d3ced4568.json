@@ -200,13 +200,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:36:13.523Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "23ae47da-6d14-8137-bc28-f2ed3956cd35"
+        "_blockId": "856b2a47-4a9d-8289-a89c-818ab02eb152"
       },
       "archived": false
     },
@@ -4703,13 +4701,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.778Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-80fb-a1fd-cf20b84d9958"
+            "_blockId": "ddfb2a47-4a9d-8352-96ea-81f4c945edbf"
           },
           "archived": false
         },
@@ -4734,13 +4730,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.783Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-806f-bf7e-eb893c1fab70"
+            "_blockId": "466b2a47-4a9d-8312-aa89-014673c8c6c3"
           },
           "archived": false
         },
@@ -4765,13 +4759,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.786Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-80ee-8e08-c4750e8ff391"
+            "_blockId": "f6fb2a47-4a9d-8289-a585-011c8cb64f1e"
           },
           "archived": false
         },
@@ -4796,13 +4788,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.793Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-805d-b6df-cffc48e7bb56"
+            "_blockId": "a46b2a47-4a9d-839f-b2c4-01df83e4e4c8"
           },
           "archived": false
         },
@@ -4827,13 +4817,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.786Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-8025-ba30-e156e555c931"
+            "_blockId": "9fab2a47-4a9d-83a2-a64e-018ef6d68bca"
           },
           "archived": false
         },
@@ -4858,13 +4846,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.786Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-80ab-8a55-c985104b6d24"
+            "_blockId": "84db2a47-4a9d-827a-a670-81ceeee6f27c"
           },
           "archived": false
         },
@@ -4889,13 +4875,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.790Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-8092-ba76-f8756d46c769"
+            "_blockId": "eb6b2a47-4a9d-82cc-9d19-81d35e54ca35"
           },
           "archived": false
         },
@@ -4920,13 +4904,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-04-23T21:36:23.793Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "23ae47da-6d14-80b5-a4ec-f11e30baf129"
+            "_blockId": "d90b2a47-4a9d-8382-a03a-81e2683cc4d3"
           },
           "archived": false
         },

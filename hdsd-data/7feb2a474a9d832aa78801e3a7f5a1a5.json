@@ -182,13 +182,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:28:40.340Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "248e47da-6d14-8164-9e56-c8268e2d282f"
+        "_blockId": "de1b2a47-4a9d-832b-9541-012f38a3790d"
       },
       "archived": false
     },

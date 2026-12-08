@@ -504,13 +504,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T20:24:16.629Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "237e47da-6d14-81b2-a674-cc07efe5cfc4"
+        "_blockId": "f15b2a47-4a9d-82ef-8628-0114a6103333"
       },
       "archived": false
     },

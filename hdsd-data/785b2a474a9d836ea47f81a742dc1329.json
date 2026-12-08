@@ -182,13 +182,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:20:41.256Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "21be47da-6d14-8199-b17a-d753ee9c9ba6"
+        "_blockId": "533b2a47-4a9d-834a-89ac-8152106b5a2a"
       },
       "archived": false
     },
@@ -5954,8 +5952,8 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "external",
+            "caption": [],
             "external": {
               "url": "https://cdn.tgdd.vn/Products/Images/5792/152983/pulmicort-respules-500mcg-2ml-3-1.jpg"
             }

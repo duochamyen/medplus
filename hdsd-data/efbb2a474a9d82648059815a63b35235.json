@@ -199,13 +199,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:42:04.637Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "234e47da-6d14-81b1-be55-f83050261d81"
+        "_blockId": "2f6b2a47-4a9d-82b9-9fae-81bce6cfe437"
       },
       "archived": false
     },

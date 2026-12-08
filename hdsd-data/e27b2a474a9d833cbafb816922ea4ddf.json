@@ -209,13 +209,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T20:44:17.951Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "237e47da-6d14-81c5-a0b5-dc5021feb46e"
+        "_blockId": "3a0b2a47-4a9d-82dd-be43-01afde2ee161"
       },
       "archived": false
     },

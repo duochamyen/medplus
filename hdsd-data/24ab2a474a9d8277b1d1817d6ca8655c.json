@@ -164,13 +164,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T20:54:58.306Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "22ce47da-6d14-8105-92f1-eccf06b1e4e6"
+        "_blockId": "958b2a47-4a9d-82c9-b2a6-010e4d16cf8c"
       },
       "archived": false
     },

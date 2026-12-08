@@ -183,13 +183,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-07-29T05:39:37.989Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "3ace47da-6d14-8006-80fd-f9a21d7cc844"
+        "_blockId": "c6db2a47-4a9d-82d9-b434-01fba0d73cd4"
       },
       "archived": false
     },
@@ -1415,13 +1413,11 @@
               "in_trash": false,
               "type": "image",
               "image": {
-                "caption": [],
                 "type": "file",
-                "file": {
-                  "expiry_time": "2026-07-29T05:39:42.708Z"
-                },
+                "caption": [],
+                "file": {},
                 "_proxy": true,
-                "_blockId": "3ace47da-6d14-8088-84d8-cefb7589b3f6"
+                "_blockId": "f18b2a47-4a9d-82d5-815c-013b43575c13"
               },
               "archived": false
             }

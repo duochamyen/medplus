@@ -183,13 +183,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-07-09T11:16:34.953Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "398e47da-6d14-807a-aa34-c5d7c8907a38"
+        "_blockId": "45fb2a47-4a9d-83fe-8f84-81b9950e1cc3"
       },
       "archived": false
     },
@@ -6220,13 +6218,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-07-09T11:16:41.072Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "398e47da-6d14-80a0-bfe2-e5301d5fbc51"
+            "_blockId": "34db2a47-4a9d-83d6-8f22-81b1dedba530"
           },
           "archived": false
         },
@@ -9470,13 +9466,11 @@
           "in_trash": false,
           "type": "image",
           "image": {
-            "caption": [],
             "type": "file",
-            "file": {
-              "expiry_time": "2026-07-09T11:16:42.837Z"
-            },
+            "caption": [],
+            "file": {},
             "_proxy": true,
-            "_blockId": "398e47da-6d14-8013-bdd0-c6d75c976d64"
+            "_blockId": "f67b2a47-4a9d-83b8-8597-01783372975a"
           },
           "archived": false
         },

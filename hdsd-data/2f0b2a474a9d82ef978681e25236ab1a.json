@@ -380,13 +380,11 @@
       "in_trash": false,
       "type": "image",
       "image": {
-        "caption": [],
         "type": "file",
-        "file": {
-          "expiry_time": "2026-04-23T21:13:35.575Z"
-        },
+        "caption": [],
+        "file": {},
         "_proxy": true,
-        "_blockId": "226e47da-6d14-81bd-9ca3-c31557e54fde"
+        "_blockId": "13eb2a47-4a9d-837f-9929-01ddc689d3d5"
       },
       "archived": false
     },
