@@ -1,0 +1,3655 @@
+{
+  "page": {
+    "object": "page",
+    "id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7",
+    "created_time": "2026-11-16T08:06:00.000Z",
+    "last_edited_time": "2026-11-16T08:06:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "❌"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "L",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "L",
+            "href": null
+          }
+        ]
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1q7LIYfQ1CT8wUW-3bucp4MjqphNBE0UE/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lidocain hydroclorid",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lidocain hydroclorid",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "40mg/2ml   ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "40mg/2ml   ",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dung dịch thuốc tiêm",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dung dịch thuốc tiêm",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIDOCAIN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIDOCAIN",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/LIDOCAIN-c00b2a474a9d83dca300017a2fac9af7",
+    "public_url": "https://coral-monday-f3f.notion.site/LIDOCAIN-c00b2a474a9d83dca300017a2fac9af7",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "fb9b2a47-4a9d-829d-b1d5-81991445c3f7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-08T18:45:44.174Z"
+        },
+        "_proxy": true,
+        "_blockId": "fb9b2a47-4a9d-829d-b1d5-81991445c3f7"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "cb5b2a47-4a9d-8250-a1fd-81e0b19ace18",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN CHUNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN CHUNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "9dcb2a47-4a9d-8227-867c-81bcb0bca46f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cb5b2a47-4a9d-8250-a1fd-81e0b19ace18"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "(Rx) Thuốc bán theo đơn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "(Rx) Thuốc bán theo đơn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "05cb2a47-4a9d-82a6-93ed-01a4e4af73d9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cb5b2a47-4a9d-8250-a1fd-81e0b19ace18"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "LIDOCAIN HYDROCLORID 40mg/2ml",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "LIDOCAIN HYDROCLORID 40mg/2ml",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "84db2a47-4a9d-8375-a4ae-0117c8b22703",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cb5b2a47-4a9d-8250-a1fd-81e0b19ace18"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dạng bào chế:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dạng bào chế:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Dung dịch thuốc tiêm",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Dung dịch thuốc tiêm",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "aeeb2a47-4a9d-8256-9246-0114353abfdf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cb5b2a47-4a9d-8250-a1fd-81e0b19ace18"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Mỗi ống 2ml có chứa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Mỗi ống 2ml có chứa:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "36cb2a47-4a9d-82ea-911f-81c02bc20225",
+              "parent": {
+                "type": "block_id",
+                "block_id": "aeeb2a47-4a9d-8256-9246-0114353abfdf"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Hoạt chất:",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": true,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Hoạt chất:",
+                    "href": null
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " Lidocain hydroclorid 40 mg",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " Lidocain hydroclorid 40 mg",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "2bcb2a47-4a9d-8397-9670-815d849344b5",
+              "parent": {
+                "type": "block_id",
+                "block_id": "aeeb2a47-4a9d-8256-9246-0114353abfdf"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Tá dược:",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": true,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Tá dược:",
+                    "href": null
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " Natri clorid, Acid hydroclorid 0,1N, Nước cất pha tiêm vừa đủ",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " Natri clorid, Acid hydroclorid 0,1N, Nước cất pha tiêm vừa đủ",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "a52b2a47-4a9d-8287-8dde-017add7659e9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC LÝ VÀ CƠ CHẾ TÁC DỤNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC LÝ VÀ CƠ CHẾ TÁC DỤNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "0d0b2a47-4a9d-82a6-bae3-01e73295b10b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a52b2a47-4a9d-8287-8dde-017add7659e9"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lidocain là thuốc tê tại chỗ, nhóm amid, có thời gian tác dụng trung bình. Thuốc tê tại chỗ phong bế cả sự phát sinh và dẫn truyền xung động thần kinh bằng cách giảm tính thấm của màng tế bào thần kinh với ion natri, do đó ổn định màng và ức chế sự khử cực, dẫn đến làm giảm lan truyền hiệu điện thế hoạt động và tiếp đó là blốc dẫn truyền xung động thần kinh. Lidocain hiện được dùng rộng rãi nhất, gây tê nhanh hơn, mạnh hơn, rộng hơn và thời gian dài hơn so với procain cùng nồng độ. Lidocain được chọn dùng cho người mẫn cảm với thuốc tê loại este. Lidocain có phạm vi ứng dụng rộng rãi làm thuốc gây tê, có hiệu lực trong mọi trường hợp cần một thuốc gây tê có thời gian tác dụng trung bình.Lidocain là thuốc chống loạn nhịp, chẹn kênh Na+, nhóm 1B, được dùng tiêm tĩnh mạch để điều trị loạn nhịp tâm thất. Lidocain làm giảm nguy cơ rung tâm thất ở người nghi có nhồi máu cơ tim. Tuy vậy, tỷ lệ sống sót không tăng lên mà còn có thể bị giảm, nếu trong việc sử dụng lidocain không có những phương thức chẩn đoán cẩn thận để tránh điều trị cho những người mà lidocain có thể làm tăng nguy cơ blốc tim, hoặc suy tim sung huyết. Do đó không được dùng lidocain để điều trị một cách thông thường cho mọi người bệnh, trừ khi có chẩn đoán đầy đủ. Lidocain chẹn cả những kênh Na+ mở và kênh Na+ không hoạt hóa của tim. Sự phục hồi sau đó nhanh, nên lidocain có tác dụng trên mô tim khử cực (thiếu máu cục bộ) mạnh hơn là trên tim không thiếu máu cục bộ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lidocain là thuốc tê tại chỗ, nhóm amid, có thời gian tác dụng trung bình. Thuốc tê tại chỗ phong bế cả sự phát sinh và dẫn truyền xung động thần kinh bằng cách giảm tính thấm của màng tế bào thần kinh với ion natri, do đó ổn định màng và ức chế sự khử cực, dẫn đến làm giảm lan truyền hiệu điện thế hoạt động và tiếp đó là blốc dẫn truyền xung động thần kinh. Lidocain hiện được dùng rộng rãi nhất, gây tê nhanh hơn, mạnh hơn, rộng hơn và thời gian dài hơn so với procain cùng nồng độ. Lidocain được chọn dùng cho người mẫn cảm với thuốc tê loại este. Lidocain có phạm vi ứng dụng rộng rãi làm thuốc gây tê, có hiệu lực trong mọi trường hợp cần một thuốc gây tê có thời gian tác dụng trung bình.Lidocain là thuốc chống loạn nhịp, chẹn kênh Na+, nhóm 1B, được dùng tiêm tĩnh mạch để điều trị loạn nhịp tâm thất. Lidocain làm giảm nguy cơ rung tâm thất ở người nghi có nhồi máu cơ tim. Tuy vậy, tỷ lệ sống sót không tăng lên mà còn có thể bị giảm, nếu trong việc sử dụng lidocain không có những phương thức chẩn đoán cẩn thận để tránh điều trị cho những người mà lidocain có thể làm tăng nguy cơ blốc tim, hoặc suy tim sung huyết. Do đó không được dùng lidocain để điều trị một cách thông thường cho mọi người bệnh, trừ khi có chẩn đoán đầy đủ. Lidocain chẹn cả những kênh Na+ mở và kênh Na+ không hoạt hóa của tim. Sự phục hồi sau đó nhanh, nên lidocain có tác dụng trên mô tim khử cực (thiếu máu cục bộ) mạnh hơn là trên tim không thiếu máu cục bộ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "09eb2a47-4a9d-836b-a086-016615af918f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "addb2a47-4a9d-8318-9bee-81af00fb01fc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "09eb2a47-4a9d-836b-a086-016615af918f"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "• Sau khi tiêm tĩnh mạch, nửa đời ban đầu (8 - 10 phút) biểu thị sự phân bố từ ngăn trung tâm sang các mô ngoại biên; nửa đời thải trừ cuối (100 - 120 phút) biểu thị sự chuyển hóa thuốc ở gan. Vào máu, thuốc liên kết cùng Protein huyết tương khoảng 70%. Các chất chuyển hóa của lidocain gồm glycin xylidid (GX) và mono - ethyl GX vẫn còn có tác dụng chẹn kênh Na+ (chống loạn nhịp tim) nhưng yếu hơn lidocain. Hiệu lực của lidocain phụ thuộc vào sự duy trì nồng độ điều trị trong huyết tương ở ngăn trung tâm. Thuốc chủ yếu thải trừ qua nước tiểu dưới dạng đã chuyển hóa.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "• Sau khi tiêm tĩnh mạch, nửa đời ban đầu (8 - 10 phút) biểu thị sự phân bố từ ngăn trung tâm sang các mô ngoại biên; nửa đời thải trừ cuối (100 - 120 phút) biểu thị sự chuyển hóa thuốc ở gan. Vào máu, thuốc liên kết cùng Protein huyết tương khoảng 70%. Các chất chuyển hóa của lidocain gồm glycin xylidid (GX) và mono - ethyl GX vẫn còn có tác dụng chẹn kênh Na+ (chống loạn nhịp tim) nhưng yếu hơn lidocain. Hiệu lực của lidocain phụ thuộc vào sự duy trì nồng độ điều trị trong huyết tương ở ngăn trung tâm. Thuốc chủ yếu thải trừ qua nước tiểu dưới dạng đã chuyển hóa.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "b7bb2a47-4a9d-828d-9502-81eca8a6ce52",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "67cb2a47-4a9d-82a8-81c5-012c4c1ab15a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "b7bb2a47-4a9d-828d-9502-81eca8a6ce52"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gây tê tại chỗ niêm mạc trước khi khám nghiệm, nội soi, đặt thiết bị kỹ thuật, hoặc tiến hành các thủ thuật khác và để làm giảm triệu chứng đau trong nhiều bệnh. Gây tê từng lớp và các kỹ thuật gây tê phong bế thần kinh bao gồm gây tê thần kinh ngoại vi, gây tê hạch giao cảm, gây tê ngoài màng cứng, gây tê khoang cùng, và gây tê tủy sống.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gây tê tại chỗ niêm mạc trước khi khám nghiệm, nội soi, đặt thiết bị kỹ thuật, hoặc tiến hành các thủ thuật khác và để làm giảm triệu chứng đau trong nhiều bệnh. Gây tê từng lớp và các kỹ thuật gây tê phong bế thần kinh bao gồm gây tê thần kinh ngoại vi, gây tê hạch giao cảm, gây tê ngoài màng cứng, gây tê khoang cùng, và gây tê tủy sống.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "0b0b2a47-4a9d-8217-be3f-01f7e7980e71",
+          "parent": {
+            "type": "block_id",
+            "block_id": "b7bb2a47-4a9d-828d-9502-81eca8a6ce52"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêm để điều trị cấp tính các loạn nhịp thất sau nhồi máu cơ tim hoặc trong khi tiến hành các thao tác kỹ thuật về tim như phẫu thuật tim hoặc thông tim. Lidocain là thuốc chọn lọc để điều trị ngoại tâm thu thất trong nhồi máu cơ tim, điều trị nhịp nhanh thất và rung tâm thất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêm để điều trị cấp tính các loạn nhịp thất sau nhồi máu cơ tim hoặc trong khi tiến hành các thao tác kỹ thuật về tim như phẫu thuật tim hoặc thông tim. Lidocain là thuốc chọn lọc để điều trị ngoại tâm thu thất trong nhồi máu cơ tim, điều trị nhịp nhanh thất và rung tâm thất.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e32b2a47-4a9d-8238-98a5-81b19b401cf0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "a35b2a47-4a9d-82a3-a486-81cbd8f127b9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e32b2a47-4a9d-8238-98a5-81b19b401cf0"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá mẫn với thuốc tê nhóm amid.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá mẫn với thuốc tê nhóm amid.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "7bbb2a47-4a9d-837b-93ef-819baa51dc5c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e32b2a47-4a9d-8238-98a5-81b19b401cf0"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người bệnh có hội chứng Adams - Stokes hoặc có rối loạn xoang - nhĩ nặng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người bệnh có hội chứng Adams - Stokes hoặc có rối loạn xoang - nhĩ nặng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "82fb2a47-4a9d-8261-96be-01cb3f54be38",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e32b2a47-4a9d-8238-98a5-81b19b401cf0"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Blốc nhĩ - thất ở tất cả các mức độ, suy cơ tim nặng, hoặc blốc trong thất (khi không có thiết bị tạo nhịp).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Blốc nhĩ - thất ở tất cả các mức độ, suy cơ tim nặng, hoặc blốc trong thất (khi không có thiết bị tạo nhịp).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "97bb2a47-4a9d-8218-9c6a-0106d7726ee8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e32b2a47-4a9d-8238-98a5-81b19b401cf0"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chuyển hóa porphyrin",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chuyển hóa porphyrin",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "fabb2a47-4a9d-82fa-8148-81442764e835",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THẬN TRỌNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THẬN TRỌNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "4e6b2a47-4a9d-83bb-a2c5-814bf5f31546",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fabb2a47-4a9d-82fa-8148-81442764e835"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng hết sức thận trọng cho người có bệnh gan, suy tim, thiếu oxygen máu nặng, suy hô hấp nặng, giảm thể tích máu hoặc sốc, blốc tim không hoàn toàn hoặc nhịp tim chậm, và rung nhĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng hết sức thận trọng cho người có bệnh gan, suy tim, thiếu oxygen máu nặng, suy hô hấp nặng, giảm thể tích máu hoặc sốc, blốc tim không hoàn toàn hoặc nhịp tim chậm, và rung nhĩ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "8bab2a47-4a9d-83c0-aa0e-016a4dce7e2f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fabb2a47-4a9d-82fa-8148-81442764e835"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng thận trọng ở người ốm nặng hoặc suy nhược, vì dễ bị ngộ độc toàn thân với lidocain.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng thận trọng ở người ốm nặng hoặc suy nhược, vì dễ bị ngộ độc toàn thân với lidocain.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "ae5b2a47-4a9d-82c4-8c38-81b1dadcd5b7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fabb2a47-4a9d-82fa-8148-81442764e835"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không được tiêm thuốc tê vào những mô bị viêm hoặc nhiễm khuẩn và không cho vào niệu đạo bị chấn thương vì trong điều kiện như vậy, thuốc sẽ được hấp thu nhanh và gây phản ứng toàn thân thay vì phản ứng tại chỗ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không được tiêm thuốc tê vào những mô bị viêm hoặc nhiễm khuẩn và không cho vào niệu đạo bị chấn thương vì trong điều kiện như vậy, thuốc sẽ được hấp thu nhanh và gây phản ứng toàn thân thay vì phản ứng tại chỗ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "464b2a47-4a9d-8393-9f84-81c8591f44c0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THỜI KỲ MANG THAI VÀ THỜI KỲ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THỜI KỲ MANG THAI VÀ THỜI KỲ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "8dcb2a47-4a9d-83b3-8991-0111d8d0b463",
+          "parent": {
+            "type": "block_id",
+            "block_id": "464b2a47-4a9d-8393-9f84-81c8591f44c0"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lidocain được phân bố trong sữa mẹ với lượng rất nhỏ, nên không có nguy cơ gây tác dụng có hại cho trẻ nhỏ bú mẹ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lidocain được phân bố trong sữa mẹ với lượng rất nhỏ, nên không có nguy cơ gây tác dụng có hại cho trẻ nhỏ bú mẹ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN (ADR)",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN (ADR)",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "693b2a47-4a9d-82ec-a288-0145d7b33424",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cùng với tác dụng phong bế dẫn truyền ở sợi trục thần kinh tại hệ thần kinh ngoại vi, thuốc tê ảnh hưởng đến chức năng của tất cả những cơ quan mà sự dẫn truyền xung động tới. Do đó thuốc có tác dụng quan trọng trên hệ thần kinh trung ương, các hạch tự động, khớp thần kinh - cơ, và tất cả các dạng cơ. Mức độ nguy hiểm của ADR tỷ lệ với nồng độ của thuốc tê trong tuần hoàn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cùng với tác dụng phong bế dẫn truyền ở sợi trục thần kinh tại hệ thần kinh ngoại vi, thuốc tê ảnh hưởng đến chức năng của tất cả những cơ quan mà sự dẫn truyền xung động tới. Do đó thuốc có tác dụng quan trọng trên hệ thần kinh trung ương, các hạch tự động, khớp thần kinh - cơ, và tất cả các dạng cơ. Mức độ nguy hiểm của ADR tỷ lệ với nồng độ của thuốc tê trong tuần hoàn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "01db2a47-4a9d-82cc-b9a3-81ac41318fce",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp, ADR > 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp, ADR > 1/100",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "788b2a47-4a9d-82bd-b8fb-01991fd899cd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tim mạch: Hạ huyết áp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tim mạch: Hạ huyết áp.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "04bb2a47-4a9d-8348-88f3-019a02d38242",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh trung ương: Nhức đầu khi thay đổi tư thế.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh trung ương: Nhức đầu khi thay đổi tư thế.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "115b2a47-4a9d-82c0-89f3-81eb5fbfdc38",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khác: Rét run.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khác: Rét run.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "15fb2a47-4a9d-8305-9b70-01d18554c3d2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp, 1/1000 < ADR < 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp, 1/1000 < ADR < 1/100",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "4b3b2a47-4a9d-8203-aa47-812b4b6d29f9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tim mạch: Blốc tim, loạn nhịp, trụy tim mạch, ngừng tim.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tim mạch: Blốc tim, loạn nhịp, trụy tim mạch, ngừng tim.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "123b2a47-4a9d-8375-95f9-017e24a509fe",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hô hấp: Khó thở, suy giảm hoặc ngừng hô hấp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hô hấp: Khó thở, suy giảm hoặc ngừng hô hấp.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "a2cb2a47-4a9d-8251-b238-01f12e5d4231",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh trung ương: Ngủ lịm, hôn mê, kích động, nói líu nhíu, cơn co giật, lo âu, sảng khoái, ảo giác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh trung ương: Ngủ lịm, hôn mê, kích động, nói líu nhíu, cơn co giật, lo âu, sảng khoái, ảo giác.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "569b2a47-4a9d-83d3-9691-81061a53cfde",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Da: Ngứa, ban, phù da, tê quanh môi và đầu lưỡi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Da: Ngứa, ban, phù da, tê quanh môi và đầu lưỡi.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "876b2a47-4a9d-83d0-bc46-8185eafc46a5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu hóa: Buồn nôn, nôn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu hóa: Buồn nôn, nôn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "45ab2a47-4a9d-82ff-92fd-818791c3264a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thần kinh - cơ và xương: Dị cảm.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thần kinh - cơ và xương: Dị cảm.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "0aeb2a47-4a9d-838b-93f6-01e5056325b7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mắt: Nhìn mờ, song thị.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mắt: Nhìn mờ, song thị.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "05bb2a47-4a9d-8287-8309-81338a27261e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea1b2a47-4a9d-83bd-9c24-010d83115b6b"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hướng dẫn cách xử trí ADR",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hướng dẫn cách xử trí ADR",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "b15b2a47-4a9d-82c6-8777-0116ca9cf81a",
+              "parent": {
+                "type": "block_id",
+                "block_id": "05bb2a47-4a9d-8287-8309-81338a27261e"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Đối với phản ứng toàn thân do hấp thu quá mức: Duy trì thông khí, cho 100% oxygen, và thực hiện hô hấp hỗ trợ hoặc chỉ huy, khi cần. Ở một số người bệnh, có thể cần phải đặt ống nội khí quản.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Đối với phản ứng toàn thân do hấp thu quá mức: Duy trì thông khí, cho 100% oxygen, và thực hiện hô hấp hỗ trợ hoặc chỉ huy, khi cần. Ở một số người bệnh, có thể cần phải đặt ống nội khí quản.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "600b2a47-4a9d-836d-91e6-81a2dafe31f3",
+              "parent": {
+                "type": "block_id",
+                "block_id": "05bb2a47-4a9d-8287-8309-81338a27261e"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Đối với suy tuần hoàn: Dùng một thuốc co mạch và truyền dịch tĩnh mạch.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Đối với suy tuần hoàn: Dùng một thuốc co mạch và truyền dịch tĩnh mạch.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "1ddb2a47-4a9d-83f6-9412-010a16ed39bb",
+              "parent": {
+                "type": "block_id",
+                "block_id": "05bb2a47-4a9d-8287-8309-81338a27261e"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Đối với chứng methemoglobin huyết: Cho xanh methylen (1 - 2 mg/kg thể trọng tiêm tĩnh mạch).",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Đối với chứng methemoglobin huyết: Cho xanh methylen (1 - 2 mg/kg thể trọng tiêm tĩnh mạch).",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "f90b2a47-4a9d-83f4-bf20-81e0da7ed47e",
+              "parent": {
+                "type": "block_id",
+                "block_id": "05bb2a47-4a9d-8287-8309-81338a27261e"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Đối với co giật: Cho một thuốc chống co giật benzodiazepin; cần nhớ là benzodiazepin tiêm tĩnh mạch có thể gây ức chế hô hấp và tuần hoàn, đặc biệt khi tiêm nhanh.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Đối với co giật: Cho một thuốc chống co giật benzodiazepin; cần nhớ là benzodiazepin tiêm tĩnh mạch có thể gây ức chế hô hấp và tuần hoàn, đặc biệt khi tiêm nhanh.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU LƯỢNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU LƯỢNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "40fb2a47-4a9d-8227-b102-0160ab10bd05",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gây tê: Liều của lidocain hydroclorid là 4,5 mg/kg. Khi có pha thêm adrenalin liều có thể lên đến 7 mg/kg.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gây tê: Liều của lidocain hydroclorid là 4,5 mg/kg. Khi có pha thêm adrenalin liều có thể lên đến 7 mg/kg.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "179b2a47-4a9d-83b5-88ee-8166cfd6b732",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gây tê từng lớp: Tiêm trực tiếp vào mô",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gây tê từng lớp: Tiêm trực tiếp vào mô",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "e14b2a47-4a9d-8339-86d0-81d603901827",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gây tê phong bế vùng: Tiêm dưới da",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gây tê phong bế vùng: Tiêm dưới da",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "6f8b2a47-4a9d-835d-ada4-019e8a72a7c2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gây tê phong bế thần kinh: Tiêm dung dịch lidocain vào hoặc gần dây thần kinh hoặc đám rối thần kinh ngoại vi có tác dụng gây tê rộng hơn so với những kỹ thuật nêu trên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gây tê phong bế thần kinh: Tiêm dung dịch lidocain vào hoặc gần dây thần kinh hoặc đám rối thần kinh ngoại vi có tác dụng gây tê rộng hơn so với những kỹ thuật nêu trên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "03bb2a47-4a9d-8269-8387-012543097deb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d2db2a47-4a9d-82b8-aeea-01855f5eee07"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "* Điều trị cấp tính loạn nhịp thất: Để tránh sự mất tác dụng có liên quan với phân bố, dùng chế độ liều nạp 3 - 4 mg/kg trong 20 - 30 phút, ví dụ, dùng liều ban đầu 100 mg, tiếp theo cho liều 50 mg, cứ 8 phút một lần cho 3 lần; sau đó, có thể duy trì nồng độ ổn định trong huyết tương bằng tiêm truyền 1 - 4 mg/phút, để thay thế thuốc bị loại trừ do chuyển hóa ở gan. Thời gian đạt nồng độ lidocain ở trạng thái ổn định là 8 - 10 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "* Điều trị cấp tính loạn nhịp thất: Để tránh sự mất tác dụng có liên quan với phân bố, dùng chế độ liều nạp 3 - 4 mg/kg trong 20 - 30 phút, ví dụ, dùng liều ban đầu 100 mg, tiếp theo cho liều 50 mg, cứ 8 phút một lần cho 3 lần; sau đó, có thể duy trì nồng độ ổn định trong huyết tương bằng tiêm truyền 1 - 4 mg/phút, để thay thế thuốc bị loại trừ do chuyển hóa ở gan. Thời gian đạt nồng độ lidocain ở trạng thái ổn định là 8 - 10 giờ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "037b2a47-4a9d-8394-b1e7-013d8337633b",
+              "parent": {
+                "type": "block_id",
+                "block_id": "03bb2a47-4a9d-8269-8387-012543097deb"
+              },
+              "created_time": "2026-11-16T08:06:00.000Z",
+              "last_edited_time": "2026-11-16T08:06:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Ghi chú:",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": true,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Ghi chú:",
+                    "href": null
+                  },
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": " Trong suy tim và bệnh gan, phải giảm tổng liều nạp ban đầu và tốc độ tiêm truyền để duy trì, cũng như khi tiêm truyền kéo dài. Cần thường xuyên đo nồng độ lidocain huyết tương và điều chỉnh liều để bảo đảm nồng độ huyết tương vẫn ở trong phạm vi điều trị (1,5 - 5 microgam/ml) để giảm thiểu độc tính của thuốc. Một số người bệnh có nhồi máu cơ tim cấp có thể cần nồng độ lidocain huyết tương cao hơn bình thường để duy trì hiệu lực chống loạn nhịp.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": " Trong suy tim và bệnh gan, phải giảm tổng liều nạp ban đầu và tốc độ tiêm truyền để duy trì, cũng như khi tiêm truyền kéo dài. Cần thường xuyên đo nồng độ lidocain huyết tương và điều chỉnh liều để bảo đảm nồng độ huyết tương vẫn ở trong phạm vi điều trị (1,5 - 5 microgam/ml) để giảm thiểu độc tính của thuốc. Một số người bệnh có nhồi máu cơ tim cấp có thể cần nồng độ lidocain huyết tương cao hơn bình thường để duy trì hiệu lực chống loạn nhịp.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "651b2a47-4a9d-8215-b0ff-810064779112",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "8b6b2a47-4a9d-8323-a842-81f3c7ac9cf9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "651b2a47-4a9d-8215-b0ff-810064779112"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Adrenalin: phối hợp với lidocain làm giảm tốc độ hấp thu và độc tính, do đó kéo dài thời gian tác dụng của lidocain.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Adrenalin: phối hợp với lidocain làm giảm tốc độ hấp thu và độc tính, do đó kéo dài thời gian tác dụng của lidocain.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "512b2a47-4a9d-83d4-961e-811935e51101",
+          "parent": {
+            "type": "block_id",
+            "block_id": "651b2a47-4a9d-8215-b0ff-810064779112"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc chẹn beta: Dùng đồng thời với lidocain có thể làm chậm chuyển hóa lidocain do giảm lưu lượng máu ở gan, dẫn đến tăng nguy cơ ngộ độc lidocain",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc chẹn beta: Dùng đồng thời với lidocain có thể làm chậm chuyển hóa lidocain do giảm lưu lượng máu ở gan, dẫn đến tăng nguy cơ ngộ độc lidocain",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "7a2b2a47-4a9d-8217-be0b-81e1a3d5eb0b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "651b2a47-4a9d-8215-b0ff-810064779112"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cimetidin có thể ức chế chuyển hóa lidocain ở gan, dẫn đến tăng nguy cơ ngộ độc lidocain.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cimetidin có thể ức chế chuyển hóa lidocain ở gan, dẫn đến tăng nguy cơ ngộ độc lidocain.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "8e8b2a47-4a9d-831d-966a-0151c987affb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "651b2a47-4a9d-8215-b0ff-810064779112"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sucinylcholin: Dùng đồng thời với lidocain có thể làm tăng tác dụng của sucinylcholin",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sucinylcholin: Dùng đồng thời với lidocain có thể làm tăng tác dụng của sucinylcholin",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "99fb2a47-4a9d-824c-a63e-81b7472b80d8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "210b2a47-4a9d-8312-85eb-013cc008ca38",
+          "parent": {
+            "type": "block_id",
+            "block_id": "99fb2a47-4a9d-824c-a63e-81b7472b80d8"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lidocain dùng toàn thân hoặc tiêm để gây tê cục bộ: sẽ gây nguy cơ độc hại (do tác dụng cộng hợp trên tim); và nguy cơ quá liều (khi dùng lidocain toàn thân hoặc thuốc tiêm gây tê cục bộ), nếu đồng thời bôi, đắp lidocain trên niêm mạc với lượng lớn, dùng nhiều lần, dùng ở vùng miệng và họng, hoặc nuốt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lidocain dùng toàn thân hoặc tiêm để gây tê cục bộ: sẽ gây nguy cơ độc hại (do tác dụng cộng hợp trên tim); và nguy cơ quá liều (khi dùng lidocain toàn thân hoặc thuốc tiêm gây tê cục bộ), nếu đồng thời bôi, đắp lidocain trên niêm mạc với lượng lớn, dùng nhiều lần, dùng ở vùng miệng và họng, hoặc nuốt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "68ab2a47-4a9d-835e-b77b-014b877053c8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "99fb2a47-4a9d-824c-a63e-81b7472b80d8"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lidocain có chỉ số điều trị hẹp, có thể xảy ra ngộ độc nặng với liều hơi cao hơn liều điều trị, đặc biệt khi dùng với những thuốc chống loạn nhịp khác. Những triệu chứng quá liều gồm: an thần, lú lẫn, hôn mê, cơn co giật, ngừng hô hấp và độc hại tim (ngừng xoang, blốc nhĩ - thất, suy tim, và giảm huyết áp); các khoảng QRS và Q - T thường bình thường mặc dù có thể kéo dài khi bị quá liều trầm trọng. Những tác dụng khác gồm chóng mặt, dị cảm, run, mất điều hòa, và rối loạn tiêu hóa.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lidocain có chỉ số điều trị hẹp, có thể xảy ra ngộ độc nặng với liều hơi cao hơn liều điều trị, đặc biệt khi dùng với những thuốc chống loạn nhịp khác. Những triệu chứng quá liều gồm: an thần, lú lẫn, hôn mê, cơn co giật, ngừng hô hấp và độc hại tim (ngừng xoang, blốc nhĩ - thất, suy tim, và giảm huyết áp); các khoảng QRS và Q - T thường bình thường mặc dù có thể kéo dài khi bị quá liều trầm trọng. Những tác dụng khác gồm chóng mặt, dị cảm, run, mất điều hòa, và rối loạn tiêu hóa.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "688b2a47-4a9d-83a9-a04e-81c836d13bfb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "99fb2a47-4a9d-824c-a63e-81b7472b80d8"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị chỉ là hỗ trợ bằng những biện pháp thông thường (truyền dịch, đặt ở tư thế thích hợp, thuốc tăng huyết áp, thuốc chống loạn nhịp, thuốc chống co giật); natri bicarbonat có thể phục hồi QRS bị kéo dài, loạn nhịp chậm và giảm huyết áp. Thẩm phân máu làm tăng thải trừ lidocain",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị chỉ là hỗ trợ bằng những biện pháp thông thường (truyền dịch, đặt ở tư thế thích hợp, thuốc tăng huyết áp, thuốc chống loạn nhịp, thuốc chống co giật); natri bicarbonat có thể phục hồi QRS bị kéo dài, loạn nhịp chậm và giảm huyết áp. Thẩm phân máu làm tăng thải trừ lidocain",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "98cb2a47-4a9d-82d4-869f-01f761fa67eb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HẠN DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HẠN DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "a11b2a47-4a9d-821e-8797-01275f5aad19",
+          "parent": {
+            "type": "block_id",
+            "block_id": "98cb2a47-4a9d-82d4-869f-01f761fa67eb"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "36 tháng kể từ ngày sản xuất",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "36 tháng kể từ ngày sản xuất",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "BẢO QUẢN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "BẢO QUẢN",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "                 ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "                 ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "   ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "   ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "             ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "             ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "a02b2a47-4a9d-82c4-9cbe-019318493e5d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để nơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để nơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "d03b2a47-4a9d-82f7-be83-014630989c28",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu chuẩn chất lượng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu chuẩn chất lượng:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " DĐVN V",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " DĐVN V",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "26db2a47-4a9d-835c-ac4a-016ab25c2a1c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trình bày:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trình bày:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Ống 2 ml. Hộp 20 ống, hộp 50 ống, hộp 100 ống kèm hướng dẫn sử dụng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Ống 2 ml. Hộp 20 ống, hộp 50 ống, hộp 100 ống kèm hướng dẫn sử dụng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "bb7b2a47-4a9d-82fc-8fb4-015e00cc0b77",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chú ý:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chú ý:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3f9b2a47-4a9d-82e5-80d3-81efb2ee3e63",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này chỉ dùng theo đơn của bác sỹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này chỉ dùng theo đơn của bác sỹ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "2ddb2a47-4a9d-825c-bda0-010b8ba7e44d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "d51b2a47-4a9d-8341-8e31-01659645c675",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ em. Nếu cần thêm thông tin xin hỏi ý kiến Bác sỹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ em. Nếu cần thêm thông tin xin hỏi ý kiến Bác sỹ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "550b2a47-4a9d-83fe-9886-814fc29d8a5d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC VẬT TƯ Y TẾ HẢI DƯƠNG",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC VẬT TƯ Y TẾ HẢI DƯƠNG",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "67cb2a47-4a9d-831f-ae53-8126b27c85e8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "102 Chi Lăng, P. Nguyễn Trãi, TP Hải Dương, Tỉnh Hải Dương",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "102 Chi Lăng, P. Nguyễn Trãi, TP Hải Dương, Tỉnh Hải Dương",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "c1eb2a47-4a9d-826f-9f39-01a22cbe45b3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a92b2a47-4a9d-83ec-a537-01ca48f07b42"
+          },
+          "created_time": "2026-11-16T08:06:00.000Z",
+          "last_edited_time": "2026-11-16T08:06:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "ĐT: 0220.3853848 * Fax: 0220.3853848",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "ĐT: 0220.3853848 * Fax: 0220.3853848",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "6fcb2a47-4a9d-83e8-8995-81b5717d0bfb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "c00b2a47-4a9d-83dc-a300-017a2fac9af7"
+      },
+      "created_time": "2026-11-16T08:06:00.000Z",
+      "last_edited_time": "2026-11-16T08:06:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-08T17:45:51.858Z"
+}
