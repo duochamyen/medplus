@@ -1,4 +1,5 @@
 const { Client } = require('@notionhq/client');
+const { createHash } = require('node:crypto');
 const fs = require('fs');
 const path = require('path');
 
@@ -10,6 +11,8 @@ const notion = new Client({
 
 const DATABASE_ID = process.env.NOTION_DATABASE_ID?.trim();
 const OUTPUT_DIR = './hdsd-data';
+const INDEX_FILE = path.join(OUTPUT_DIR, 'index.json');
+const PAGE_FILE_NAME = /^[0-9a-f]{32}\.json$/;
 
 // Validate DATABASE_ID
 if (!DATABASE_ID) throw new Error('Missing NOTION_DATABASE_ID');
@@ -94,6 +97,7 @@ async function queryAllPages(dataSourceId) {
     }
     pages.push(...res.results);
     cursor = res.has_more ? res.next_cursor : null;
+    if (res.has_more && !cursor) throw new Error('Notion chưa trả đủ danh sách tờ HDSD.');
     if (cursor) await sleep(500);
   } while (cursor);
   return pages;
@@ -135,58 +139,110 @@ function getTitle(page) {
   return prop?.title?.[0]?.plain_text || page.id.replace(/-/g, '');
 }
 
+function normalizeId(id) {
+  return String(id || '').replace(/-/g, '').toLowerCase();
+}
+
+function readExistingIndex() {
+  if (!fs.existsSync(INDEX_FILE)) return new Map();
+  try {
+    const rows = JSON.parse(fs.readFileSync(INDEX_FILE, 'utf-8'));
+    return new Map(rows.map(row => [normalizeId(row.id), row]));
+  } catch {
+    console.warn('Không đọc được mục lục cũ. Mục lục sẽ được dựng lại từ dữ liệu.');
+    return new Map();
+  }
+}
+
+function readLocalSnapshot(filePath, pageId) {
+  if (!fs.existsSync(filePath)) return null;
+  try {
+    const content = fs.readFileSync(filePath);
+    const data = JSON.parse(content.toString('utf-8'));
+    if (normalizeId(data?.page?.id) !== pageId || !Array.isArray(data.blocks)) return null;
+    return { content, lastEditedTime: data.page.last_edited_time };
+  } catch {
+    return null;
+  }
+}
+
+function writeJson(filePath, data) {
+  const content = JSON.stringify(data, null, 2) + '\n';
+  if (fs.existsSync(filePath) && fs.readFileSync(filePath, 'utf-8') === content) return;
+  const temporary = `${filePath}.${process.pid}.tmp`;
+  try {
+    fs.writeFileSync(temporary, content);
+    fs.renameSync(temporary, filePath);
+  } finally {
+    fs.rmSync(temporary, { force: true });
+  }
+}
+
 async function main() {
-  console.log('🔄 Bắt đầu Full Sync Notion HDSD...');
+  console.log('🔄 Đồng bộ HDSD theo lần chỉnh sửa trên Notion...');
   console.log(`   DATABASE_ID: ${DATABASE_ID.slice(0, 8)}... (${DATABASE_ID.length} ký tự)`);
 
-  // Bước 1: Lấy data_source_id
+  const oldIndex = readExistingIndex();
+  const localFiles = fs.readdirSync(OUTPUT_DIR).filter(file => PAGE_FILE_NAME.test(file));
   const dataSourceId = await getDataSourceId(DATABASE_ID);
+  const sourceId = normalizeId(dataSourceId || DATABASE_ID);
 
-  // Bước 2: Lấy tất cả trang
-  const pages = await queryAllPages(dataSourceId);
+  const pages = (await queryAllPages(dataSourceId)).filter(page => page.object === 'page');
   console.log(`📄 Notion hiện có ${pages.length} tờ`);
 
-  const notionIds = new Set(pages.map(p => p.id.replace(/-/g, '')));
-  const indexMap = new Map();
-  let success = 0, skipped = 0, failed = 0, deleted = 0;
-
-  // Dọn dẹp: Xóa file local nếu không còn trên Notion
-  if (fs.existsSync(OUTPUT_DIR)) {
-    const localFiles = fs.readdirSync(OUTPUT_DIR).filter(f => f.endsWith('.json') && f !== 'index.json');
-    for (const file of localFiles) {
-      const fileId = file.replace('.json', '');
-      if (!notionIds.has(fileId)) {
-        console.log(`🗑️ Đang xóa file cũ (đã xóa trên Notion): ${file}`);
-        fs.unlinkSync(path.join(OUTPUT_DIR, file));
-        deleted++;
-      }
-    }
+  if (pages.some(page => !/^[0-9a-f]{32}$/.test(normalizeId(page.id)) ||
+      !Number.isFinite(Date.parse(page.last_edited_time)))) {
+    throw new Error('Danh sách Notion có Page ID hoặc mốc chỉnh sửa không hợp lệ.');
+  }
+  const notionIds = new Set(pages.map(page => normalizeId(page.id)));
+  if (!pages.length && localFiles.length) {
+    throw new Error('Notion trả về danh sách rỗng. Kiểm tra nguồn dữ liệu và quyền đọc.');
+  }
+  const transferredIds = localFiles.map(file => file.slice(0, -5)).filter(id => {
+    const entry = oldIndex.get(id);
+    return entry?.transfer || entry?.reused_local;
+  });
+  if (transferredIds.length && !transferredIds.some(id => notionIds.has(id))) {
+    throw new Error('Nguồn Notion không có Page ID nào khớp bộ Hàm Yên. Kiểm tra NOTION_DATABASE_ID và quyền đọc.');
   }
 
-  // Cập nhật hoặc thêm mới trang
+  const indexMap = new Map();
+  let success = 0, reused = 0, skipped = 0, failed = 0, deleted = 0;
+
   for (let i = 0; i < pages.length; i++) {
     const page = pages[i];
-    const pageId = page.id.replace(/-/g, '');
+    const pageId = normalizeId(page.id);
     const lastEditedTime = page.last_edited_time;
+    const indexEntry = { id: pageId, title: getTitle(page), last_edited_time: lastEditedTime };
     const filePath = path.join(OUTPUT_DIR, `${pageId}.json`);
+    const snapshot = readLocalSnapshot(filePath, pageId);
+    const previous = oldIndex.get(pageId);
+    const adopted = previous?.reused_local;
+    const incoming = previous?.transfer;
 
-    let needUpdate = true;
-    if (fs.existsSync(filePath)) {
-      try {
-        const localData = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-        if (localData.page && localData.page.last_edited_time === lastEditedTime) {
-          needUpdate = false;
-        }
-      } catch (e) {
-        needUpdate = true;
-      }
-    }
-
-    if (!needUpdate) {
-      process.stdout.write(` [${i + 1}/${pages.length}] ${pageId}... ⏩ Giữ nguyên\n`);
-      indexMap.set(pageId, { id: pageId, title: getTitle(page), last_edited_time: lastEditedTime });
+    if (snapshot && lastEditedTime && snapshot.lastEditedTime === lastEditedTime) {
+      indexMap.set(pageId, indexEntry);
       skipped++;
       continue;
+    }
+
+    if (snapshot && (adopted || incoming)) {
+      const sha256 = createHash('sha256').update(snapshot.content).digest('hex');
+      if (adopted?.data_source_id === sourceId && adopted.sha256 === sha256 &&
+          previous.last_edited_time === lastEditedTime) {
+        indexMap.set(pageId, { ...indexEntry, reused_local: adopted });
+        skipped++;
+        continue;
+      }
+
+      // Dùng đúng bản chuyển giao khi mốc sửa trên Notion nằm trước hoặc bằng mốc chuẩn bị tệp.
+      // Lưu mốc Notion trong mục lục để giữ nội dung HDSD và tham chiếu ảnh.
+      if (!adopted && incoming?.sha256 === sha256 &&
+          Date.parse(lastEditedTime) <= Date.parse(incoming.prepared_at)) {
+        indexMap.set(pageId, { ...indexEntry, reused_local: { data_source_id: sourceId, sha256 } });
+        reused++;
+        continue;
+      }
     }
 
     try {
@@ -194,8 +250,8 @@ async function main() {
       const blocks = await withRetry(() => fetchDeep(page.id), 3, 1500);
       const synced_at = new Date().toISOString();
 
-      fs.writeFileSync(filePath, JSON.stringify({ page, blocks, synced_at }, null, 2), 'utf-8');
-      indexMap.set(pageId, { id: pageId, title: getTitle(page), last_edited_time: lastEditedTime });
+      writeJson(filePath, { page, blocks, synced_at });
+      indexMap.set(pageId, indexEntry);
       console.log('✅');
       success++;
 
@@ -203,25 +259,35 @@ async function main() {
     } catch (err) {
       const detail = [err?.status, err?.code, err?.message].filter(Boolean).join(' | ');
       console.log(`❌ Lỗi: ${detail}`);
+      if (snapshot) {
+        indexMap.set(pageId, previous || { ...indexEntry, last_edited_time: snapshot.lastEditedTime });
+      }
       failed++;
     }
   }
 
-  // Lưu index.json
+  if (failed > 0 && success === 0 && skipped === 0 && reused === 0) {
+    throw new Error(`Toàn bộ ${failed} trang đều thất bại.`);
+  }
+
+  for (const file of localFiles) {
+    if (notionIds.has(file.slice(0, -5))) continue;
+    console.log(`🗑️ Đang xóa file cũ (đã xóa trên Notion): ${file}`);
+    fs.unlinkSync(path.join(OUTPUT_DIR, file));
+    deleted++;
+  }
+
   const finalIndex = Array.from(indexMap.values()).sort((a, b) =>
-    (b.last_edited_time || '').localeCompare(a.last_edited_time || '')
+    (b.last_edited_time || '').localeCompare(a.last_edited_time || '') || a.id.localeCompare(b.id)
   );
-  fs.writeFileSync(path.join(OUTPUT_DIR, 'index.json'), JSON.stringify(finalIndex, null, 2), 'utf-8');
+  writeJson(INDEX_FILE, finalIndex);
 
   console.log(`\n✨ HOÀN THÀNH TỔNG KẾT:`);
   console.log(`- Cập nhật/Mới: ${success}`);
+  console.log(`- Dùng dữ liệu chuyển giao: ${reused}`);
   console.log(`- Không thay đổi: ${skipped}`);
   console.log(`- Đã xóa: ${deleted}`);
   console.log(`- Thất bại: ${failed}`);
-
-  if (failed > 0 && success === 0 && skipped === 0) {
-    throw new Error(`Toàn bộ ${failed} trang đều thất bại.`);
-  }
 }
 
 main().catch(err => {
