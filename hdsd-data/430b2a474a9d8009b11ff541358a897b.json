@@ -3,7 +3,7 @@
     "object": "page",
     "id": "430b2a47-4a9d-8009-b11f-f541358a897b",
     "created_time": "2026-12-08T13:45:00.000Z",
-    "last_edited_time": "2026-12-08T14:05:00.000Z",
+    "last_edited_time": "2026-12-09T04:22:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -62,7 +62,7 @@
       "HDSD": {
         "id": "nNwz",
         "type": "url",
-        "url": "https://drive.google.com/file/d/1soHyPY2eja42qMGIAFuBPAdElLPgMVGQ/view?usp=drive_link"
+        "url": "https://drive.google.com/file/d/1pM9bTtZvNqCorsdnoPSh2bqKOIsY_Szv/view?usp=sharing"
       },
       "Hoạt chất": {
         "id": "njqp",
@@ -71,7 +71,7 @@
           {
             "type": "text",
             "text": {
-              "content": "Natri aescinat",
+              "content": "Famotidin",
               "link": null
             },
             "annotations": {
@@ -82,7 +82,7 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "Natri aescinat",
+            "plain_text": "Famotidin",
             "href": null
           }
         ]
@@ -94,7 +94,7 @@
           {
             "type": "text",
             "text": {
-              "content": "5 mg hoặc 10 mg",
+              "content": "20 hoặc 40mg",
               "link": null
             },
             "annotations": {
@@ -105,7 +105,7 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "5 mg hoặc 10 mg",
+            "plain_text": "20 hoặc 40mg",
             "href": null
           }
         ]
@@ -117,7 +117,7 @@
           {
             "type": "text",
             "text": {
-              "content": "Thuốc tiêm đông khô",
+              "content": "Cốm pha hỗn dịch uống",
               "link": null
             },
             "annotations": {
@@ -128,7 +128,7 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "Thuốc tiêm đông khô",
+            "plain_text": "Cốm pha hỗn dịch uống",
             "href": null
           }
         ]
@@ -140,24 +140,7 @@
           {
             "type": "text",
             "text": {
-              "content": "AENEAS",
-              "link": null
-            },
-            "annotations": {
-              "bold": true,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "AENEAS",
-            "href": null
-          },
-          {
-            "type": "text",
-            "text": {
-              "content": " (1)",
+              "content": "ANTIFACID",
               "link": null
             },
             "annotations": {
@@ -168,14 +151,14 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": " (1)",
+            "plain_text": "ANTIFACID",
             "href": null
           }
         ]
       }
     },
-    "url": "https://app.notion.com/p/AENEAS-1-430b2a474a9d8009b11ff541358a897b",
-    "public_url": "https://coral-monday-f3f.notion.site/AENEAS-1-430b2a474a9d8009b11ff541358a897b",
+    "url": "https://app.notion.com/p/ANTIFACID-430b2a474a9d8009b11ff541358a897b",
+    "public_url": "https://coral-monday-f3f.notion.site/ANTIFACID-430b2a474a9d8009b11ff541358a897b",
     "archived": false
   },
   "blocks": [
@@ -187,7 +170,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:45:00.000Z",
-      "last_edited_time": "2026-12-08T14:05:00.000Z",
+      "last_edited_time": "2026-12-09T03:35:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -203,10 +186,55 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-08T18:45:41.149Z"
+          "expiry_time": "2026-12-09T05:25:31.302Z"
         },
         "_proxy": true,
         "_blockId": "430b2a47-4a9d-8086-afaa-cfe05562aefc"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "431b2a47-4a9d-8008-86de-c5e083c3c6f5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
+      },
+      "created_time": "2026-12-09T04:17:00.000Z",
+      "last_edited_time": "2026-12-09T04:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "℞ THUỐC KÊ ĐƠN",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "℞ THUỐC KÊ ĐƠN",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
       },
       "archived": false
     },
@@ -218,7 +246,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:14:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -240,7 +268,7 @@
             },
             "annotations": {
               "bold": false,
-              "italic": false,
+              "italic": true,
               "strikethrough": false,
               "underline": false,
               "code": false,
@@ -263,7 +291,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:17:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -308,7 +336,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:19:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -329,7 +357,7 @@
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
@@ -374,8 +402,8 @@
               "link": null
             },
             "annotations": {
-              "bold": false,
-              "italic": false,
+              "bold": true,
+              "italic": true,
               "strikethrough": false,
               "underline": false,
               "code": false,
@@ -780,7 +808,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T14:03:00.000Z",
+      "last_edited_time": "2026-12-09T04:19:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -797,18 +825,18 @@
           {
             "type": "text",
             "text": {
-              "content": "DẠNG BÀO CHẾ\n",
+              "content": "DẠNG BÀO CHẾ",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "DẠNG BÀO CHẾ\n",
+            "plain_text": "DẠNG BÀO CHẾ",
             "href": null
           }
         ],
@@ -871,7 +899,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T14:04:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -888,18 +916,18 @@
           {
             "type": "text",
             "text": {
-              "content": "CHỈ ĐỊNH\n",
+              "content": "CHỈ ĐỊNH",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "CHỈ ĐỊNH\n",
+            "plain_text": "CHỈ ĐỊNH",
             "href": null
           }
         ],
@@ -962,52 +990,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "LIỀU DÙNG VÀ CÁCH DÙNG\nLiều dùng",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG\nLiều dùng",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "ec0bf800-9d0b-4f46-b839-8717fd834901",
-      "parent": {
-        "type": "page_id",
-        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
-      },
-      "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -1018,1057 +1001,1171 @@
       },
       "has_children": true,
       "in_trash": false,
-      "type": "table",
-      "table": {
-        "table_width": 3,
-        "has_column_header": true,
-        "has_row_header": false,
-        "merged_cells": []
-      },
-      "archived": false,
-      "_children": [
-        {
-          "object": "block",
-          "id": "f96c28de-a904-4769-87f4-ec7a58773f11",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Chỉ định",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Chỉ định",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Đối tượng",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Đối tượng",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Liều dùng",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Liều dùng",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "68a468ca-26c4-4d92-bbc6-10a59a3fa963",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Loét tá tràng thể hoạt động",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Loét tá tràng thể hoạt động",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Người lớn",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Người lớn",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Điều trị: 40 mg x 1 lần/ngày vào giờ đi ngủ, hoặc 20 mg x 2 lần/ngày. Hầu hết bệnh khỏi trong vòng 4 tuần, một số cần điều trị dài hơn, trong 6 - 8 tuần.<br>Điều trị duy trì sau khi vết loét tá tràng cấp đã liền để giảm tái phát: 20 mg x 1 lần/ngày vào giờ đi ngủ.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Điều trị: 40 mg x 1 lần/ngày vào giờ đi ngủ, hoặc 20 mg x 2 lần/ngày. Hầu hết bệnh khỏi trong vòng 4 tuần, một số cần điều trị dài hơn, trong 6 - 8 tuần.<br>Điều trị duy trì sau khi vết loét tá tràng cấp đã liền để giảm tái phát: 20 mg x 1 lần/ngày vào giờ đi ngủ.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "3e2a0b13-acd1-4006-af27-2d4c1bde003d",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Loét tá tràng thể hoạt động",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Loét tá tràng thể hoạt động",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ em 1 - 16 tuổi",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ em 1 - 16 tuổi",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "2e4d0daf-eeea-4734-baf6-6941acee2a4b",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Loét dạ dày lành tính thể hoạt động",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Loét dạ dày lành tính thể hoạt động",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Người lớn",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Người lớn",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "40 mg x 1 lần/ngày vào giờ đi ngủ. Hầu hết người bệnh có thể liền hoàn toàn vết loét trong vòng 8 tuần.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "40 mg x 1 lần/ngày vào giờ đi ngủ. Hầu hết người bệnh có thể liền hoàn toàn vết loét trong vòng 8 tuần.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "3840a6c0-4bd4-4a10-bb82-a4e32ea84576",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Loét dạ dày lành tính thể hoạt động",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Loét dạ dày lành tính thể hoạt động",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ em 1 - 16 tuổi",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ em 1 - 16 tuổi",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "1b583eba-f617-4a59-9411-ed0e098c4d5d",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Điều trị dự phòng loét đường tiêu hóa do sử dụng corticosteroid và NSAIDs",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Điều trị dự phòng loét đường tiêu hóa do sử dụng corticosteroid và NSAIDs",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Người lớn",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Người lớn",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "40 mg x 2 lần/ngày.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "40 mg x 2 lần/ngày.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "f295722e-973e-44b3-852c-a9a4a4985817",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trào ngược dạ dày - thực quản (GERD)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Người lớn",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Người lớn",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Viêm thực quản nhẹ: 20 mg x 2 lần/ngày, cho tới 6 tuần.<br>Viêm thực quản có trợt loét do trào ngược dạ dày - thực quản: 20 mg hoặc 40 mg x 2 lần/ngày, cho tới 12 tuần.<br>Điều trị duy trì để giảm tái phát: 20 mg x 2 lần/ngày.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Viêm thực quản nhẹ: 20 mg x 2 lần/ngày, cho tới 6 tuần.<br>Viêm thực quản có trợt loét do trào ngược dạ dày - thực quản: 20 mg hoặc 40 mg x 2 lần/ngày, cho tới 12 tuần.<br>Điều trị duy trì để giảm tái phát: 20 mg x 2 lần/ngày.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "43b10e2c-a089-4eb9-982b-385313bfcc6f",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trào ngược dạ dày - thực quản (GERD)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ em 1 - 16 tuổi",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ em 1 - 16 tuổi",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Liều khởi đầu 1 mg/kg/ngày, chia làm 2 lần, có thể tăng tới 40 mg x 2 lần/ngày.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Liều khởi đầu 1 mg/kg/ngày, chia làm 2 lần, có thể tăng tới 40 mg x 2 lần/ngày.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "dfab0027-1f8a-42f6-b22d-7f4c5a2435f9",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trào ngược dạ dày - thực quản (GERD)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ từ 3 tháng đến 1 tuổi",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ từ 3 tháng đến 1 tuổi",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "0,5 mg/kg x 2 lần/ngày, cho tới 4 tuần.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "0,5 mg/kg x 2 lần/ngày, cho tới 4 tuần.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "8c0e5b2b-a6b5-4222-b22d-9ad699f15707",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trào ngược dạ dày - thực quản (GERD)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ \\< 3 tháng",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ \\< 3 tháng",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "0,5 mg/kg x 1 lần/ngày, cho tới 4 tuần.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "0,5 mg/kg x 1 lần/ngày, cho tới 4 tuần.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "978e3f34-27c7-43ea-902b-378c5d8a8f34",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Các bệnh lý tăng tiết dịch vị (hội chứng Zollinger-Ellison, đa u tuyến nội tiết)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Các bệnh lý tăng tiết dịch vị (hội chứng Zollinger-Ellison, đa u tuyến nội tiết)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Người lớn",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Người lớn",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Liều khởi đầu: 20 mg/lần, cách 6 giờ. Tuy nhiên, ở một số người bệnh, liều khởi đầu có thể cần cao hơn. Phải điều chỉnh liều theo từng người bệnh và thời gian điều trị kéo dài theo yêu cầu lâm sàng. Thông thường, khoảng liều uống mỗi lần từ 20 - 160 mg, cách mỗi 6 giờ. Liều tối đa có thể tăng tới 800 mg/ngày, chia làm nhiều lần, đã được dùng ở một số bệnh nhân nếu gặp bệnh nặng.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Liều khởi đầu: 20 mg/lần, cách 6 giờ. Tuy nhiên, ở một số người bệnh, liều khởi đầu có thể cần cao hơn. Phải điều chỉnh liều theo từng người bệnh và thời gian điều trị kéo dài theo yêu cầu lâm sàng. Thông thường, khoảng liều uống mỗi lần từ 20 - 160 mg, cách mỗi 6 giờ. Liều tối đa có thể tăng tới 800 mg/ngày, chia làm nhiều lần, đã được dùng ở một số bệnh nhân nếu gặp bệnh nặng.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        },
-        {
-          "object": "block",
-          "id": "1bec6a1e-36e6-4e54-be9b-bf58b5865b22",
-          "parent": {
-            "type": "block_id",
-            "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
-          },
-          "created_time": "2026-12-08T13:59:00.000Z",
-          "last_edited_time": "2026-12-08T13:59:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "table_row",
-          "table_row": {
-            "cells": [
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Tự điều trị (không cần đơn thuốc)",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": true,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Tự điều trị (không cần đơn thuốc)",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Trẻ em từ 12 tuổi trở lên",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Trẻ em từ 12 tuổi trở lên",
-                  "href": null
-                }
-              ],
-              [
-                {
-                  "type": "text",
-                  "text": {
-                    "content": "Để làm giảm các triệu chứng ợ nóng, ợ chua, khó tiêu do tăng acid dạ dày xảy ra không thường xuyên, hoặc phòng các triệu chứng như vậy do thức ăn hoặc đồ uống ở trẻ em từ 12 tuổi trở lên, mỗi lần uống 10 - 20 mg, ngày 1 hoặc 2 lần. Khi dùng với mục đích phòng ngừa, uống trước khi ăn 10 phút đến 1 giờ. Không tự điều trị quá 2 tuần.",
-                    "link": null
-                  },
-                  "annotations": {
-                    "bold": false,
-                    "italic": false,
-                    "strikethrough": false,
-                    "underline": false,
-                    "code": false,
-                    "color": "default"
-                  },
-                  "plain_text": "Để làm giảm các triệu chứng ợ nóng, ợ chua, khó tiêu do tăng acid dạ dày xảy ra không thường xuyên, hoặc phòng các triệu chứng như vậy do thức ăn hoặc đồ uống ở trẻ em từ 12 tuổi trở lên, mỗi lần uống 10 - 20 mg, ngày 1 hoặc 2 lần. Khi dùng với mục đích phòng ngừa, uống trước khi ăn 10 phút đến 1 giờ. Không tự điều trị quá 2 tuần.",
-                  "href": null
-                }
-              ]
-            ]
-          },
-          "archived": false
-        }
-      ]
-    },
-    {
-      "object": "block",
-      "id": "29c8745d-0c12-421c-b5ff-d5ced957c906",
-      "parent": {
-        "type": "page_id",
-        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
-      },
-      "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "Điều chỉnh liều ở người suy thận nặng:\nVới người suy thận mức độ trung bình (ClCr < 50 ml/phút) hoặc suy thận mức độ\nnặng (ClCr < 10 ml/phút), liều famotidine có thể giảm xuống còn một nửa so với\nliều thông thường hoặc khoảng cách dùng thuốc phải kéo dài tới 36 - 48 giờ tùy\ntheo đáp ứng lâm sàng của người bệnh.\nCách dùng: Hòa thuốc với một lượng nước vừa đủ (khoảng 5 - 10 ml nước), khuấy\nđều trong 5 - 10 giây và uống ngay.",
+              "content": "LIỀU DÙNG VÀ CÁCH DÙNG",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "Điều chỉnh liều ở người suy thận nặng:\nVới người suy thận mức độ trung bình (ClCr < 50 ml/phút) hoặc suy thận mức độ\nnặng (ClCr < 10 ml/phút), liều famotidine có thể giảm xuống còn một nửa so với\nliều thông thường hoặc khoảng cách dùng thuốc phải kéo dài tới 36 - 48 giờ tùy\ntheo đáp ứng lâm sàng của người bệnh.\nCách dùng: Hòa thuốc với một lượng nước vừa đủ (khoảng 5 - 10 ml nước), khuấy\nđều trong 5 - 10 giây và uống ngay.",
+            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "ec0bf800-9d0b-4f46-b839-8717fd834901",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e9d52be4-d987-4608-a569-b4a55493502e"
+          },
+          "created_time": "2026-12-08T13:59:00.000Z",
+          "last_edited_time": "2026-12-09T04:02:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "table",
+          "table": {
+            "table_width": 3,
+            "has_column_header": true,
+            "has_row_header": false,
+            "merged_cells": []
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "f96c28de-a904-4769-87f4-ec7a58773f11",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Chỉ định",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Chỉ định",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Đối tượng",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Đối tượng",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Liều dùng",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Liều dùng",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "68a468ca-26c4-4d92-bbc6-10a59a3fa963",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Loét tá tràng thể hoạt động",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Loét tá tràng thể hoạt động",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Người lớn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Người lớn",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Điều trị: 40 mg x 1 lần/ngày vào giờ đi ngủ, hoặc 20 mg x 2 lần/ngày. Hầu hết bệnh khỏi trong vòng 4 tuần, một số cần điều trị dài hơn, trong 6 - 8 tuần.<br>Điều trị duy trì sau khi vết loét tá tràng cấp đã liền để giảm tái phát: 20 mg x 1 lần/ngày vào giờ đi ngủ.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Điều trị: 40 mg x 1 lần/ngày vào giờ đi ngủ, hoặc 20 mg x 2 lần/ngày. Hầu hết bệnh khỏi trong vòng 4 tuần, một số cần điều trị dài hơn, trong 6 - 8 tuần.<br>Điều trị duy trì sau khi vết loét tá tràng cấp đã liền để giảm tái phát: 20 mg x 1 lần/ngày vào giờ đi ngủ.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "3e2a0b13-acd1-4006-af27-2d4c1bde003d",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Loét tá tràng thể hoạt động",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Loét tá tràng thể hoạt động",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ em 1 - 16 tuổi",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ em 1 - 16 tuổi",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "2e4d0daf-eeea-4734-baf6-6941acee2a4b",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Loét dạ dày lành tính thể hoạt động",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Loét dạ dày lành tính thể hoạt động",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Người lớn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Người lớn",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "40 mg x 1 lần/ngày vào giờ đi ngủ. Hầu hết người bệnh có thể liền hoàn toàn vết loét trong vòng 8 tuần.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "40 mg x 1 lần/ngày vào giờ đi ngủ. Hầu hết người bệnh có thể liền hoàn toàn vết loét trong vòng 8 tuần.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "3840a6c0-4bd4-4a10-bb82-a4e32ea84576",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Loét dạ dày lành tính thể hoạt động",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Loét dạ dày lành tính thể hoạt động",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ em 1 - 16 tuổi",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ em 1 - 16 tuổi",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "0,5 mg/kg/ngày uống một lần vào giờ đi ngủ hoặc chia làm 2 lần trong ngày, tổng liều tối đa hàng ngày là 40 mg.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "1b583eba-f617-4a59-9411-ed0e098c4d5d",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Điều trị dự phòng loét đường tiêu hóa do sử dụng corticosteroid và NSAIDs",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Điều trị dự phòng loét đường tiêu hóa do sử dụng corticosteroid và NSAIDs",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Người lớn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Người lớn",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "40 mg x 2 lần/ngày.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "40 mg x 2 lần/ngày.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "f295722e-973e-44b3-852c-a9a4a4985817",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trào ngược dạ dày - thực quản (GERD)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Người lớn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Người lớn",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Viêm thực quản nhẹ: 20 mg x 2 lần/ngày, cho tới 6 tuần.<br>Viêm thực quản có trợt loét do trào ngược dạ dày - thực quản: 20 mg hoặc 40 mg x 2 lần/ngày, cho tới 12 tuần.<br>Điều trị duy trì để giảm tái phát: 20 mg x 2 lần/ngày.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Viêm thực quản nhẹ: 20 mg x 2 lần/ngày, cho tới 6 tuần.<br>Viêm thực quản có trợt loét do trào ngược dạ dày - thực quản: 20 mg hoặc 40 mg x 2 lần/ngày, cho tới 12 tuần.<br>Điều trị duy trì để giảm tái phát: 20 mg x 2 lần/ngày.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "43b10e2c-a089-4eb9-982b-385313bfcc6f",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trào ngược dạ dày - thực quản (GERD)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ em 1 - 16 tuổi",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ em 1 - 16 tuổi",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Liều khởi đầu 1 mg/kg/ngày, chia làm 2 lần, có thể tăng tới 40 mg x 2 lần/ngày.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Liều khởi đầu 1 mg/kg/ngày, chia làm 2 lần, có thể tăng tới 40 mg x 2 lần/ngày.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "dfab0027-1f8a-42f6-b22d-7f4c5a2435f9",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trào ngược dạ dày - thực quản (GERD)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ từ 3 tháng đến 1 tuổi",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ từ 3 tháng đến 1 tuổi",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "0,5 mg/kg x 2 lần/ngày, cho tới 4 tuần.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "0,5 mg/kg x 2 lần/ngày, cho tới 4 tuần.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "8c0e5b2b-a6b5-4222-b22d-9ad699f15707",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trào ngược dạ dày - thực quản (GERD)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trào ngược dạ dày - thực quản (GERD)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ \\< 3 tháng",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ \\< 3 tháng",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "0,5 mg/kg x 1 lần/ngày, cho tới 4 tuần.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "0,5 mg/kg x 1 lần/ngày, cho tới 4 tuần.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "978e3f34-27c7-43ea-902b-378c5d8a8f34",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Các bệnh lý tăng tiết dịch vị (hội chứng Zollinger-Ellison, đa u tuyến nội tiết)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Các bệnh lý tăng tiết dịch vị (hội chứng Zollinger-Ellison, đa u tuyến nội tiết)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Người lớn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Người lớn",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Liều khởi đầu: 20 mg/lần, cách 6 giờ. Tuy nhiên, ở một số người bệnh, liều khởi đầu có thể cần cao hơn. Phải điều chỉnh liều theo từng người bệnh và thời gian điều trị kéo dài theo yêu cầu lâm sàng. Thông thường, khoảng liều uống mỗi lần từ 20 - 160 mg, cách mỗi 6 giờ. Liều tối đa có thể tăng tới 800 mg/ngày, chia làm nhiều lần, đã được dùng ở một số bệnh nhân nếu gặp bệnh nặng.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Liều khởi đầu: 20 mg/lần, cách 6 giờ. Tuy nhiên, ở một số người bệnh, liều khởi đầu có thể cần cao hơn. Phải điều chỉnh liều theo từng người bệnh và thời gian điều trị kéo dài theo yêu cầu lâm sàng. Thông thường, khoảng liều uống mỗi lần từ 20 - 160 mg, cách mỗi 6 giờ. Liều tối đa có thể tăng tới 800 mg/ngày, chia làm nhiều lần, đã được dùng ở một số bệnh nhân nếu gặp bệnh nặng.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "1bec6a1e-36e6-4e54-be9b-bf58b5865b22",
+              "parent": {
+                "type": "block_id",
+                "block_id": "ec0bf800-9d0b-4f46-b839-8717fd834901"
+              },
+              "created_time": "2026-12-08T13:59:00.000Z",
+              "last_edited_time": "2026-12-08T13:59:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Tự điều trị (không cần đơn thuốc)",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": true,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Tự điều trị (không cần đơn thuốc)",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Trẻ em từ 12 tuổi trở lên",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Trẻ em từ 12 tuổi trở lên",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Để làm giảm các triệu chứng ợ nóng, ợ chua, khó tiêu do tăng acid dạ dày xảy ra không thường xuyên, hoặc phòng các triệu chứng như vậy do thức ăn hoặc đồ uống ở trẻ em từ 12 tuổi trở lên, mỗi lần uống 10 - 20 mg, ngày 1 hoặc 2 lần. Khi dùng với mục đích phòng ngừa, uống trước khi ăn 10 phút đến 1 giờ. Không tự điều trị quá 2 tuần.",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Để làm giảm các triệu chứng ợ nóng, ợ chua, khó tiêu do tăng acid dạ dày xảy ra không thường xuyên, hoặc phòng các triệu chứng như vậy do thức ăn hoặc đồ uống ở trẻ em từ 12 tuổi trở lên, mỗi lần uống 10 - 20 mg, ngày 1 hoặc 2 lần. Khi dùng với mục đích phòng ngừa, uống trước khi ăn 10 phút đến 1 giờ. Không tự điều trị quá 2 tuần.",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "29c8745d-0c12-421c-b5ff-d5ced957c906",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e9d52be4-d987-4608-a569-b4a55493502e"
+          },
+          "created_time": "2026-12-08T13:59:00.000Z",
+          "last_edited_time": "2026-12-09T04:22:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "   ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "   ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều chỉnh liều ở người suy thận nặng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều chỉnh liều ở người suy thận nặng:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\nVới người suy thận mức độ trung bình (ClCr < 50 ml/phút) hoặc suy thận mức độ\nnặng (ClCr < 10 ml/phút), liều famotidine có thể giảm xuống còn một nửa so với\nliều thông thường hoặc khoảng cách dùng thuốc phải kéo dài tới 36 - 48 giờ tùy\ntheo đáp ứng lâm sàng của người bệnh.\n   ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\nVới người suy thận mức độ trung bình (ClCr < 50 ml/phút) hoặc suy thận mức độ\nnặng (ClCr < 10 ml/phút), liều famotidine có thể giảm xuống còn một nửa so với\nliều thông thường hoặc khoảng cách dùng thuốc phải kéo dài tới 36 - 48 giờ tùy\ntheo đáp ứng lâm sàng của người bệnh.\n   ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hòa thuốc với một lượng nước vừa đủ (khoảng 5 - 10 ml nước), khuấy\nđều trong 5 - 10 giây và uống ngay.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hòa thuốc với một lượng nước vừa đủ (khoảng 5 - 10 ml nước), khuấy\nđều trong 5 - 10 giây và uống ngay.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2078,7 +2175,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2087,33 +2184,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "CHỐNG CHỈ ĐỊNH\nMẫn cảm với famotidine hoặc các thuốc đối kháng thụ thể histamine H2 khác.\nDị ứng với bất kỳ thành phần nào của thuốc.",
+              "content": "CHỐNG CHỈ ĐỊNH",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "CHỐNG CHỈ ĐỊNH\nMẫn cảm với famotidine hoặc các thuốc đối kháng thụ thể histamine H2 khác.\nDị ứng với bất kỳ thành phần nào của thuốc.",
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80a9-94e2-f6077713c7f1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a9961fee-c4c6-4035-85e9-6eacc8a863ed"
+          },
+          "created_time": "2026-12-09T04:05:00.000Z",
+          "last_edited_time": "2026-12-09T04:05:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mẫn cảm với famotidine hoặc các thuốc đối kháng thụ thể histamine H2 khác.\nDị ứng với bất kỳ thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mẫn cảm với famotidine hoặc các thuốc đối kháng thụ thể histamine H2 khác.\nDị ứng với bất kỳ thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2123,7 +2266,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2132,33 +2275,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC\nGiảm triệu chứng khi dùng famotidine không có nghĩa là loại trừ được khối u ác\ntính ở dạ dày.\nDùng thận trọng, điều chỉnh liều hoặc khoảng cách giữa các liều dùng ở bệnh nhân\nsuy thận ở mức độ vừa hoặc nặng vì đã gặp các tác dụng không mong muốn trên hệ\nthần kinh trung ương ở các bệnh nhân này.\nĐiều trị bằng thuốc ức chế bài tiết acid dạ dày có thể làm tăng nguy cơ viêm\nphổi mắc phải tại cộng đồng.\nKhi tự điều trị (không có đơn thuốc) các triệu chứng ợ nóng, ợ chua, khó tiêu do\ntăng acid dạ dày, nếu thấy nuốt khó, nôn ra máu, phân đen hoặc có máu, hoặc các\ntriệu chứng vẫn còn dai dẳng sau 2 tuần dùng thuốc, phải ngừng dùng thuốc và đến\ncơ sở y tế nơi gần nhất. Không tự điều trị cho trẻ em dưới 12 tuổi.\nCảnh báo tá dược: Trong 1 gói thuốc có chứa 1.295 mg đường trắng. Do đó, cần cân\nnhắc khi sử dụng thuốc đối với bệnh nhân bị đái tháo đường.",
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC\nGiảm triệu chứng khi dùng famotidine không có nghĩa là loại trừ được khối u ác\ntính ở dạ dày.\nDùng thận trọng, điều chỉnh liều hoặc khoảng cách giữa các liều dùng ở bệnh nhân\nsuy thận ở mức độ vừa hoặc nặng vì đã gặp các tác dụng không mong muốn trên hệ\nthần kinh trung ương ở các bệnh nhân này.\nĐiều trị bằng thuốc ức chế bài tiết acid dạ dày có thể làm tăng nguy cơ viêm\nphổi mắc phải tại cộng đồng.\nKhi tự điều trị (không có đơn thuốc) các triệu chứng ợ nóng, ợ chua, khó tiêu do\ntăng acid dạ dày, nếu thấy nuốt khó, nôn ra máu, phân đen hoặc có máu, hoặc các\ntriệu chứng vẫn còn dai dẳng sau 2 tuần dùng thuốc, phải ngừng dùng thuốc và đến\ncơ sở y tế nơi gần nhất. Không tự điều trị cho trẻ em dưới 12 tuổi.\nCảnh báo tá dược: Trong 1 gói thuốc có chứa 1.295 mg đường trắng. Do đó, cần cân\nnhắc khi sử dụng thuốc đối với bệnh nhân bị đái tháo đường.",
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-801c-a7a2-c7495ecf303f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "84689a5d-6f46-4649-96df-0d247880fd72"
+          },
+          "created_time": "2026-12-09T04:07:00.000Z",
+          "last_edited_time": "2026-12-09T04:07:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Giảm triệu chứng khi dùng famotidine không có nghĩa là loại trừ được khối u ác\ntính ở dạ dày.\nDùng thận trọng, điều chỉnh liều hoặc khoảng cách giữa các liều dùng ở bệnh nhân\nsuy thận ở mức độ vừa hoặc nặng vì đã gặp các tác dụng không mong muốn trên hệ\nthần kinh trung ương ở các bệnh nhân này.\nĐiều trị bằng thuốc ức chế bài tiết acid dạ dày có thể làm tăng nguy cơ viêm\nphổi mắc phải tại cộng đồng.\nKhi tự điều trị (không có đơn thuốc) các triệu chứng ợ nóng, ợ chua, khó tiêu do\ntăng acid dạ dày, nếu thấy nuốt khó, nôn ra máu, phân đen hoặc có máu, hoặc các\ntriệu chứng vẫn còn dai dẳng sau 2 tuần dùng thuốc, phải ngừng dùng thuốc và đến\ncơ sở y tế nơi gần nhất. Không tự điều trị cho trẻ em dưới 12 tuổi.\nCảnh báo tá dược: Trong 1 gói thuốc có chứa 1.295 mg đường trắng. Do đó, cần cân\nnhắc khi sử dụng thuốc đối với bệnh nhân bị đái tháo đường.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Giảm triệu chứng khi dùng famotidine không có nghĩa là loại trừ được khối u ác\ntính ở dạ dày.\nDùng thận trọng, điều chỉnh liều hoặc khoảng cách giữa các liều dùng ở bệnh nhân\nsuy thận ở mức độ vừa hoặc nặng vì đã gặp các tác dụng không mong muốn trên hệ\nthần kinh trung ương ở các bệnh nhân này.\nĐiều trị bằng thuốc ức chế bài tiết acid dạ dày có thể làm tăng nguy cơ viêm\nphổi mắc phải tại cộng đồng.\nKhi tự điều trị (không có đơn thuốc) các triệu chứng ợ nóng, ợ chua, khó tiêu do\ntăng acid dạ dày, nếu thấy nuốt khó, nôn ra máu, phân đen hoặc có máu, hoặc các\ntriệu chứng vẫn còn dai dẳng sau 2 tuần dùng thuốc, phải ngừng dùng thuốc và đến\ncơ sở y tế nơi gần nhất. Không tự điều trị cho trẻ em dưới 12 tuổi.\nCảnh báo tá dược: Trong 1 gói thuốc có chứa 1.295 mg đường trắng. Do đó, cần cân\nnhắc khi sử dụng thuốc đối với bệnh nhân bị đái tháo đường.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2168,7 +2357,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2177,33 +2366,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ\nPhụ nữ có thai: Famotidine có thể qua được nhau thai. Không có các nghiên cứu\nđầy đủ và được kiểm soát tốt khi dùng famotidine trong thời kỳ mang thai. Vì\nvậy, chỉ nên dùng thuốc cho phụ nữ có thai nếu lợi ích vượt trội so với nguy cơ.\nPhụ nữ cho con bú: Famotidine có khả năng bài tiết qua sữa mẹ. Do đó, người mẹ\nnên ngừng cho con bú trong thời kỳ dùng thuốc, hoặc ngừng dùng thuốc, tùy theo\ntầm quan trọng của thuốc đối với người mẹ.",
+              "content": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ\nPhụ nữ có thai: Famotidine có thể qua được nhau thai. Không có các nghiên cứu\nđầy đủ và được kiểm soát tốt khi dùng famotidine trong thời kỳ mang thai. Vì\nvậy, chỉ nên dùng thuốc cho phụ nữ có thai nếu lợi ích vượt trội so với nguy cơ.\nPhụ nữ cho con bú: Famotidine có khả năng bài tiết qua sữa mẹ. Do đó, người mẹ\nnên ngừng cho con bú trong thời kỳ dùng thuốc, hoặc ngừng dùng thuốc, tùy theo\ntầm quan trọng của thuốc đối với người mẹ.",
+            "plain_text": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-808c-8101-ea849da005aa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7cabd45e-e43f-4735-9bdb-85375b999aef"
+          },
+          "created_time": "2026-12-09T04:08:00.000Z",
+          "last_edited_time": "2026-12-09T04:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai: Famotidine có thể qua được nhau thai. Không có các nghiên cứu\nđầy đủ và được kiểm soát tốt khi dùng famotidine trong thời kỳ mang thai. Vì\nvậy, chỉ nên dùng thuốc cho phụ nữ có thai nếu lợi ích vượt trội so với nguy cơ.\nPhụ nữ cho con bú: Famotidine có khả năng bài tiết qua sữa mẹ. Do đó, người mẹ\nnên ngừng cho con bú trong thời kỳ dùng thuốc, hoặc ngừng dùng thuốc, tùy theo\ntầm quan trọng của thuốc đối với người mẹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai: Famotidine có thể qua được nhau thai. Không có các nghiên cứu\nđầy đủ và được kiểm soát tốt khi dùng famotidine trong thời kỳ mang thai. Vì\nvậy, chỉ nên dùng thuốc cho phụ nữ có thai nếu lợi ích vượt trội so với nguy cơ.\nPhụ nữ cho con bú: Famotidine có khả năng bài tiết qua sữa mẹ. Do đó, người mẹ\nnên ngừng cho con bú trong thời kỳ dùng thuốc, hoặc ngừng dùng thuốc, tùy theo\ntầm quan trọng của thuốc đối với người mẹ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2213,7 +2448,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2222,33 +2457,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC\nThuốc có ảnh hưởng trung bình lên khả năng lái xe và vận hành máy móc. Thuốc có\nthể gây một số tác dụng không mong muốn (đau đầu, hoa mắt, chóng mặt) nên cần\nthận trọng khi sử dụng thuốc cho bệnh nhân lái xe hoặc vận hành máy móc.",
+              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC\nThuốc có ảnh hưởng trung bình lên khả năng lái xe và vận hành máy móc. Thuốc có\nthể gây một số tác dụng không mong muốn (đau đầu, hoa mắt, chóng mặt) nên cần\nthận trọng khi sử dụng thuốc cho bệnh nhân lái xe hoặc vận hành máy móc.",
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80a9-a321-c7602563a57a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "41def67f-f0bd-4630-a194-29e6bccc3f3e"
+          },
+          "created_time": "2026-12-09T04:08:00.000Z",
+          "last_edited_time": "2026-12-09T04:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc có ảnh hưởng trung bình lên khả năng lái xe và vận hành máy móc. Thuốc có\nthể gây một số tác dụng không mong muốn (đau đầu, hoa mắt, chóng mặt) nên cần\nthận trọng khi sử dụng thuốc cho bệnh nhân lái xe hoặc vận hành máy móc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc có ảnh hưởng trung bình lên khả năng lái xe và vận hành máy móc. Thuốc có\nthể gây một số tác dụng không mong muốn (đau đầu, hoa mắt, chóng mặt) nên cần\nthận trọng khi sử dụng thuốc cho bệnh nhân lái xe hoặc vận hành máy móc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2258,7 +2539,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2267,33 +2548,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC\nTương tác thuốc: Thức ăn làm tăng nhẹ và thuốc kháng acid làm giảm nhẹ sinh khả\ndụng của famotidine, nhưng các tác dụng này không ảnh hưởng nhiều đến tác dụng\nlâm sàng của thuốc. Famotidine có thể dùng đồng thời với thuốc kháng acid. Tuy\nnhiên, giống như các thuốc đối kháng thụ thể histamine H2 khác, tác dụng của\nfamotidine trên pH dạ dày có thể ảnh hưởng tới hấp thu của một số thuốc khác.\nKhác với cimetidine và ranitidine, famotidine không ức chế chuyển hóa bằng hệ\nenzyme gan cytochrome P450. Do đó, famotidine không có tương tác với các thuốc\nnhư warfarin, theophylline, phenytoin, diazepam và procainamide. Famotidine cũng\nkhông tác động đến chuyển hóa, độ thanh thải và thời gian bán thải của\naminopyrine hay antipyrine.\nFamotidine có thể làm tăng tác dụng và độc tính của saquinavir.\nFamotidine có thể làm giảm tác dụng của các thuốc chống nấm (dẫn xuất azole),\natazanavir, cefpodoxime, cefuroxime, dasatinib, delavirdine, erlotinib,\nfosamprenavir, indinavir, các muối sắt, mesalamine, nelfinavir.\nHạn chế dùng thức ăn và đồ uống chứa nhóm xanthine. Tránh dùng rượu do có thể\ngây kích ứng niêm mạc dạ dày.\nTương kỵ: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn\nthuốc này với các thuốc khác.",
+              "content": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC\nTương tác thuốc: Thức ăn làm tăng nhẹ và thuốc kháng acid làm giảm nhẹ sinh khả\ndụng của famotidine, nhưng các tác dụng này không ảnh hưởng nhiều đến tác dụng\nlâm sàng của thuốc. Famotidine có thể dùng đồng thời với thuốc kháng acid. Tuy\nnhiên, giống như các thuốc đối kháng thụ thể histamine H2 khác, tác dụng của\nfamotidine trên pH dạ dày có thể ảnh hưởng tới hấp thu của một số thuốc khác.\nKhác với cimetidine và ranitidine, famotidine không ức chế chuyển hóa bằng hệ\nenzyme gan cytochrome P450. Do đó, famotidine không có tương tác với các thuốc\nnhư warfarin, theophylline, phenytoin, diazepam và procainamide. Famotidine cũng\nkhông tác động đến chuyển hóa, độ thanh thải và thời gian bán thải của\naminopyrine hay antipyrine.\nFamotidine có thể làm tăng tác dụng và độc tính của saquinavir.\nFamotidine có thể làm giảm tác dụng của các thuốc chống nấm (dẫn xuất azole),\natazanavir, cefpodoxime, cefuroxime, dasatinib, delavirdine, erlotinib,\nfosamprenavir, indinavir, các muối sắt, mesalamine, nelfinavir.\nHạn chế dùng thức ăn và đồ uống chứa nhóm xanthine. Tránh dùng rượu do có thể\ngây kích ứng niêm mạc dạ dày.\nTương kỵ: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn\nthuốc này với các thuốc khác.",
+            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80e9-bb44-de4ea3b66dbb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6341b661-3749-4dca-bb48-c444d5a6397e"
+          },
+          "created_time": "2026-12-09T04:09:00.000Z",
+          "last_edited_time": "2026-12-09T04:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tương tác thuốc: Thức ăn làm tăng nhẹ và thuốc kháng acid làm giảm nhẹ sinh khả\ndụng của famotidine, nhưng các tác dụng này không ảnh hưởng nhiều đến tác dụng\nlâm sàng của thuốc. Famotidine có thể dùng đồng thời với thuốc kháng acid. Tuy\nnhiên, giống như các thuốc đối kháng thụ thể histamine H2 khác, tác dụng của\nfamotidine trên pH dạ dày có thể ảnh hưởng tới hấp thu của một số thuốc khác.\nKhác với cimetidine và ranitidine, famotidine không ức chế chuyển hóa bằng hệ\nenzyme gan cytochrome P450. Do đó, famotidine không có tương tác với các thuốc\nnhư warfarin, theophylline, phenytoin, diazepam và procainamide. Famotidine cũng\nkhông tác động đến chuyển hóa, độ thanh thải và thời gian bán thải của\naminopyrine hay antipyrine.\nFamotidine có thể làm tăng tác dụng và độc tính của saquinavir.\nFamotidine có thể làm giảm tác dụng của các thuốc chống nấm (dẫn xuất azole),\natazanavir, cefpodoxime, cefuroxime, dasatinib, delavirdine, erlotinib,\nfosamprenavir, indinavir, các muối sắt, mesalamine, nelfinavir.\nHạn chế dùng thức ăn và đồ uống chứa nhóm xanthine. Tránh dùng rượu do có thể\ngây kích ứng niêm mạc dạ dày.\nTương kỵ: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn\nthuốc này với các thuốc khác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tương tác thuốc: Thức ăn làm tăng nhẹ và thuốc kháng acid làm giảm nhẹ sinh khả\ndụng của famotidine, nhưng các tác dụng này không ảnh hưởng nhiều đến tác dụng\nlâm sàng của thuốc. Famotidine có thể dùng đồng thời với thuốc kháng acid. Tuy\nnhiên, giống như các thuốc đối kháng thụ thể histamine H2 khác, tác dụng của\nfamotidine trên pH dạ dày có thể ảnh hưởng tới hấp thu của một số thuốc khác.\nKhác với cimetidine và ranitidine, famotidine không ức chế chuyển hóa bằng hệ\nenzyme gan cytochrome P450. Do đó, famotidine không có tương tác với các thuốc\nnhư warfarin, theophylline, phenytoin, diazepam và procainamide. Famotidine cũng\nkhông tác động đến chuyển hóa, độ thanh thải và thời gian bán thải của\naminopyrine hay antipyrine.\nFamotidine có thể làm tăng tác dụng và độc tính của saquinavir.\nFamotidine có thể làm giảm tác dụng của các thuốc chống nấm (dẫn xuất azole),\natazanavir, cefpodoxime, cefuroxime, dasatinib, delavirdine, erlotinib,\nfosamprenavir, indinavir, các muối sắt, mesalamine, nelfinavir.\nHạn chế dùng thức ăn và đồ uống chứa nhóm xanthine. Tránh dùng rượu do có thể\ngây kích ứng niêm mạc dạ dày.\nTương kỵ: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn\nthuốc này với các thuốc khác.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2303,7 +2630,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2312,33 +2639,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "TÁC DỤNG KHÔNG MONG MUỐN CỦA THUỐC (ADR)\nFamotidine thường dung nạp tốt, không ảnh hưởng đến sự chuyển hóa các thuốc\nkhác, rất ít ảnh hưởng đến nồng độ prolactin huyết thanh và không có tác dụng\nkháng androgen. Tuy nhiên, nếu dùng liều cao gấp đôi trong vài tháng có thể gây\ntăng prolactin máu và căng vú. Đặc biệt ở trẻ em dưới 1 tuổi, triệu chứng kích\nđộng và nôn xảy ra với tần suất cao, có thể lên tới 14%.\nTác dụng không mong muốn (ADR) khi dùng đường uống thường tương tự như đường\ntiêm tĩnh mạch.\nThường gặp, 1/100 ≤ ADR < 1/10\nThần kinh trung ương: Nhức đầu, chóng mặt.\nTiêu hóa: Táo bón, ỉa chảy.\nÍt gặp, 1/1.000 ≤ ADR < 1/100\nToàn thân: Sốt, mệt mỏi, suy nhược.\nTim mạch: Loạn nhịp, block nhĩ thất, đánh trống ngực, tăng huyết áp.\nTiêu hóa: Enzyme gan bất thường, buồn nôn, nôn, chán ăn, khó chịu trong bụng, ợ\nnóng, ợ hơi, đầy hơi, khô miệng.\nPhản ứng quá mẫn: Sốc phản vệ, phù mạch, phù mặt, phù mắt, mày đay, phát ban,\nsung huyết kết mạc.\nCơ xương: Đau cơ xương bao gồm chuột rút, đau khớp.\nThần kinh: Co giật toàn thân, rối loạn tâm thần như ảo giác, lú lẫn, kích động,\ntrầm cảm, lo âu, dị cảm, mất ngủ, ngủ gà. Nguy cơ gặp ADR trên thần kinh trung\nương có thể lớn hơn ở bệnh nhân suy thận.\nThận: Tăng nitơ urê máu hoặc nồng độ creatinine huyết thanh.\nGan: Vàng da ứ mật, tăng bilirubin toàn phần trong huyết thanh, thay đổi nồng độ\nprotein và cholesterol huyết thanh.\nHô hấp: Co thắt phế quản, viêm phổi kẽ, viêm phổi mắc phải tại cộng đồng.\nDa: Rụng tóc, trứng cá, ngứa, khô da, đỏ ửng, kích ứng nhẹ.\nGiác quan: Ù tai, rối loạn vị giác.\nHiếm gặp, 1/10.000 ≤ ADR < 1/1.000\nMáu: Giảm bạch cầu hạt, giảm toàn thể huyết cầu, giảm bạch cầu, giảm tiểu cầu.\nDa: Hoại tử biểu bì nhiễm độc, hội chứng Stevens-Johnson.\nNội tiết: Liệt dương, chứng vú to ở đàn ông, suy giảm tình dục.\nThông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử\ndụng thuốc",
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN CỦA THUỐC (ADR)",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN CỦA THUỐC (ADR)\nFamotidine thường dung nạp tốt, không ảnh hưởng đến sự chuyển hóa các thuốc\nkhác, rất ít ảnh hưởng đến nồng độ prolactin huyết thanh và không có tác dụng\nkháng androgen. Tuy nhiên, nếu dùng liều cao gấp đôi trong vài tháng có thể gây\ntăng prolactin máu và căng vú. Đặc biệt ở trẻ em dưới 1 tuổi, triệu chứng kích\nđộng và nôn xảy ra với tần suất cao, có thể lên tới 14%.\nTác dụng không mong muốn (ADR) khi dùng đường uống thường tương tự như đường\ntiêm tĩnh mạch.\nThường gặp, 1/100 ≤ ADR < 1/10\nThần kinh trung ương: Nhức đầu, chóng mặt.\nTiêu hóa: Táo bón, ỉa chảy.\nÍt gặp, 1/1.000 ≤ ADR < 1/100\nToàn thân: Sốt, mệt mỏi, suy nhược.\nTim mạch: Loạn nhịp, block nhĩ thất, đánh trống ngực, tăng huyết áp.\nTiêu hóa: Enzyme gan bất thường, buồn nôn, nôn, chán ăn, khó chịu trong bụng, ợ\nnóng, ợ hơi, đầy hơi, khô miệng.\nPhản ứng quá mẫn: Sốc phản vệ, phù mạch, phù mặt, phù mắt, mày đay, phát ban,\nsung huyết kết mạc.\nCơ xương: Đau cơ xương bao gồm chuột rút, đau khớp.\nThần kinh: Co giật toàn thân, rối loạn tâm thần như ảo giác, lú lẫn, kích động,\ntrầm cảm, lo âu, dị cảm, mất ngủ, ngủ gà. Nguy cơ gặp ADR trên thần kinh trung\nương có thể lớn hơn ở bệnh nhân suy thận.\nThận: Tăng nitơ urê máu hoặc nồng độ creatinine huyết thanh.\nGan: Vàng da ứ mật, tăng bilirubin toàn phần trong huyết thanh, thay đổi nồng độ\nprotein và cholesterol huyết thanh.\nHô hấp: Co thắt phế quản, viêm phổi kẽ, viêm phổi mắc phải tại cộng đồng.\nDa: Rụng tóc, trứng cá, ngứa, khô da, đỏ ửng, kích ứng nhẹ.\nGiác quan: Ù tai, rối loạn vị giác.\nHiếm gặp, 1/10.000 ≤ ADR < 1/1.000\nMáu: Giảm bạch cầu hạt, giảm toàn thể huyết cầu, giảm bạch cầu, giảm tiểu cầu.\nDa: Hoại tử biểu bì nhiễm độc, hội chứng Stevens-Johnson.\nNội tiết: Liệt dương, chứng vú to ở đàn ông, suy giảm tình dục.\nThông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử\ndụng thuốc",
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN CỦA THUỐC (ADR)",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80da-a32f-c94160c65dce",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6b3561bf-e4c3-40e6-b03f-ba54f9852379"
+          },
+          "created_time": "2026-12-09T04:10:00.000Z",
+          "last_edited_time": "2026-12-09T04:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Famotidine thường dung nạp tốt, không ảnh hưởng đến sự chuyển hóa các thuốc\nkhác, rất ít ảnh hưởng đến nồng độ prolactin huyết thanh và không có tác dụng\nkháng androgen. Tuy nhiên, nếu dùng liều cao gấp đôi trong vài tháng có thể gây\ntăng prolactin máu và căng vú. Đặc biệt ở trẻ em dưới 1 tuổi, triệu chứng kích\nđộng và nôn xảy ra với tần suất cao, có thể lên tới 14%.\nTác dụng không mong muốn (ADR) khi dùng đường uống thường tương tự như đường\ntiêm tĩnh mạch.\nThường gặp, 1/100 ≤ ADR < 1/10\nThần kinh trung ương: Nhức đầu, chóng mặt.\nTiêu hóa: Táo bón, ỉa chảy.\nÍt gặp, 1/1.000 ≤ ADR < 1/100\nToàn thân: Sốt, mệt mỏi, suy nhược.\nTim mạch: Loạn nhịp, block nhĩ thất, đánh trống ngực, tăng huyết áp.\nTiêu hóa: Enzyme gan bất thường, buồn nôn, nôn, chán ăn, khó chịu trong bụng, ợ\nnóng, ợ hơi, đầy hơi, khô miệng.\nPhản ứng quá mẫn: Sốc phản vệ, phù mạch, phù mặt, phù mắt, mày đay, phát ban,\nsung huyết kết mạc.\nCơ xương: Đau cơ xương bao gồm chuột rút, đau khớp.\nThần kinh: Co giật toàn thân, rối loạn tâm thần như ảo giác, lú lẫn, kích động,\ntrầm cảm, lo âu, dị cảm, mất ngủ, ngủ gà. Nguy cơ gặp ADR trên thần kinh trung\nương có thể lớn hơn ở bệnh nhân suy thận.\nThận: Tăng nitơ urê máu hoặc nồng độ creatinine huyết thanh.\nGan: Vàng da ứ mật, tăng bilirubin toàn phần trong huyết thanh, thay đổi nồng độ\nprotein và cholesterol huyết thanh.\nHô hấp: Co thắt phế quản, viêm phổi kẽ, viêm phổi mắc phải tại cộng đồng.\nDa: Rụng tóc, trứng cá, ngứa, khô da, đỏ ửng, kích ứng nhẹ.\nGiác quan: Ù tai, rối loạn vị giác.\nHiếm gặp, 1/10.000 ≤ ADR < 1/1.000\nMáu: Giảm bạch cầu hạt, giảm toàn thể huyết cầu, giảm bạch cầu, giảm tiểu cầu.\nDa: Hoại tử biểu bì nhiễm độc, hội chứng Stevens-Johnson.\nNội tiết: Liệt dương, chứng vú to ở đàn ông, suy giảm tình dục.\nThông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử\ndụng thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Famotidine thường dung nạp tốt, không ảnh hưởng đến sự chuyển hóa các thuốc\nkhác, rất ít ảnh hưởng đến nồng độ prolactin huyết thanh và không có tác dụng\nkháng androgen. Tuy nhiên, nếu dùng liều cao gấp đôi trong vài tháng có thể gây\ntăng prolactin máu và căng vú. Đặc biệt ở trẻ em dưới 1 tuổi, triệu chứng kích\nđộng và nôn xảy ra với tần suất cao, có thể lên tới 14%.\nTác dụng không mong muốn (ADR) khi dùng đường uống thường tương tự như đường\ntiêm tĩnh mạch.\nThường gặp, 1/100 ≤ ADR < 1/10\nThần kinh trung ương: Nhức đầu, chóng mặt.\nTiêu hóa: Táo bón, ỉa chảy.\nÍt gặp, 1/1.000 ≤ ADR < 1/100\nToàn thân: Sốt, mệt mỏi, suy nhược.\nTim mạch: Loạn nhịp, block nhĩ thất, đánh trống ngực, tăng huyết áp.\nTiêu hóa: Enzyme gan bất thường, buồn nôn, nôn, chán ăn, khó chịu trong bụng, ợ\nnóng, ợ hơi, đầy hơi, khô miệng.\nPhản ứng quá mẫn: Sốc phản vệ, phù mạch, phù mặt, phù mắt, mày đay, phát ban,\nsung huyết kết mạc.\nCơ xương: Đau cơ xương bao gồm chuột rút, đau khớp.\nThần kinh: Co giật toàn thân, rối loạn tâm thần như ảo giác, lú lẫn, kích động,\ntrầm cảm, lo âu, dị cảm, mất ngủ, ngủ gà. Nguy cơ gặp ADR trên thần kinh trung\nương có thể lớn hơn ở bệnh nhân suy thận.\nThận: Tăng nitơ urê máu hoặc nồng độ creatinine huyết thanh.\nGan: Vàng da ứ mật, tăng bilirubin toàn phần trong huyết thanh, thay đổi nồng độ\nprotein và cholesterol huyết thanh.\nHô hấp: Co thắt phế quản, viêm phổi kẽ, viêm phổi mắc phải tại cộng đồng.\nDa: Rụng tóc, trứng cá, ngứa, khô da, đỏ ửng, kích ứng nhẹ.\nGiác quan: Ù tai, rối loạn vị giác.\nHiếm gặp, 1/10.000 ≤ ADR < 1/1.000\nMáu: Giảm bạch cầu hạt, giảm toàn thể huyết cầu, giảm bạch cầu, giảm tiểu cầu.\nDa: Hoại tử biểu bì nhiễm độc, hội chứng Stevens-Johnson.\nNội tiết: Liệt dương, chứng vú to ở đàn ông, suy giảm tình dục.\nThông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử\ndụng thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2348,7 +2721,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2357,33 +2730,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ\nQuá liều: Chưa có dữ liệu về quá liều cấp của famotidine. Các phản ứng bất lợi\ntrong trường hợp quá liều tương tự như các tác dụng không mong muốn gặp phải\ntrong điều trị lâm sàng bình thường. Ở người bệnh tăng tiết dịch vị bệnh lý đã\nuống tới 800 mg famotidine/ngày chưa thấy xảy ra các biểu hiện ngộ độc nặng.\nCách xử trí: Trong trường hợp quá liều, biện pháp xử trí thông thường là loại\ntrừ thuốc chưa hấp thu khỏi đường tiêu hóa. Bệnh nhân cần được theo dõi, điều\ntrị triệu chứng và điều trị hỗ trợ kịp thời.",
+              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ\nQuá liều: Chưa có dữ liệu về quá liều cấp của famotidine. Các phản ứng bất lợi\ntrong trường hợp quá liều tương tự như các tác dụng không mong muốn gặp phải\ntrong điều trị lâm sàng bình thường. Ở người bệnh tăng tiết dịch vị bệnh lý đã\nuống tới 800 mg famotidine/ngày chưa thấy xảy ra các biểu hiện ngộ độc nặng.\nCách xử trí: Trong trường hợp quá liều, biện pháp xử trí thông thường là loại\ntrừ thuốc chưa hấp thu khỏi đường tiêu hóa. Bệnh nhân cần được theo dõi, điều\ntrị triệu chứng và điều trị hỗ trợ kịp thời.",
+            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-8034-b179-ee0b8da74d24",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cb22dac9-ff5a-42a3-b5fa-fd33c48d9161"
+          },
+          "created_time": "2026-12-09T04:09:00.000Z",
+          "last_edited_time": "2026-12-09T04:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá liều: Chưa có dữ liệu về quá liều cấp của famotidine. Các phản ứng bất lợi\ntrong trường hợp quá liều tương tự như các tác dụng không mong muốn gặp phải\ntrong điều trị lâm sàng bình thường. Ở người bệnh tăng tiết dịch vị bệnh lý đã\nuống tới 800 mg famotidine/ngày chưa thấy xảy ra các biểu hiện ngộ độc nặng.\nCách xử trí: Trong trường hợp quá liều, biện pháp xử trí thông thường là loại\ntrừ thuốc chưa hấp thu khỏi đường tiêu hóa. Bệnh nhân cần được theo dõi, điều\ntrị triệu chứng và điều trị hỗ trợ kịp thời.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá liều: Chưa có dữ liệu về quá liều cấp của famotidine. Các phản ứng bất lợi\ntrong trường hợp quá liều tương tự như các tác dụng không mong muốn gặp phải\ntrong điều trị lâm sàng bình thường. Ở người bệnh tăng tiết dịch vị bệnh lý đã\nuống tới 800 mg famotidine/ngày chưa thấy xảy ra các biểu hiện ngộ độc nặng.\nCách xử trí: Trong trường hợp quá liều, biện pháp xử trí thông thường là loại\ntrừ thuốc chưa hấp thu khỏi đường tiêu hóa. Bệnh nhân cần được theo dõi, điều\ntrị triệu chứng và điều trị hỗ trợ kịp thời.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2393,7 +2812,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2402,78 +2821,141 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "CÁC ĐẶC TÍNH DƯỢC LÝ\nDược lực học\nNhóm dược lý: Đối kháng thụ thể histamine H2.\nMã ATC: A02BA03\nFamotidine ức chế cạnh tranh tác dụng của histamine ở thụ thể H2 tế bào thành dạ\ndày nên làm giảm thể tích bài tiết và giảm nồng độ acid dạ dày cả ở điều kiện cơ\nbản ban đêm và ban ngày, cũng như khi bị kích thích do thức ăn, do histamine\nhoặc pentagastrin. Hoạt tính đối kháng histamine ở thụ thể H2 của famotidine\nphục hồi chậm do thuốc tách chậm khỏi thụ thể. So sánh theo phân tử lượng\nfamotidine có hoạt lực mạnh hơn gấp 20 - 150 lần so với cimetidine và 3 - 20 lần\nso với ranitidine trong ức chế tiết acid dạ dày. Mức độ ức chế bài tiết acid dạ\ndày (đặc biệt là vào ban đêm hoặc khi bị kích thích bởi thức ăn) của famotidine\nliên quan trực tiếp với liều lượng và thời gian dùng thuốc. Tổng thể tích dịch\nacid dạ dày tiết giảm 55 - 65% sau khi uống một liều 20 mg hoặc dùng đường tĩnh\nmạch 10 - 20 mg, nhưng giảm tiết nhiều nhất khi dùng 20 mg theo đường tiêm tĩnh\nmạch. Uống một liều 40 mg vào buổi tối ức chế được tới 95% bài tiết acid dạ dày\nvào ban đêm và 32% vào ban ngày. Bài tiết acid ở dạ dày trong 24 giờ bị ức chế\nkhoảng 70%.\nDo làm giảm thể tích bài tiết acid dạ dày, famotidine gián tiếp gây giảm bài\ntiết pepsin (phụ thuộc liều). Famotidine có thể bảo vệ niêm mạc dạ dày khi bị\nkích thích bởi một số thuốc như aspirin hoặc các thuốc chống viêm không steroid\nkhác.\nNồng độ famotidine từ 128 - 1024 microgam/ml là cần thiết để ức chế sự tăng\ntrưởng của một số chủng Helicobacter pylori.",
+              "content": "CÁC ĐẶC TÍNH DƯỢC LÝ",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "CÁC ĐẶC TÍNH DƯỢC LÝ\nDược lực học\nNhóm dược lý: Đối kháng thụ thể histamine H2.\nMã ATC: A02BA03\nFamotidine ức chế cạnh tranh tác dụng của histamine ở thụ thể H2 tế bào thành dạ\ndày nên làm giảm thể tích bài tiết và giảm nồng độ acid dạ dày cả ở điều kiện cơ\nbản ban đêm và ban ngày, cũng như khi bị kích thích do thức ăn, do histamine\nhoặc pentagastrin. Hoạt tính đối kháng histamine ở thụ thể H2 của famotidine\nphục hồi chậm do thuốc tách chậm khỏi thụ thể. So sánh theo phân tử lượng\nfamotidine có hoạt lực mạnh hơn gấp 20 - 150 lần so với cimetidine và 3 - 20 lần\nso với ranitidine trong ức chế tiết acid dạ dày. Mức độ ức chế bài tiết acid dạ\ndày (đặc biệt là vào ban đêm hoặc khi bị kích thích bởi thức ăn) của famotidine\nliên quan trực tiếp với liều lượng và thời gian dùng thuốc. Tổng thể tích dịch\nacid dạ dày tiết giảm 55 - 65% sau khi uống một liều 20 mg hoặc dùng đường tĩnh\nmạch 10 - 20 mg, nhưng giảm tiết nhiều nhất khi dùng 20 mg theo đường tiêm tĩnh\nmạch. Uống một liều 40 mg vào buổi tối ức chế được tới 95% bài tiết acid dạ dày\nvào ban đêm và 32% vào ban ngày. Bài tiết acid ở dạ dày trong 24 giờ bị ức chế\nkhoảng 70%.\nDo làm giảm thể tích bài tiết acid dạ dày, famotidine gián tiếp gây giảm bài\ntiết pepsin (phụ thuộc liều). Famotidine có thể bảo vệ niêm mạc dạ dày khi bị\nkích thích bởi một số thuốc như aspirin hoặc các thuốc chống viêm không steroid\nkhác.\nNồng độ famotidine từ 128 - 1024 microgam/ml là cần thiết để ức chế sự tăng\ntrưởng của một số chủng Helicobacter pylori.",
+            "plain_text": "CÁC ĐẶC TÍNH DƯỢC LÝ",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "c0f12ad5-2a7c-444d-b1ba-ea372c81a955",
-      "parent": {
-        "type": "page_id",
-        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
-      },
-      "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "Dược động học\nSau khi uống, famotidine không được hấp thu hoàn toàn ở đường tiêu hóa, chuyển\nhóa bước đầu ít, sinh khả dụng khoảng 40 - 50%. Thức ăn có thể làm tăng nhẹ và\ncác thuốc kháng acid có thể làm giảm nhẹ sinh khả dụng của famotidine, nhưng\nkhông quan trọng trong lâm sàng. Sau khi uống, nồng độ tối đa trong huyết tương\nđạt được trong khoảng 1 - 4 giờ. Ức chế bài tiết thấy rõ trong vòng 1 giờ sau\nkhi dùng thuốc đường uống hoặc đường tĩnh mạch.\nSau khi uống một liều 20 mg hoặc 40 mg, thời gian ức chế bài tiết từ 10 đến 12\ngiờ. Khoảng 15 - 20% famotidine liên kết với protein huyết tương. Ở người lớn có\nchức năng thận bình thường, thời gian bán thải là 2,5 - 4,0 giờ. Ở người suy\nthận có độ thanh thải creatinine ≤ 10 ml/phút, thời gian bán thải có thể hơn 20\ngiờ.\nMột phần nhỏ famotidine bị chuyển hóa ở gan thành famotidine S-oxide không còn\ntác dụng. Thải trừ chủ yếu qua thận theo đường lọc qua cầu thận và bài tiết tích\ncực ở ống thận. Khoảng 25 - 30% liều uống hoặc 65 - 80% liều đưa qua đường tĩnh\nmạch được bài tiết dưới dạng không chuyển hóa trong nước tiểu trong vòng 24 giờ.\nFamotidine cũng được tìm thấy trong sữa mẹ.",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "Dược động học\nSau khi uống, famotidine không được hấp thu hoàn toàn ở đường tiêu hóa, chuyển\nhóa bước đầu ít, sinh khả dụng khoảng 40 - 50%. Thức ăn có thể làm tăng nhẹ và\ncác thuốc kháng acid có thể làm giảm nhẹ sinh khả dụng của famotidine, nhưng\nkhông quan trọng trong lâm sàng. Sau khi uống, nồng độ tối đa trong huyết tương\nđạt được trong khoảng 1 - 4 giờ. Ức chế bài tiết thấy rõ trong vòng 1 giờ sau\nkhi dùng thuốc đường uống hoặc đường tĩnh mạch.\nSau khi uống một liều 20 mg hoặc 40 mg, thời gian ức chế bài tiết từ 10 đến 12\ngiờ. Khoảng 15 - 20% famotidine liên kết với protein huyết tương. Ở người lớn có\nchức năng thận bình thường, thời gian bán thải là 2,5 - 4,0 giờ. Ở người suy\nthận có độ thanh thải creatinine ≤ 10 ml/phút, thời gian bán thải có thể hơn 20\ngiờ.\nMột phần nhỏ famotidine bị chuyển hóa ở gan thành famotidine S-oxide không còn\ntác dụng. Thải trừ chủ yếu qua thận theo đường lọc qua cầu thận và bài tiết tích\ncực ở ống thận. Khoảng 25 - 30% liều uống hoặc 65 - 80% liều đưa qua đường tĩnh\nmạch được bài tiết dưới dạng không chuyển hóa trong nước tiểu trong vòng 24 giờ.\nFamotidine cũng được tìm thấy trong sữa mẹ.",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80d4-b643-fdff82f5c16d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e17f0883-c300-4dc9-bade-50fab4a0032e"
+          },
+          "created_time": "2026-12-09T04:10:00.000Z",
+          "last_edited_time": "2026-12-09T04:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dược lực học",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dược lực học",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\nNhóm dược lý: Đối kháng thụ thể histamine H2.\nMã ATC: A02BA03\nFamotidine ức chế cạnh tranh tác dụng của histamine ở thụ thể H2 tế bào thành dạ\ndày nên làm giảm thể tích bài tiết và giảm nồng độ acid dạ dày cả ở điều kiện cơ\nbản ban đêm và ban ngày, cũng như khi bị kích thích do thức ăn, do histamine\nhoặc pentagastrin. Hoạt tính đối kháng histamine ở thụ thể H2 của famotidine\nphục hồi chậm do thuốc tách chậm khỏi thụ thể. So sánh theo phân tử lượng\nfamotidine có hoạt lực mạnh hơn gấp 20 - 150 lần so với cimetidine và 3 - 20 lần\nso với ranitidine trong ức chế tiết acid dạ dày. Mức độ ức chế bài tiết acid dạ\ndày (đặc biệt là vào ban đêm hoặc khi bị kích thích bởi thức ăn) của famotidine\nliên quan trực tiếp với liều lượng và thời gian dùng thuốc. Tổng thể tích dịch\nacid dạ dày tiết giảm 55 - 65% sau khi uống một liều 20 mg hoặc dùng đường tĩnh\nmạch 10 - 20 mg, nhưng giảm tiết nhiều nhất khi dùng 20 mg theo đường tiêm tĩnh\nmạch. Uống một liều 40 mg vào buổi tối ức chế được tới 95% bài tiết acid dạ dày\nvào ban đêm và 32% vào ban ngày. Bài tiết acid ở dạ dày trong 24 giờ bị ức chế\nkhoảng 70%.\nDo làm giảm thể tích bài tiết acid dạ dày, famotidine gián tiếp gây giảm bài\ntiết pepsin (phụ thuộc liều). Famotidine có thể bảo vệ niêm mạc dạ dày khi bị\nkích thích bởi một số thuốc như aspirin hoặc các thuốc chống viêm không steroid\nkhác.\nNồng độ famotidine từ 128 - 1024 microgam/ml là cần thiết để ức chế sự tăng\ntrưởng của một số chủng Helicobacter pylori.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\nNhóm dược lý: Đối kháng thụ thể histamine H2.\nMã ATC: A02BA03\nFamotidine ức chế cạnh tranh tác dụng của histamine ở thụ thể H2 tế bào thành dạ\ndày nên làm giảm thể tích bài tiết và giảm nồng độ acid dạ dày cả ở điều kiện cơ\nbản ban đêm và ban ngày, cũng như khi bị kích thích do thức ăn, do histamine\nhoặc pentagastrin. Hoạt tính đối kháng histamine ở thụ thể H2 của famotidine\nphục hồi chậm do thuốc tách chậm khỏi thụ thể. So sánh theo phân tử lượng\nfamotidine có hoạt lực mạnh hơn gấp 20 - 150 lần so với cimetidine và 3 - 20 lần\nso với ranitidine trong ức chế tiết acid dạ dày. Mức độ ức chế bài tiết acid dạ\ndày (đặc biệt là vào ban đêm hoặc khi bị kích thích bởi thức ăn) của famotidine\nliên quan trực tiếp với liều lượng và thời gian dùng thuốc. Tổng thể tích dịch\nacid dạ dày tiết giảm 55 - 65% sau khi uống một liều 20 mg hoặc dùng đường tĩnh\nmạch 10 - 20 mg, nhưng giảm tiết nhiều nhất khi dùng 20 mg theo đường tiêm tĩnh\nmạch. Uống một liều 40 mg vào buổi tối ức chế được tới 95% bài tiết acid dạ dày\nvào ban đêm và 32% vào ban ngày. Bài tiết acid ở dạ dày trong 24 giờ bị ức chế\nkhoảng 70%.\nDo làm giảm thể tích bài tiết acid dạ dày, famotidine gián tiếp gây giảm bài\ntiết pepsin (phụ thuộc liều). Famotidine có thể bảo vệ niêm mạc dạ dày khi bị\nkích thích bởi một số thuốc như aspirin hoặc các thuốc chống viêm không steroid\nkhác.\nNồng độ famotidine từ 128 - 1024 microgam/ml là cần thiết để ức chế sự tăng\ntrưởng của một số chủng Helicobacter pylori.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80ea-b280-f7fd0d627924",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e17f0883-c300-4dc9-bade-50fab4a0032e"
+          },
+          "created_time": "2026-12-09T04:11:00.000Z",
+          "last_edited_time": "2026-12-09T04:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dược động học\nSau khi uống, famotidine không được hấp thu hoàn toàn ở đường tiêu hóa, chuyển\nhóa bước đầu ít, sinh khả dụng khoảng 40 - 50%. Thức ăn có thể làm tăng nhẹ và\ncác thuốc kháng acid có thể làm giảm nhẹ sinh khả dụng của famotidine, nhưng\nkhông quan trọng trong lâm sàng. Sau khi uống, nồng độ tối đa trong huyết tương\nđạt được trong khoảng 1 - 4 giờ. Ức chế bài tiết thấy rõ trong vòng 1 giờ sau\nkhi dùng thuốc đường uống hoặc đường tĩnh mạch.\nSau khi uống một liều 20 mg hoặc 40 mg, thời gian ức chế bài tiết từ 10 đến 12\ngiờ. Khoảng 15 - 20% famotidine liên kết với protein huyết tương. Ở người lớn có\nchức năng thận bình thường, thời gian bán thải là 2,5 - 4,0 giờ. Ở người suy\nthận có độ thanh thải creatinine ≤ 10 ml/phút, thời gian bán thải có thể hơn 20\ngiờ.\nMột phần nhỏ famotidine bị chuyển hóa ở gan thành famotidine S-oxide không còn\ntác dụng. Thải trừ chủ yếu qua thận theo đường lọc qua cầu thận và bài tiết tích\ncực ở ống thận. Khoảng 25 - 30% liều uống hoặc 65 - 80% liều đưa qua đường tĩnh\nmạch được bài tiết dưới dạng không chuyển hóa trong nước tiểu trong vòng 24 giờ.\nFamotidine cũng được tìm thấy trong sữa mẹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dược động học\nSau khi uống, famotidine không được hấp thu hoàn toàn ở đường tiêu hóa, chuyển\nhóa bước đầu ít, sinh khả dụng khoảng 40 - 50%. Thức ăn có thể làm tăng nhẹ và\ncác thuốc kháng acid có thể làm giảm nhẹ sinh khả dụng của famotidine, nhưng\nkhông quan trọng trong lâm sàng. Sau khi uống, nồng độ tối đa trong huyết tương\nđạt được trong khoảng 1 - 4 giờ. Ức chế bài tiết thấy rõ trong vòng 1 giờ sau\nkhi dùng thuốc đường uống hoặc đường tĩnh mạch.\nSau khi uống một liều 20 mg hoặc 40 mg, thời gian ức chế bài tiết từ 10 đến 12\ngiờ. Khoảng 15 - 20% famotidine liên kết với protein huyết tương. Ở người lớn có\nchức năng thận bình thường, thời gian bán thải là 2,5 - 4,0 giờ. Ở người suy\nthận có độ thanh thải creatinine ≤ 10 ml/phút, thời gian bán thải có thể hơn 20\ngiờ.\nMột phần nhỏ famotidine bị chuyển hóa ở gan thành famotidine S-oxide không còn\ntác dụng. Thải trừ chủ yếu qua thận theo đường lọc qua cầu thận và bài tiết tích\ncực ở ống thận. Khoảng 25 - 30% liều uống hoặc 65 - 80% liều đưa qua đường tĩnh\nmạch được bài tiết dưới dạng không chuyển hóa trong nước tiểu trong vòng 24 giờ.\nFamotidine cũng được tìm thấy trong sữa mẹ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2483,7 +2965,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2492,33 +2974,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "QUY CÁCH ĐÓNG GÓI\nHộp 10 gói, 20 gói, 30 gói, 50 gói.",
+              "content": "QUY CÁCH ĐÓNG GÓI",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "QUY CÁCH ĐÓNG GÓI\nHộp 10 gói, 20 gói, 30 gói, 50 gói.",
+            "plain_text": "QUY CÁCH ĐÓNG GÓI",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-801c-9f7c-d730b0b34ed7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "08d800b7-7afb-46f2-aec7-f741057d7a9f"
+          },
+          "created_time": "2026-12-09T04:12:00.000Z",
+          "last_edited_time": "2026-12-09T04:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 10 gói, 20 gói, 30 gói, 50 gói.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 10 gói, 20 gói, 30 gói, 50 gói.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2528,7 +3056,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2537,33 +3065,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "BẢO QUẢN\nNơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+              "content": "BẢO QUẢN",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "BẢO QUẢN\nNơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+            "plain_text": "BẢO QUẢN",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-80d7-b37a-cdec49df29b5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7464b7d3-6c61-4e2c-83f0-fd46dc44115f"
+          },
+          "created_time": "2026-12-09T04:13:00.000Z",
+          "last_edited_time": "2026-12-09T04:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nơi khô ráo, nhiệt độ không quá 30°C, tránh ánh sáng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2573,7 +3147,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2582,33 +3156,79 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
             "text": {
-              "content": "HẠN DÙNG\n36 tháng kể từ ngày sản xuất.",
+              "content": "HẠN DÙNG",
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
               "code": false,
               "color": "default"
             },
-            "plain_text": "HẠN DÙNG\n36 tháng kể từ ngày sản xuất.",
+            "plain_text": "HẠN DÙNG",
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-8066-9b00-f6db1016705d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "9e3ced6e-d4a6-40be-b6af-68ee9fba6e4d"
+          },
+          "created_time": "2026-12-09T04:13:00.000Z",
+          "last_edited_time": "2026-12-09T04:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "36 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "36 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2618,7 +3238,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2629,8 +3249,8 @@
       },
       "has_children": false,
       "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
+      "type": "toggle",
+      "toggle": {
         "rich_text": [
           {
             "type": "text",
@@ -2639,7 +3259,7 @@
               "link": null
             },
             "annotations": {
-              "bold": false,
+              "bold": true,
               "italic": false,
               "strikethrough": false,
               "underline": false,
@@ -2650,10 +3270,275 @@
             "href": null
           }
         ],
-        "icon": null,
         "color": "default"
       },
       "archived": false
+    },
+    {
+      "object": "block",
+      "id": "431b2a47-4a9d-8077-b19f-cd763f8dae44",
+      "parent": {
+        "type": "page_id",
+        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
+      },
+      "created_time": "2026-12-09T04:20:00.000Z",
+      "last_edited_time": "2026-12-09T04:22:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THÊM",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THÊM",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-8041-a780-e22e5381cec0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "431b2a47-4a9d-8077-b19f-cd763f8dae44"
+          },
+          "created_time": "2026-12-09T04:21:00.000Z",
+          "last_edited_time": "2026-12-09T04:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "AN THIEN PHARMA",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "AN THIEN PHARMA",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\n",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\n",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\n314 Bông Sao, Phường 5, Quận 8, TP. Hồ Chí Minh",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\n314 Bông Sao, Phường 5, Quận 8, TP. Hồ Chí Minh",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-804a-9d05-f36c4642ee41",
+          "parent": {
+            "type": "block_id",
+            "block_id": "431b2a47-4a9d-8077-b19f-cd763f8dae44"
+          },
+          "created_time": "2026-12-09T04:21:00.000Z",
+          "last_edited_time": "2026-12-09T04:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sản xuất tại nhà máy:\n",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sản xuất tại nhà máy:\n",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\nLô C16, Đường Số 9, KCN Hiệp Phước, Huyện Nhà Bè, TP Hồ Chí Minh",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\nLô C16, Đường Số 9, KCN Hiệp Phước, Huyện Nhà Bè, TP Hồ Chí Minh",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "431b2a47-4a9d-8076-b716-e2e4a8a40bcf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "431b2a47-4a9d-8077-b19f-cd763f8dae44"
+          },
+          "created_time": "2026-12-09T04:21:00.000Z",
+          "last_edited_time": "2026-12-09T04:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "204262-01",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "204262-01",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -2663,7 +3548,7 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
+      "last_edited_time": "2026-12-09T04:21:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2676,115 +3561,7 @@
       "in_trash": false,
       "type": "paragraph",
       "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "AN THIEN PHARMA\nCÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN\n314 Bông Sao, Phường 5, Quận 8, TP. Hồ Chí Minh",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "AN THIEN PHARMA\nCÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN\n314 Bông Sao, Phường 5, Quận 8, TP. Hồ Chí Minh",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "0a39104e-f599-45e1-9ad7-5d268b176218",
-      "parent": {
-        "type": "page_id",
-        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
-      },
-      "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "Sản xuất tại nhà máy:\nCÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN\nLô C16, Đường Số 9, KCN Hiệp Phước, Huyện Nhà Bè, TP Hồ Chí Minh",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "Sản xuất tại nhà máy:\nCÔNG TY CỔ PHẦN DƯỢC PHẨM AN THIÊN\nLô C16, Đường Số 9, KCN Hiệp Phước, Huyện Nhà Bè, TP Hồ Chí Minh",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "fbbfe9b3-32ba-4d23-b01d-ac9607cd1e64",
-      "parent": {
-        "type": "page_id",
-        "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
-      },
-      "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T13:59:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "204262-01",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "204262-01",
-            "href": null
-          }
-        ],
+        "rich_text": [],
         "icon": null,
         "color": "default"
       },
@@ -2818,5 +3595,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-08T17:45:43.503Z"
+  "synced_at": "2026-12-09T04:25:39.431Z"
 }
