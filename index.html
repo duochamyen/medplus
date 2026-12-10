@@ -20937,33 +20937,52 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             const NOTIF_CLEARED_AT_KEY = 'medplus_notifications_cleared_at_v1';
             const NOTIF_DELETED_IDS_KEY = 'medplus_notifications_deleted_ids_v1';
             const MAX_NOTIFICATIONS = 50;
+            const NOTIFICATION_RETENTION_MS = 15 * 24 * 60 * 60 * 1000;
             let bellModalScrollY = 0;
 
             function parseNotifTime(value) {
-                if (typeof value === 'number' && isFinite(value)) return value;
-                if (typeof value === 'string') {
-                    const asNumber = Number(value);
-                    if (isFinite(asNumber)) return asNumber;
-                    const asDate = Date.parse(value);
-                    if (isFinite(asDate)) return asDate;
+                if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return NaN;
+                const numeric = Number(value);
+                if (Number.isFinite(numeric)) return numeric <= 0 ? NaN : (numeric < 1e11 ? numeric * 1000 : numeric);
+                if (typeof value !== 'string') return NaN;
+                let stamp = value.trim();
+                if (/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/.test(stamp)) {
+                    stamp = stamp.replace(' ', 'T') + '+07:00';
                 }
-                return Date.now();
+                const parsed = Date.parse(stamp);
+                return parsed > 0 ? parsed : NaN;
+            }
+
+            function notificationTime_(item) {
+                if (!item) return NaN;
+                return parseNotifTime(item.time) || parseNotifTime(item.date) ||
+                    parseNotifTime(item.createdAt) || parseNotifTime(item.timestamp);
             }
 
             function getNotifications() {
+                let list;
                 try {
-                    const value = JSON.parse(localStorage.getItem(NOTIF_KEY) || '[]');
-                    return Array.isArray(value) ? value : [];
+                    list = JSON.parse(localStorage.getItem(NOTIF_KEY) || '[]');
                 } catch (e) {
                     return [];
                 }
+                if (!Array.isArray(list)) return [];
+
+                const cutoff = Date.now() - NOTIFICATION_RETENTION_MS;
+                const current = list.filter(function(item) {
+                    return item && !(notificationTime_(item) <= cutoff);
+                });
+                if (current.length < list.length) {
+                    try { localStorage.setItem(NOTIF_KEY, JSON.stringify(current)); } catch (e) {}
+                }
+                return current;
             }
 
-            // HÀM MỚI: Lọc các thông báo có thời gian <= hiện tại (chưa tới giờ thì giấu đi)
+            // Chỉ hiển thị các thông báo đã tới giờ gửi.
             function getVisibleNotifications() {
                 const now = Date.now();
                 return getNotifications().filter(function(n) {
-                    return n.time <= now; 
+                    return notificationTime_(n) <= now;
                 });
             }
 
@@ -21058,21 +21077,23 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
             function saveNotifications(list) {
                 const seen = new Set();
-                const latestTen = (Array.isArray(list) ? list : [])
+                const cutoff = Date.now() - NOTIFICATION_RETENTION_MS;
+                const recent = (Array.isArray(list) ? list : [])
                     .filter(function(item) {
-                        if (!item || !item.id) return false;
+                        if (!item || !item.id || notificationTime_(item) <= cutoff) return false;
                         const key = String(item.id);
                         if (seen.has(key)) return false;
                         seen.add(key);
                         return true;
                     })
                     .map(function(item) {
-                        return Object.assign({}, item, { time: parseNotifTime(item.time) });
+                        const time = notificationTime_(item);
+                        return Number.isFinite(time) && item.time !== time ? Object.assign({}, item, { time: time }) : item;
                     })
-                    .sort(function(a, b) { return Number(b.time || 0) - Number(a.time || 0); })
+                    .sort(function(a, b) { return (notificationTime_(b) || 0) - (notificationTime_(a) || 0); })
                     .slice(0, MAX_NOTIFICATIONS);
 
-                localStorage.setItem(NOTIF_KEY, JSON.stringify(latestTen));
+                localStorage.setItem(NOTIF_KEY, JSON.stringify(recent));
                 updateNotificationBadge();
             }
 
@@ -21086,8 +21107,9 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             }
 
             function formatTime(ts) {
+                if (!Number.isFinite(ts)) return '';
                 try {
-                    return new Date(parseNotifTime(ts)).toLocaleString('vi-VN', {
+                    return new Date(ts).toLocaleString('vi-VN', {
                         hour: '2-digit',
                         minute: '2-digit',
                         day: '2-digit',
@@ -21146,13 +21168,12 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 payload = payload || {};
                 const now = Date.now();
                 const id = String(payload.id || payload.url || (now + '_' + Math.random().toString(36).slice(2)));
-                const time = parseNotifTime(payload.time || now);
+                const time = notificationTime_(payload) || now;
                 const clearedAt = Number(localStorage.getItem(NOTIF_CLEARED_AT_KEY) || 0);
 
+                if (time <= now - NOTIFICATION_RETENTION_MS) return;
                 if (getDeletedNotificationIds().includes(id)) return;
 
-                // Nếu người dùng đã xóa lịch sử, không nạp lại thông báo cũ từ notifications.json.
-                // Muốn thông báo mới sau khi xóa vẫn hiện, hãy đặt field time/date/createdAt/timestamp mới hơn clearedAt.
                 if (time <= clearedAt) return;
 
                 const list = getNotifications();
@@ -21209,7 +21230,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                     return '<div class="notif-item" onclick="openSavedNotification(decodeURIComponent(\'' + safeId + '\'))">' +
                         '<div class="notif-title">' + escapeHtml(n.title) + '</div>' +
                         '<div class="notif-body">' + escapeHtml(n.body) + '</div>' +
-                        '<div class="notif-time">' + formatTime(n.time) + '</div>' +
+                        '<div class="notif-time">' + formatTime(notificationTime_(n)) + '</div>' +
                         '<div class="notif-actions"><button type="button" class="notif-action-btn danger" onclick="deleteNotification(decodeURIComponent(\'' + safeId + '\'), event)">Xóa tin này</button></div>' +
                     '</div>';
                 }).join('');
@@ -21255,7 +21276,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
                 // TỰ ĐỘNG XÓA CHẤM ĐỎ (Nhưng chỉ xóa cho các tin nhắn đã đến giờ hiển thị)
                 const now = Date.now();
                 const list = getNotifications().map(function(n) {
-                    if (n.time <= now) {
+                    if (notificationTime_(n) <= now) {
                         return Object.assign({}, n, { read: true }); // Tin hiện tại: Đánh dấu đã đọc
                     }
                     return n; // Tin tương lai (ẩn): Giữ nguyên trạng thái chưa đọc
@@ -21291,7 +21312,7 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
 
                 detailModal.dataset.currentId = String(item.id);
                 detailTitle.textContent = item.title || 'Thông báo Khoa Dược - TTB -VTYT';
-                detailTime.textContent = (item.read ? 'Đã đọc' : 'Chưa đọc') + ' • ' + formatTime(item.time);
+                detailTime.textContent = (item.read ? 'Đã đọc' : 'Chưa đọc') + ' • ' + formatTime(notificationTime_(item));
                 detailBody.textContent = item.body || '';
 
                 const targetUrl = getNotificationTargetUrl(item);
@@ -21435,25 +21456,24 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             };
 
             async function syncNotificationsFromServer() {
+                refreshNotificationUi_();
                 try {
                     const res = await fetch('./notifications.json?ts=' + Date.now(), { cache: 'no-store' });
                     if (!res.ok) return;
-                    const items = await res.json();
+                    const root = await res.json();
+                    const items = Array.isArray(root) ? root : root && root.notifications;
                     if (!Array.isArray(items)) return;
 
                     items.forEach(function(item) {
-                        const rawTime = item.time || item.date || item.createdAt || item.timestamp;
-
-                        // Sau khi người dùng đã xóa lịch sử, bỏ qua thông báo không có mốc thời gian rõ ràng
-                        // để tránh tải lại các thông báo cũ không phân biệt được mới/cũ.
-                        if (!rawTime && Number(localStorage.getItem(NOTIF_CLEARED_AT_KEY) || 0) > 0) return;
+                        const time = notificationTime_(item);
+                        if (!Number.isFinite(time)) return;
 
                         window.addMedplusNotification({
                             id: item.id,
                             title: item.title,
                             body: item.body || item.message || '',
-                            url: item.url || item.launchURL || '',
-                            time: rawTime || Date.now(),
+                            url: item.url || item.targetUrl || item.launchURL || '',
+                            time: time,
                             read: false
                         });
                     });
@@ -21649,6 +21669,10 @@ window.bindHDSDDuocThuButtons = bindHDSDDuocThuButtons;
             function refreshNotificationUi_() {
                 syncPushSubscriptionState_();
                 updateNotificationBadge();
+                const detail = document.getElementById('notif-detail-modal');
+                if (detail && detail.dataset.currentId && !getNotificationById(detail.dataset.currentId)) {
+                    window.closeNotificationDetail(null, true);
+                }
                 const box = document.getElementById('bell-modal-box');
                 if (box && box.classList.contains('notif-mode')) renderNotificationList();
             }
