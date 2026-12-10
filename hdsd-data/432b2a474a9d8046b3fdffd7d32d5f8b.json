@@ -1,0 +1,4512 @@
+{
+  "page": {
+    "object": "page",
+    "id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b",
+    "created_time": "2026-12-10T01:19:00.000Z",
+    "last_edited_time": "2026-12-10T01:37:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "A",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "A",
+            "href": null
+          }
+        ]
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/140aecAWtTVC6X0oJ_3v36WRGkr1yVysR/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Atovastatin",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Atovastatin",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "10mg - 20mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "10mg - 20mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén bao phim",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén bao phim",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ATORIS ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ATORIS ",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/ATORIS-432b2a474a9d8046b3fdffd7d32d5f8b",
+    "public_url": "https://coral-monday-f3f.notion.site/ATORIS-432b2a474a9d8046b3fdffd7d32d5f8b",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8012-b608-dd827cabbb1b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:27:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-10T02:37:46.432Z"
+        },
+        "_proxy": true,
+        "_blockId": "432b2a47-4a9d-8012-b608-dd827cabbb1b"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80ad-b421-d5059d4840d7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_3",
+      "heading_3": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx: Thuốc bán theo đơn",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx: Thuốc bán theo đơn",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80ba-a912-fb42f491d681",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "gray_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a6-a706-e06e248cc849",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80ba-a912-fb42f491d681"
+          },
+          "created_time": "2026-12-10T01:24:00.000Z",
+          "last_edited_time": "2026-12-10T01:24:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ hoặc dược sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ hoặc dược sĩ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8044-a9a8-feceb030f90e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ATORIS 10 mg – 20 mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ATORIS 10 mg – 20 mg",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80af-ab2a-cbd30b385d79",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:29:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thành phần:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thành phần:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8059-8657-c60818219306",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80af-ab2a-cbd30b385d79"
+          },
+          "created_time": "2026-12-10T01:29:00.000Z",
+          "last_edited_time": "2026-12-10T01:29:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi viên Atoris 10mg chứa Atorvastatin calci tương đương 10 mg Atorvastatin",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi viên Atoris 10mg chứa Atorvastatin calci tương đương 10 mg Atorvastatin",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8057-86bf-eb1baf27b233",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80af-ab2a-cbd30b385d79"
+          },
+          "created_time": "2026-12-10T01:29:00.000Z",
+          "last_edited_time": "2026-12-10T01:29:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi viên Atoris 20mg chứa Atorvastatin calci tương đương 20 mg Atorvastatin",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi viên Atoris 20mg chứa Atorvastatin calci tương đương 20 mg Atorvastatin",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8031-99ad-d59ae38ae42b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80af-ab2a-cbd30b385d79"
+          },
+          "created_time": "2026-12-10T01:29:00.000Z",
+          "last_edited_time": "2026-12-10T01:29:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " lactose monohydrat, cellulose vi tinh thể, hydroxypropylcellulose, croscarmelose natri, crospovidon, natri laurilsulfat, natri hydroxid, magnesi stearat, opadry II HP trắng 85F28751.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " lactose monohydrat, cellulose vi tinh thể, hydroxypropylcellulose, croscarmelose natri, crospovidon, natri laurilsulfat, natri hydroxid, magnesi stearat, opadry II HP trắng 85F28751.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-801e-819d-fdfcfb45080b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dạng bào chế:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dạng bào chế:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Viên nén bao phim",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Viên nén bao phim",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-804e-998b-f20ca9e09f43",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-801e-819d-fdfcfb45080b"
+          },
+          "created_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80ca-a1c2-d4c831b7437b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quy cách đóng gói:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quy cách đóng gói:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 10 viên x 3 vỉ/hộp",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 10 viên x 3 vỉ/hộp",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8021-955d-e6c9f77569c6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chỉ định:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chỉ định:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8018-9922-f34b393d60d3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8021-955d-e6c9f77569c6"
+          },
+          "created_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - ATORIS được chỉ định trong các trong các trường hợp sau:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - ATORIS được chỉ định trong các trong các trường hợp sau:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80ba-9414-db0fed8e1280",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8021-955d-e6c9f77569c6"
+          },
+          "created_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Hỗ trợ cho chế độ ăn kiêng làm giảm hàm lượng cholesterol toàn phần, LDL, apolipoprotein B, triglycerid & làm tăng HDL ở bệnh nhân tăng cholesterol máu nguyên phát & rối loạn lipid máu hỗn hợp (type IIa & IIb); làm giảm triglycerid máu type IV).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Hỗ trợ cho chế độ ăn kiêng làm giảm hàm lượng cholesterol toàn phần, LDL, apolipoprotein B, triglycerid & làm tăng HDL ở bệnh nhân tăng cholesterol máu nguyên phát & rối loạn lipid máu hỗn hợp (type IIa & IIb); làm giảm triglycerid máu type IV).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8053-aaa1-df43e626cde9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8021-955d-e6c9f77569c6"
+          },
+          "created_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Điều trị rối loạn beta-lipoprotein máu nguyên phát (type III).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Điều trị rối loạn beta-lipoprotein máu nguyên phát (type III).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a2-80e1-d0503edda490",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8021-955d-e6c9f77569c6"
+          },
+          "created_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Điều trị hỗ trợ với các biện pháp làm giảm lipid khác để làm giảm cholesterol toàn phần & LDL ở bệnh nhân tăng cholesterol máu có tính gia đình đồng hợp tử",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Điều trị hỗ trợ với các biện pháp làm giảm lipid khác để làm giảm cholesterol toàn phần & LDL ở bệnh nhân tăng cholesterol máu có tính gia đình đồng hợp tử",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8062-94cf-e20f602207e1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:31:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Liều dùng và cách sử dụng:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Liều dùng và cách sử dụng:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8068-9d89-ffe294c08484",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khuyến cáo bắt đầu điều trị với liều thấp nhất mà thuốc có tác dụng, sau đó nếu cần thiết có thể điều chỉnh liều theo nhu cầu và đáp ứng của từng người bằng cách tăng liều từng đợt cách nhau không dưới 4 tuần và phải theo dõi các phản ứng có hại của thuốc đặc biệt là các phản ứng có hại đối với hệ cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khuyến cáo bắt đầu điều trị với liều thấp nhất mà thuốc có tác dụng, sau đó nếu cần thiết có thể điều chỉnh liều theo nhu cầu và đáp ứng của từng người bằng cách tăng liều từng đợt cách nhau không dưới 4 tuần và phải theo dõi các phản ứng có hại của thuốc đặc biệt là các phản ứng có hại đối với hệ cơ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80ba-98bf-dfe5536ff4e3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cụ thể, dùng 01 lần/ngày với liều lượng như sau:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cụ thể, dùng 01 lần/ngày với liều lượng như sau:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8091-8c5a-da2441efcac2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Người lớn:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Người lớn:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a3-91d6-f0bc42d21d8f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân nên có chế độ ăn kiêng giảm cholesterol trước và trong khi điều trị bằng atorvastatin. Liều khởi đầu là 10 hoặc 20 mg/lần/ngày. Bệnh nhân cần giảm nhiều nồng độ LDL-cholesterol (giảm trên 45%) có thể dùng liều khởi đầu là 40 mg/lần/ngày. Khoảng liều uống trong ngày khoảng 10-80 mg/lần/ngày, atorvastatin có thể dùng bất cứ lúc nào trong ngày, cùng với bữa ăn hoặc sau bữa ăn. Sau khi dùng atorvastatin 2-4 tuần nên kiểm tra lại nồng độ lipid máu để điều chỉnh liều dùng cho phù hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân nên có chế độ ăn kiêng giảm cholesterol trước và trong khi điều trị bằng atorvastatin. Liều khởi đầu là 10 hoặc 20 mg/lần/ngày. Bệnh nhân cần giảm nhiều nồng độ LDL-cholesterol (giảm trên 45%) có thể dùng liều khởi đầu là 40 mg/lần/ngày. Khoảng liều uống trong ngày khoảng 10-80 mg/lần/ngày, atorvastatin có thể dùng bất cứ lúc nào trong ngày, cùng với bữa ăn hoặc sau bữa ăn. Sau khi dùng atorvastatin 2-4 tuần nên kiểm tra lại nồng độ lipid máu để điều chỉnh liều dùng cho phù hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80ce-8c3c-fd753658dd47",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Trẻ em (10-17 tuổi):",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Trẻ em (10-17 tuổi):",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8020-a19c-c6eb05353ef8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều khởi đầu là 10 mg/lần/ngày. Liều tối đa là 20 mg/lần/ngày (liều dùng trên 20 mg/lần/ngày chưa được nghiên cứu trên các bệnh nhân này).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều khởi đầu là 10 mg/lần/ngày. Liều tối đa là 20 mg/lần/ngày (liều dùng trên 20 mg/lần/ngày chưa được nghiên cứu trên các bệnh nhân này).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a5-b292-ff0b93e3382e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Liều dùng ở bệnh nhân suy thận:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Liều dùng ở bệnh nhân suy thận:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80cb-99a4-f755c1d9e9a9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không cần điều chỉnh liều ở bệnh nhân suy thận do nồng độ trong huyết tương cũng như tác dụng hạ cholesterol của atorvastatin không bị ảnh hưởng ở những bệnh nhân này.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không cần điều chỉnh liều ở bệnh nhân suy thận do nồng độ trong huyết tương cũng như tác dụng hạ cholesterol của atorvastatin không bị ảnh hưởng ở những bệnh nhân này.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8072-9bd2-f237a9669343",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " - Khi dùng cùng với các thuốc ức chế protease của HIV và HCV:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " - Khi dùng cùng với các thuốc ức chế protease của HIV và HCV:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "table",
+          "table": {
+            "table_width": 2,
+            "has_column_header": false,
+            "has_row_header": false,
+            "merged_cells": []
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "432b2a47-4a9d-80d0-8df8-c1c2ffb36838",
+              "parent": {
+                "type": "block_id",
+                "block_id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8"
+              },
+              "created_time": "2026-12-10T01:31:00.000Z",
+              "last_edited_time": "2026-12-10T01:31:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Các chất ức chế protease có tương tác",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": true,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Các chất ức chế protease có tương tác",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Khuyến cáo kê đơn",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": true,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Khuyến cáo kê đơn",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "432b2a47-4a9d-80f1-8091-f49d57ff5be5",
+              "parent": {
+                "type": "block_id",
+                "block_id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8"
+              },
+              "created_time": "2026-12-10T01:31:00.000Z",
+              "last_edited_time": "2026-12-10T01:31:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "• Tipranavir + ritonavir\n• telaprevir",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "• Tipranavir + ritonavir\n• telaprevir",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Tránh sử dụng atorvastatin",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Tránh sử dụng atorvastatin",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "432b2a47-4a9d-80cb-84c7-f584327a2670",
+              "parent": {
+                "type": "block_id",
+                "block_id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8"
+              },
+              "created_time": "2026-12-10T01:31:00.000Z",
+              "last_edited_time": "2026-12-10T01:31:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "• Lopinavir + ritonavir",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "• Lopinavir + ritonavir",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Sử dụng thận trọng và nếu cần thiết nên dùng liều atorvastatin thấp nhất",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Sử dụng thận trọng và nếu cần thiết nên dùng liều atorvastatin thấp nhất",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "432b2a47-4a9d-8055-b019-d84f85e96c9b",
+              "parent": {
+                "type": "block_id",
+                "block_id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8"
+              },
+              "created_time": "2026-12-10T01:31:00.000Z",
+              "last_edited_time": "2026-12-10T01:31:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "• Darunavir + ritonavir\n• Fosamprenavir\n• Fosamprenavir +ritonavir\n• Saquinavir + ritonavir",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "• Darunavir + ritonavir\n• Fosamprenavir\n• Fosamprenavir +ritonavir\n• Saquinavir + ritonavir",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Không quá 20mg atorvastatin/ngày",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Không quá 20mg atorvastatin/ngày",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "432b2a47-4a9d-80cc-9ad0-fe9f1e545689",
+              "parent": {
+                "type": "block_id",
+                "block_id": "432b2a47-4a9d-80f1-991c-d1208ea1acb8"
+              },
+              "created_time": "2026-12-10T01:31:00.000Z",
+              "last_edited_time": "2026-12-10T01:31:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "table_row",
+              "table_row": {
+                "cells": [
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "• Nelfinavir",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "• Nelfinavir",
+                      "href": null
+                    }
+                  ],
+                  [
+                    {
+                      "type": "text",
+                      "text": {
+                        "content": "Không quá 40mg atorvastatin/ngày",
+                        "link": null
+                      },
+                      "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                      },
+                      "plain_text": "Không quá 40mg atorvastatin/ngày",
+                      "href": null
+                    }
+                  ]
+                ]
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80d6-aa8f-db71ce4d684e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8062-94cf-e20f602207e1"
+          },
+          "created_time": "2026-12-10T01:31:00.000Z",
+          "last_edited_time": "2026-12-10T01:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này chỉ được dùng theo đơn của bác sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này chỉ được dùng theo đơn của bác sĩ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80c5-bfe9-f74664983e27",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chống chỉ định:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chống chỉ định:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a8-95f0-ddb4d6a402dc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80c5-bfe9-f74664983e27"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân quá mẫn với bất kỳ thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân quá mẫn với bất kỳ thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8085-af8a-f8fd4d2d5f07",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80c5-bfe9-f74664983e27"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân có bệnh lý về gan thể tiến triển hay có sự tăng dai dẳng không tìm được nguyên nhân của transaminase huyết thanh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân có bệnh lý về gan thể tiến triển hay có sự tăng dai dẳng không tìm được nguyên nhân của transaminase huyết thanh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80fb-b662-e812e81fbc14",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80c5-bfe9-f74664983e27"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai, phụ nữ đang cho con bú.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai, phụ nữ đang cho con bú.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80d2-843d-c7a7eb2fcaf6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80c5-bfe9-f74664983e27"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em dưới 10 tuổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em dưới 10 tuổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thận trọng:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thận trọng:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-800d-985d-c994ecd91fad",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trước khi điều trị với Atoris cần loại trừ các nguyên nhân gây tăng cholesterol máu (ví dụ đái tháo đường kém kiểm soát, thiểu năng giáp, hội chứng thận hư, rối loạn protein máu, bệnh gan tắc mật, do dùng một số thuốc khác, nghiện rượu) và cần định lượng cholesterol toàn phần, cholesterol LDL, cholesterol HDL và triglycerid. Phải tiến hành định lượng lipid định kỳ, với khoảng cách không dưới 4 tuần, và điều chỉnh liều lượng theo đáp ứng của người bệnh với thuốc. Mục tiêu điều trị là giảm cholesterol LDL vì vậy phải sử dụng nồng độ cholesterol LDL để bắt đầu điều trị và đánh giá đáp ứng điều trị. Chỉ khi không xét nghiệm được cholesterol LDL, mới sử dụng cholesterol toàn phần để theo dõi điều trị.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trước khi điều trị với Atoris cần loại trừ các nguyên nhân gây tăng cholesterol máu (ví dụ đái tháo đường kém kiểm soát, thiểu năng giáp, hội chứng thận hư, rối loạn protein máu, bệnh gan tắc mật, do dùng một số thuốc khác, nghiện rượu) và cần định lượng cholesterol toàn phần, cholesterol LDL, cholesterol HDL và triglycerid. Phải tiến hành định lượng lipid định kỳ, với khoảng cách không dưới 4 tuần, và điều chỉnh liều lượng theo đáp ứng của người bệnh với thuốc. Mục tiêu điều trị là giảm cholesterol LDL vì vậy phải sử dụng nồng độ cholesterol LDL để bắt đầu điều trị và đánh giá đáp ứng điều trị. Chỉ khi không xét nghiệm được cholesterol LDL, mới sử dụng cholesterol toàn phần để theo dõi điều trị.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f9-a9f3-ce08d86acef7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cần cân nhắc khi dùng thuốc thuộc nhóm statin đối với bệnh nhân có những yếu tố nguy cơ dẫn đến tổn thương cơ. Cần theo dõi chặt chẽ các phản ứng có hại trong quá trình dùng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cần cân nhắc khi dùng thuốc thuộc nhóm statin đối với bệnh nhân có những yếu tố nguy cơ dẫn đến tổn thương cơ. Cần theo dõi chặt chẽ các phản ứng có hại trong quá trình dùng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-806b-a137-ffb8f70f4336",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cân nhắc theo dõi creatin kinase (CK) trong trường hợp:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cân nhắc theo dõi creatin kinase (CK) trong trường hợp:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80b1-a105-c0b19ef603aa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trước khi điều trị, xét nghiệm CK nên được tiến hành trong những trường hợp: Suy giảm chức năng thận, nhược giáp, tiền sử bản thân hoặc tiền sử gia đình mắc bệnh cơ di truyền, tiền sử bị bệnh cơ do sử dụng statin hoặc fibrat trước đó, tiền sử bệnh gan và/hoặc uống nhiều rượu, bệnh nhân cao tuổi (>70 tuổi) có những yếu tố nguy cơ bị tiêu cơ vân, khả năng xảy ra tương tác thuốc và một số đối tượng bệnh nhân đặc biệt. Trong những trường hợp này nên cân nhắc lợi ích/nguy cơ và theo dõi bệnh nhân trên lâm sàng khi điều trị bằng statin. Nếu kết quả xét nghiệm CK>5 lần giới hạn trên của mức bình thường, không nên bắt đầu điều trị bằng statin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trước khi điều trị, xét nghiệm CK nên được tiến hành trong những trường hợp: Suy giảm chức năng thận, nhược giáp, tiền sử bản thân hoặc tiền sử gia đình mắc bệnh cơ di truyền, tiền sử bị bệnh cơ do sử dụng statin hoặc fibrat trước đó, tiền sử bệnh gan và/hoặc uống nhiều rượu, bệnh nhân cao tuổi (>70 tuổi) có những yếu tố nguy cơ bị tiêu cơ vân, khả năng xảy ra tương tác thuốc và một số đối tượng bệnh nhân đặc biệt. Trong những trường hợp này nên cân nhắc lợi ích/nguy cơ và theo dõi bệnh nhân trên lâm sàng khi điều trị bằng statin. Nếu kết quả xét nghiệm CK>5 lần giới hạn trên của mức bình thường, không nên bắt đầu điều trị bằng statin.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8074-8ede-df3c4556025c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong quá trình điều trị bằng statin, bệnh nhân cần thông báo khi có các biểu hiện về cơ như đau cơ, cứng cơ, yếu cơ...Khi có các biểu hiện này, bệnh nhân cần làm xét nghiệm CK để có các biện pháp can thiệp phù hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong quá trình điều trị bằng statin, bệnh nhân cần thông báo khi có các biểu hiện về cơ như đau cơ, cứng cơ, yếu cơ...Khi có các biểu hiện này, bệnh nhân cần làm xét nghiệm CK để có các biện pháp can thiệp phù hợp.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f7-a10d-d6645a3dd4fb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-809e-a7ea-c4d7f4f81dbd"
+          },
+          "created_time": "2026-12-10T01:33:00.000Z",
+          "last_edited_time": "2026-12-10T01:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cần làm các xét nghiệm enzym gan trước khi bắt đầu điều trị bằng statin và trong trường hợp chỉ định lâm sàng yêu cầu xét nghiệm sau đó.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cần làm các xét nghiệm enzym gan trước khi bắt đầu điều trị bằng statin và trong trường hợp chỉ định lâm sàng yêu cầu xét nghiệm sau đó.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8024-9435-fc8935be0ed6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:35:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tác dụng phụ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tác dụng phụ:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-805e-b3df-c87e20e1b3c5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tương tự như các statin khác, tác dụng không mong muốn của atorvastatin là rối loạn tiêu hóa, phát ban da, nhức đầu, chóng mặt, mờ mắt, mất ngủ. Atorvastatin còn có thể gây tăng nồng độ aminotransferase.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tương tự như các statin khác, tác dụng không mong muốn của atorvastatin là rối loạn tiêu hóa, phát ban da, nhức đầu, chóng mặt, mờ mắt, mất ngủ. Atorvastatin còn có thể gây tăng nồng độ aminotransferase.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-807f-991b-ce00d324a483",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Suy giảm nhận thức (như mất trí nhớ, lú lẫn...)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Suy giảm nhận thức (như mất trí nhớ, lú lẫn...)",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80da-83bc-ca8162c5d002",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tăng đường huyết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tăng đường huyết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-803d-b190-d4c2ef60aa0d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tăng HbA1c.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tăng HbA1c.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80c2-b2c8-f263e797edbb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh viêm gan và viêm tụy cũng đã được báo cáo.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh viêm gan và viêm tụy cũng đã được báo cáo.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8035-9c79-d10ca438d978",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Có thể xảy ra các phản ứng quá mẫn bao gồm phản ứng phản vệ và phù mạch.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Có thể xảy ra các phản ứng quá mẫn bao gồm phản ứng phản vệ và phù mạch.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f3-9564-d9585fc66617",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh cơ, đặc trưng bởi đau cơ, yếu cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh cơ, đặc trưng bởi đau cơ, yếu cơ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8075-943b-dc1471b97524",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Có báo cáo cho thấy atorvastatin gây hoại tử biểu bì nhiễm độc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Có báo cáo cho thấy atorvastatin gây hoại tử biểu bì nhiễm độc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80ba-99e6-eac45d1ef0dc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiếm khi xảy ra giảm tiểu cầu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiếm khi xảy ra giảm tiểu cầu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f8-8316-ea9a9677fb8b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Một số các nghiên cứu trên động vật đã chỉ ra rằng một số các statin có thể gây đục thủy tinh thể.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Một số các nghiên cứu trên động vật đã chỉ ra rằng một số các statin có thể gây đục thủy tinh thể.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-801e-b14e-e4039c96c386",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rụng tóc cũng được ghi nhận ở một số trường hợp sử dụng atorvastatin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rụng tóc cũng được ghi nhận ở một số trường hợp sử dụng atorvastatin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8002-b634-fbc7c43ddb7f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Một số nghiên cứu cho thấy nguy cơ của bệnh lý thần kinh tăng lên ở những bệnh nhân dùng statin (số lượng các trường hợp này là nhỏ).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Một số nghiên cứu cho thấy nguy cơ của bệnh lý thần kinh tăng lên ở những bệnh nhân dùng statin (số lượng các trường hợp này là nhỏ).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8021-8df2-f88602818d01",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chức năng cương dương cũng được ghi nhận trong một số trường hợp sử dụng các statin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chức năng cương dương cũng được ghi nhận trong một số trường hợp sử dụng các statin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a5-8f61-f7dc9747c307",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8024-9435-fc8935be0ed6"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80a7-8c50-e6d714333360",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:35:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tương tác với thuốc khác:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tương tác với thuốc khác:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-804d-80a1-ce1cdbb35125",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Việc dùng cùng với các thuốc ức chế enzym CYP3A4 có thể làm tăng nồng độ của atorvastatin trong huyết tương dẫn đến tăng nguy cơ bệnh cơ và tiêu cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Việc dùng cùng với các thuốc ức chế enzym CYP3A4 có thể làm tăng nồng độ của atorvastatin trong huyết tương dẫn đến tăng nguy cơ bệnh cơ và tiêu cơ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8056-91a7-ff53438f1988",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khi dùng phối hợp với amiodaron, không nên dùng quá 20 mg/ngày vì làm tăng nguy cơ gây chứng tiêu cơ vân. Đối với những bệnh nhân phải dùng liều trên 20 mg/ngày mới có hiệu quả điều trị, bác sĩ có thể lựa chọn thuốc statin khác như pravastatin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khi dùng phối hợp với amiodaron, không nên dùng quá 20 mg/ngày vì làm tăng nguy cơ gây chứng tiêu cơ vân. Đối với những bệnh nhân phải dùng liều trên 20 mg/ngày mới có hiệu quả điều trị, bác sĩ có thể lựa chọn thuốc statin khác như pravastatin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8058-af13-f43b21ecd6f1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nguy cơ tổn thương cơ khi sử dụng đồng thời với các thuốc: gemfibrozil, các thuốc hạ cholesterol máu nhóm fibrat khác, cyclosporin, dẫn xuất acid fibric, niacin liều cao (>1 g/ngày) colchicin, erythromycin, thuốc kháng nấm nhóm azol.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nguy cơ tổn thương cơ khi sử dụng đồng thời với các thuốc: gemfibrozil, các thuốc hạ cholesterol máu nhóm fibrat khác, cyclosporin, dẫn xuất acid fibric, niacin liều cao (>1 g/ngày) colchicin, erythromycin, thuốc kháng nấm nhóm azol.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-807e-9e08-c4c549d281a0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng đồng thời với thuốc kháng acid có chứa magnesi, nhôm hydroxyd sẽ làm giảm nồng độ atorvastatin trong huyết tương khoảng 35%.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng đồng thời với thuốc kháng acid có chứa magnesi, nhôm hydroxyd sẽ làm giảm nồng độ atorvastatin trong huyết tương khoảng 35%.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8060-867e-c62248e7c2a3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Digoxin: Dùng đồng thời atorvastatin với digoxin làm tăng nồng độ digoxin huyết tương làm tăng nồng độ digoxin lên gần 20%. Cần theo dõi một cách thích hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Digoxin: Dùng đồng thời atorvastatin với digoxin làm tăng nồng độ digoxin huyết tương làm tăng nồng độ digoxin lên gần 20%. Cần theo dõi một cách thích hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8023-a15d-ffed9a413616",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng đồng thời atorvastatin và cyclosporin sẽ làm tăng sinh khả dụng của atorvastatin. Nếu dùng đồng thời hai thuốc này thì liều của atorvastatin không được vượt quá 10 mg/ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng đồng thời atorvastatin và cyclosporin sẽ làm tăng sinh khả dụng của atorvastatin. Nếu dùng đồng thời hai thuốc này thì liều của atorvastatin không được vượt quá 10 mg/ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80c8-aa1a-c53b4950b676",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Diện tích dưới đường cong (AUC) của atorvastatin tăng lên rõ rệt khi dùng đồng thời với clarithromycin so với khi chỉ dùng atorvastatin. Do đó, ở bệnh nhân đang sử dụng clarithromycin, liều khởi đầu của atorvastatin là 10 mg/ngày và không vượt quá 20 mg/ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Diện tích dưới đường cong (AUC) của atorvastatin tăng lên rõ rệt khi dùng đồng thời với clarithromycin so với khi chỉ dùng atorvastatin. Do đó, ở bệnh nhân đang sử dụng clarithromycin, liều khởi đầu của atorvastatin là 10 mg/ngày và không vượt quá 20 mg/ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80d9-bb9a-d1cf1dd291b4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khi dùng đồng thời với itraconazol, liều khởi đầu của atorvastatin là 10 mg/ngày và không vượt quá 40 mg/ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khi dùng đồng thời với itraconazol, liều khởi đầu của atorvastatin là 10 mg/ngày và không vượt quá 40 mg/ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80e7-8a18-d7e593553fa7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Atorvastatin có thể làm tăng tác dụng của warfarin. Phải xác định thời gian prothrombin trước khi bắt đầu dùng statin và theo dõi thường xuyên trong giai đoạn đầu điều trị để đảm bảo không có thay đổi nhiều về thời gian prothrombin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Atorvastatin có thể làm tăng tác dụng của warfarin. Phải xác định thời gian prothrombin trước khi bắt đầu dùng statin và theo dõi thường xuyên trong giai đoạn đầu điều trị để đảm bảo không có thay đổi nhiều về thời gian prothrombin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8004-ac9f-f9f2bff3e801",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Các nhựa gắn acid mật có thể làm giảm rõ rệt khả năng sinh học của atorvastatin khi uống cùng. Vì vậy thời gian dùng 2 thuốc này phải cách xa nhau.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Các nhựa gắn acid mật có thể làm giảm rõ rệt khả năng sinh học của atorvastatin khi uống cùng. Vì vậy thời gian dùng 2 thuốc này phải cách xa nhau.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8082-ad3f-f93a642a8485",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80a7-8c50-e6d714333360"
+          },
+          "created_time": "2026-12-10T01:35:00.000Z",
+          "last_edited_time": "2026-12-10T01:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Việc sử dụng đồng thời atorvastatin với các thuốc điều trị HIV (ức chế HIV-Protease) và viêm gan siêu vi C (HCV): Làm tăng nguy cơ gây tổn thương cơ, nghiêm trọng nhất là tiêu cơ vân, thận hư dẫn đến suy thận và có thể gây tử vong.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Việc sử dụng đồng thời atorvastatin với các thuốc điều trị HIV (ức chế HIV-Protease) và viêm gan siêu vi C (HCV): Làm tăng nguy cơ gây tổn thương cơ, nghiêm trọng nhất là tiêu cơ vân, thận hư dẫn đến suy thận và có thể gây tử vong.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8050-aedd-fa5b36b03a7b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sử dụng cho phụ nữ có thai và cho con bú:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sử dụng cho phụ nữ có thai và cho con bú:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80fc-a6df-c5bf2fe49c9c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8050-aedd-fa5b36b03a7b"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không dùng cho phụ nữ có thai và cho con bú.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không dùng cho phụ nữ có thai và cho con bú.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8035-bc9a-e2e799a520fc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80cf-bd1c-f53d278d76b0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8035-bc9a-e2e799a520fc"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng cho người lái xe và vận hành máy móc do thuốc gây chóng mặt, nhìn mờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng cho người lái xe và vận hành máy móc do thuốc gây chóng mặt, nhìn mờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80d4-be1f-c8faf537a6e8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược lực học:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược lực học:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8082-9b55-de31bb84ee29",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80d4-be1f-c8faf537a6e8"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Atorvastatin là một thuốc làm giảm cholesterol. Thuốc ức chế sản sinh cholesterol ở gan bằng cách ức chế một enzym tạo cholesterol là HMGCoA reductase. Thuốc làm giảm mức cholesterol chung cũng như cholesterol LDL trong máu (LDL cholesterol là loại cholesterol đóng vai trò chủ yếu trong bệnh mạch vành). Giảm mức LDL cholesterol làm chậm tiến triển và thậm chí có thể đảo ngược bệnh mạch vành. Không như các thuốc khác trong nhóm, atorvastatin cũng có thể làm giảm nồng độ triglycerid trong máu. Nồng độ triglycerid trong máu cao cũng liên quan với bệnh mạch vành.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Atorvastatin là một thuốc làm giảm cholesterol. Thuốc ức chế sản sinh cholesterol ở gan bằng cách ức chế một enzym tạo cholesterol là HMGCoA reductase. Thuốc làm giảm mức cholesterol chung cũng như cholesterol LDL trong máu (LDL cholesterol là loại cholesterol đóng vai trò chủ yếu trong bệnh mạch vành). Giảm mức LDL cholesterol làm chậm tiến triển và thậm chí có thể đảo ngược bệnh mạch vành. Không như các thuốc khác trong nhóm, atorvastatin cũng có thể làm giảm nồng độ triglycerid trong máu. Nồng độ triglycerid trong máu cao cũng liên quan với bệnh mạch vành.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-807a-94ac-c33e7376a23b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược động học:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược động học:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80b0-ae43-e1d76f9b9e49",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-807a-94ac-c33e7376a23b"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hấp thu: atorvastatin được hấp thu nhanh qua đường tiêu hoá, hấp thu của thuốc không bị ảnh hưởng bởi thức ăn. Sinh khả dụng của atorvastatin thấp vì được chuyển hoá mạnh qua gan lần đầu (trên 60%). Nồng độ đỉnh trong huyết thanh của thuốc đạt được sau 1-2 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hấp thu: atorvastatin được hấp thu nhanh qua đường tiêu hoá, hấp thu của thuốc không bị ảnh hưởng bởi thức ăn. Sinh khả dụng của atorvastatin thấp vì được chuyển hoá mạnh qua gan lần đầu (trên 60%). Nồng độ đỉnh trong huyết thanh của thuốc đạt được sau 1-2 giờ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80a8-8014-c56e474761af",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-807a-94ac-c33e7376a23b"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phân bố: atorvastatin liên kết mạnh với protein huyết tương trên 98%. Atorvastatin thân lipid nên đi qua được hàng rào máu não.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phân bố: atorvastatin liên kết mạnh với protein huyết tương trên 98%. Atorvastatin thân lipid nên đi qua được hàng rào máu não.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8077-8db5-e5c9e0fef9f6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-807a-94ac-c33e7376a23b"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chuyển hoá: Thuốc chuyển chủ yếu ở gan (>70%) thành các chất chuyển hoá có hoặc không có hoạt tính.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chuyển hoá: Thuốc chuyển chủ yếu ở gan (>70%) thành các chất chuyển hoá có hoặc không có hoạt tính.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8052-9aff-fd8b6300ae10",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-807a-94ac-c33e7376a23b"
+          },
+          "created_time": "2026-12-10T01:36:00.000Z",
+          "last_edited_time": "2026-12-10T01:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thải trừ: Thuốc được đào thải chủ yếu qua phân, đào thải qua thận dưới 2%.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thải trừ: Thuốc được đào thải chủ yếu qua phân, đào thải qua thận dưới 2%.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80b9-947b-c213dd567480",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quá liều:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": true,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quá liều:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80fb-bba5-dd31190a0e6a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80b9-947b-c213dd567480"
+          },
+          "created_time": "2026-12-10T01:37:00.000Z",
+          "last_edited_time": "2026-12-10T01:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "hông có thuốc giải độc đặc hiệu khi quá liều Atorvastatin. Do đó khi quá liều cần điều trị triệu chứng và chăm sóc cho bệnh nhân. Cần theo dõi các test rối loạn chức năng gan và hàm lượng creatinin-kinase huyết thanh. Do thuốc liên kết mạnh với protein huyết tương nên thẩm tách máu không có tác dụng loại bỏ atorvastatin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "hông có thuốc giải độc đặc hiệu khi quá liều Atorvastatin. Do đó khi quá liều cần điều trị triệu chứng và chăm sóc cho bệnh nhân. Cần theo dõi các test rối loạn chức năng gan và hàm lượng creatinin-kinase huyết thanh. Do thuốc liên kết mạnh với protein huyết tương nên thẩm tách máu không có tác dụng loại bỏ atorvastatin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8066-ae7e-d03cc1cc9aa5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:37:00.000Z",
+      "last_edited_time": "2026-12-10T01:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thông tin khác",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thông tin khác",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80fb-857b-d592e3ab3aa8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "BẢO QUẢN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "BẢO QUẢN:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-801c-8bdc-d0f88ca2b180",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HẠN DÙNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HẠN DÙNG:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 24 tháng kể từ ngày sản xuất.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 24 tháng kể từ ngày sản xuất.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8053-abf9-e48a9bbdc737",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:23:00.000Z",
+      "last_edited_time": "2026-12-10T01:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TIÊU CHUẨN CHẤT LƯỢNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Nhà sản xuất.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Nhà sản xuất.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80fd-ae51-d7c3a9e16470",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-8001-a9fd-d0d011b16e84",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80cd-a667-cbed4e143294",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-804b-af60-c7790f372d14",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "432b2a47-4a9d-80ba-b48e-fc71f988adb3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
+      },
+      "created_time": "2026-12-10T01:19:00.000Z",
+      "last_edited_time": "2026-12-10T01:19:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-10T01:37:53.855Z"
+}
