@@ -3,19 +3,19 @@
     "object": "page",
     "id": "430b2a47-4a9d-8009-b11f-f541358a897b",
     "created_time": "2026-12-08T13:45:00.000Z",
-    "last_edited_time": "2026-12-09T04:22:00.000Z",
+    "last_edited_time": "2026-12-10T03:12:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
     },
     "last_edited_by": {
       "object": "user",
-      "id": "430d872b-594c-81c5-9384-00028979445f"
+      "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
     },
     "cover": null,
     "icon": {
       "type": "emoji",
-      "emoji": "💉"
+      "emoji": "🥛"
     },
     "parent": {
       "type": "data_source_id",
@@ -186,7 +186,7 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-09T05:25:31.302Z"
+          "expiry_time": "2026-12-10T04:39:58.115Z"
         },
         "_proxy": true,
         "_blockId": "430b2a47-4a9d-8086-afaa-cfe05562aefc"
@@ -429,14 +429,14 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-08T14:01:00.000Z",
+      "last_edited_time": "2026-12-10T01:43:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
       "last_edited_by": {
         "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
       },
       "has_children": true,
       "in_trash": false,
@@ -770,33 +770,6 @@
               "archived": false
             }
           ]
-        },
-        {
-          "object": "block",
-          "id": "430b2a47-4a9d-8086-9280-d56f2e2654f6",
-          "parent": {
-            "type": "block_id",
-            "block_id": "431d4c19-8cbf-4b39-8464-6b5d4c440e05"
-          },
-          "created_time": "2026-12-08T14:00:00.000Z",
-          "last_edited_time": "2026-12-08T14:00:00.000Z",
-          "created_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "last_edited_by": {
-            "object": "user",
-            "id": "430d872b-594c-81c5-9384-00028979445f"
-          },
-          "has_children": false,
-          "in_trash": false,
-          "type": "paragraph",
-          "paragraph": {
-            "rich_text": [],
-            "icon": null,
-            "color": "default"
-          },
-          "archived": false
         }
       ]
     },
@@ -3238,16 +3211,16 @@
         "page_id": "430b2a47-4a9d-8009-b11f-f541358a897b"
       },
       "created_time": "2026-12-08T13:59:00.000Z",
-      "last_edited_time": "2026-12-09T04:22:00.000Z",
+      "last_edited_time": "2026-12-10T01:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
       "last_edited_by": {
         "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
+        "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
       "type": "toggle",
       "toggle": {
@@ -3255,7 +3228,7 @@
           {
             "type": "text",
             "text": {
-              "content": "TIÊU CHUẨN: TCCS.",
+              "content": "TIÊU CHUẨN",
               "link": null
             },
             "annotations": {
@@ -3266,13 +3239,60 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "TIÊU CHUẨN: TCCS.",
+            "plain_text": "TIÊU CHUẨN",
             "href": null
           }
         ],
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80be-b7d1-c7f8a1d6acdb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "da46bd8e-a9d8-42b3-848d-46b6f995950b"
+          },
+          "created_time": "2026-12-10T01:43:00.000Z",
+          "last_edited_time": "2026-12-10T01:43:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "41ad872b-594c-81e5-bd79-0002d91fdc74"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TCCS.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TCCS.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -3595,5 +3615,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-09T04:25:39.431Z"
+  "synced_at": "2026-12-10T03:40:06.647Z"
 }
