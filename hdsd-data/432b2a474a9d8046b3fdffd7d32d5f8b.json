@@ -3,7 +3,7 @@
     "object": "page",
     "id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b",
     "created_time": "2026-12-10T01:19:00.000Z",
-    "last_edited_time": "2026-12-10T01:37:00.000Z",
+    "last_edited_time": "2026-12-11T02:44:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -71,7 +71,7 @@
           {
             "type": "text",
             "text": {
-              "content": "Atovastatin",
+              "content": "Atorvastatin",
               "link": null
             },
             "annotations": {
@@ -82,7 +82,7 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "Atovastatin",
+            "plain_text": "Atorvastatin",
             "href": null
           }
         ]
@@ -186,7 +186,7 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-10T02:37:46.432Z"
+          "expiry_time": "2026-12-11T03:48:48.551Z"
         },
         "_proxy": true,
         "_blockId": "432b2a47-4a9d-8012-b608-dd827cabbb1b"
@@ -386,7 +386,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:29:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -410,7 +410,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -584,7 +584,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -608,7 +608,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -645,7 +645,7 @@
             "block_id": "432b2a47-4a9d-801e-819d-fdfcfb45080b"
           },
           "created_time": "2026-12-10T01:30:00.000Z",
-          "last_edited_time": "2026-12-10T01:30:00.000Z",
+          "last_edited_time": "2026-12-11T02:44:00.000Z",
           "created_by": {
             "object": "user",
             "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -658,7 +658,25 @@
           "in_trash": false,
           "type": "paragraph",
           "paragraph": {
-            "rich_text": [],
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viên nén bao phim",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viên nén bao phim",
+                "href": null
+              }
+            ],
             "icon": null,
             "color": "default"
           },
@@ -674,7 +692,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -683,7 +701,7 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
       "type": "toggle",
       "toggle": {
@@ -698,7 +716,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -708,7 +726,7 @@
           {
             "type": "text",
             "text": {
-              "content": " 10 viên x 3 vỉ/hộp",
+              "content": " ",
               "link": null
             },
             "annotations": {
@@ -719,13 +737,60 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": " 10 viên x 3 vỉ/hộp",
+            "plain_text": " ",
             "href": null
           }
         ],
         "color": "default"
       },
-      "archived": false
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "433b2a47-4a9d-80e7-88fb-fb4ff8af2c62",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-80ca-a1c2-d4c831b7437b"
+          },
+          "created_time": "2026-12-11T02:44:00.000Z",
+          "last_edited_time": "2026-12-11T02:44:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "10 viên x 3 vỉ/hộp",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "10 viên x 3 vỉ/hộp",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -735,7 +800,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:30:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -759,7 +824,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -961,7 +1026,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:31:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -985,7 +1050,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -1807,7 +1872,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:33:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -1831,7 +1896,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -2033,7 +2098,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:33:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2057,7 +2122,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -2347,7 +2412,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:35:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -2371,7 +2436,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -3023,7 +3088,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:35:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3047,7 +3112,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -3564,7 +3629,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3588,7 +3653,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -3655,7 +3720,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3679,7 +3744,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -3746,7 +3811,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3770,7 +3835,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -3837,7 +3902,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:36:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3861,7 +3926,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -4059,7 +4124,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:37:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -4083,7 +4148,7 @@
               "bold": true,
               "italic": false,
               "strikethrough": false,
-              "underline": true,
+              "underline": false,
               "code": false,
               "color": "default"
             },
@@ -4150,7 +4215,7 @@
         "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
       },
       "created_time": "2026-12-10T01:37:00.000Z",
-      "last_edited_time": "2026-12-10T01:37:00.000Z",
+      "last_edited_time": "2026-12-11T02:44:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -4159,7 +4224,7 @@
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
       },
-      "has_children": false,
+      "has_children": true,
       "in_trash": false,
       "type": "toggle",
       "toggle": {
@@ -4184,193 +4249,195 @@
         ],
         "color": "default"
       },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "432b2a47-4a9d-80fb-857b-d592e3ab3aa8",
-      "parent": {
-        "type": "page_id",
-        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
-      },
-      "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:23:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "BẢO QUẢN:",
-              "link": null
-            },
-            "annotations": {
-              "bold": true,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "BẢO QUẢN:",
-            "href": null
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-801b-a7a2-ed165e3f2b0e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8066-ae7e-d03cc1cc9aa5"
           },
-          {
-            "type": "text",
-            "text": {
-              "content": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "432b2a47-4a9d-801c-8bdc-d0f88ca2b180",
-      "parent": {
-        "type": "page_id",
-        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
-      },
-      "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:23:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "HẠN DÙNG:",
-              "link": null
-            },
-            "annotations": {
-              "bold": true,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "HẠN DÙNG:",
-            "href": null
+          "created_time": "2026-12-10T01:37:00.000Z",
+          "last_edited_time": "2026-12-10T01:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
           },
-          {
-            "type": "text",
-            "text": {
-              "content": " 24 tháng kể từ ngày sản xuất.",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": " 24 tháng kể từ ngày sản xuất.",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
-    },
-    {
-      "object": "block",
-      "id": "432b2a47-4a9d-8053-abf9-e48a9bbdc737",
-      "parent": {
-        "type": "page_id",
-        "page_id": "432b2a47-4a9d-8046-b3fd-ffd7d32d5f8b"
-      },
-      "created_time": "2026-12-10T01:23:00.000Z",
-      "last_edited_time": "2026-12-10T01:23:00.000Z",
-      "created_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "last_edited_by": {
-        "object": "user",
-        "id": "430d872b-594c-81c5-9384-00028979445f"
-      },
-      "has_children": false,
-      "in_trash": false,
-      "type": "paragraph",
-      "paragraph": {
-        "rich_text": [
-          {
-            "type": "text",
-            "text": {
-              "content": "TIÊU CHUẨN CHẤT LƯỢNG:",
-              "link": null
-            },
-            "annotations": {
-              "bold": true,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG:",
-            "href": null
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
           },
-          {
-            "type": "text",
-            "text": {
-              "content": " Nhà sản xuất.",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": " Nhà sản xuất.",
-            "href": null
-          }
-        ],
-        "icon": null,
-        "color": "default"
-      },
-      "archived": false
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "ẢO QUẢN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "ẢO QUẢN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Bảo quản trong bao bì kín, tránh ẩm, nhiệt độ dưới 30°C.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-80f2-89d7-f9cd833cdf16",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8066-ae7e-d03cc1cc9aa5"
+          },
+          "created_time": "2026-12-10T01:37:00.000Z",
+          "last_edited_time": "2026-12-10T01:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 24 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 24 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "432b2a47-4a9d-8033-8856-e0bbdbe20c43",
+          "parent": {
+            "type": "block_id",
+            "block_id": "432b2a47-4a9d-8066-ae7e-d03cc1cc9aa5"
+          },
+          "created_time": "2026-12-10T01:37:00.000Z",
+          "last_edited_time": "2026-12-10T01:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TIÊU CHUẨN CHẤT LƯỢNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nhà sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nhà sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
     },
     {
       "object": "block",
@@ -4508,5 +4575,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-10T01:37:53.855Z"
+  "synced_at": "2026-12-11T02:48:56.259Z"
 }
