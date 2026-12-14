@@ -1,4 +1,4 @@
-const CACHE_NAME = 'medplus-cache-v5.11';
+const CACHE_NAME = 'medplus-cache-v5.12';
 const SHELL_FILES = [
     './',
     'index.html',
