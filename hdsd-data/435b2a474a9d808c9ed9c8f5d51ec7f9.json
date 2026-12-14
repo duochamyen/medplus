@@ -3,7 +3,7 @@
     "object": "page",
     "id": "435b2a47-4a9d-808c-9ed9-c8f5d51ec7f9",
     "created_time": "2026-12-13T09:00:00.000Z",
-    "last_edited_time": "2026-12-14T01:10:00.000Z",
+    "last_edited_time": "2026-12-14T02:54:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -503,6 +503,33 @@
           "archived": false
         }
       ]
+    },
+    {
+      "object": "block",
+      "id": "436b2a47-4a9d-80be-813a-df444a7850e4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "435b2a47-4a9d-808c-9ed9-c8f5d51ec7f9"
+      },
+      "created_time": "2026-12-14T02:54:00.000Z",
+      "last_edited_time": "2026-12-14T02:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
     },
     {
       "object": "block",
@@ -7624,5 +7651,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-14T02:26:10.020Z"
+  "synced_at": "2026-12-14T04:14:57.852Z"
 }
