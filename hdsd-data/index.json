@@ -1,5 +1,10 @@
 [
   {
+    "id": "587b2a474a9d83168aa601eb61961831",
+    "title": "TENAFOTIN 1000, 2000",
+    "last_edited_time": "2026-12-14T06:12:00.000Z"
+  },
+  {
     "id": "436b2a474a9d806cad92eb4abbfdea7a",
     "title": "TRABOGAN®",
     "last_edited_time": "2026-12-14T03:45:00.000Z"
@@ -2833,15 +2838,6 @@
     "reused_local": {
       "data_source_id": "464b2a474a9d822cb0ce07a6e1b879d6",
       "sha256": "dbc1ac61c7cc57214eb2b1e53079c1f64f8fadf2f13c6a8e0f09fbaceae82918"
-    }
-  },
-  {
-    "id": "587b2a474a9d83168aa601eb61961831",
-    "title": "TENAFOTIN 1000, 2000",
-    "last_edited_time": "2026-11-16T08:05:00.000Z",
-    "reused_local": {
-      "data_source_id": "464b2a474a9d822cb0ce07a6e1b879d6",
-      "sha256": "1571377f0cb8f23ad1934dbb7c56c86d1e4ad196fe8ede0b0512f9f814932623"
     }
   },
   {
