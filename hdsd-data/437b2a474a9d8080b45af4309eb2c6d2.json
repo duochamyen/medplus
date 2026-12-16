@@ -3,7 +3,7 @@
     "object": "page",
     "id": "437b2a47-4a9d-8080-b45a-f4309eb2c6d2",
     "created_time": "2026-12-15T09:14:00.000Z",
-    "last_edited_time": "2026-12-16T04:31:00.000Z",
+    "last_edited_time": "2026-12-16T06:33:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -44,7 +44,7 @@
       "HDSD": {
         "id": "nNwz",
         "type": "url",
-        "url": null
+        "url": "https://drive.google.com/file/d/1ALjBhVMcmjKDbwCMwm-BoxFmj3gr9vPn/view?usp=sharing"
       },
       "Hoạt chất": {
         "id": "njqp",
@@ -152,7 +152,7 @@
         "page_id": "437b2a47-4a9d-8080-b45a-f4309eb2c6d2"
       },
       "created_time": "2026-12-15T09:14:00.000Z",
-      "last_edited_time": "2026-12-15T09:14:00.000Z",
+      "last_edited_time": "2026-12-16T06:25:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -166,10 +166,12 @@
       "type": "image",
       "image": {
         "caption": [],
-        "type": "external",
-        "external": {
-          "url": ""
-        }
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-16T08:35:54.991Z"
+        },
+        "_proxy": true,
+        "_blockId": "437b2a47-4a9d-80da-9c0d-f3df61db7d1c"
       },
       "archived": false
     },
@@ -490,7 +492,7 @@
         "page_id": "437b2a47-4a9d-8080-b45a-f4309eb2c6d2"
       },
       "created_time": "2026-12-15T09:14:00.000Z",
-      "last_edited_time": "2026-12-16T04:31:00.000Z",
+      "last_edited_time": "2026-12-16T06:27:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -618,13 +620,13 @@
         },
         {
           "object": "block",
-          "id": "438b2a47-4a9d-80a7-8005-e372e40864db",
+          "id": "438b2a47-4a9d-8086-b623-d5885ca1ecc1",
           "parent": {
             "type": "block_id",
             "block_id": "6fb4cfc8-021d-40ad-8a32-9117ec672b49"
           },
-          "created_time": "2026-12-16T04:31:00.000Z",
-          "last_edited_time": "2026-12-16T04:31:00.000Z",
+          "created_time": "2026-12-16T06:27:00.000Z",
+          "last_edited_time": "2026-12-16T06:27:00.000Z",
           "created_by": {
             "object": "user",
             "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -633,842 +635,19 @@
             "object": "user",
             "id": "430d872b-594c-81c5-9384-00028979445f"
           },
-          "has_children": true,
+          "has_children": false,
           "in_trash": false,
-          "type": "table",
-          "table": {
-            "table_width": 3,
-            "has_column_header": false,
-            "has_row_header": false,
-            "merged_cells": []
+          "type": "image",
+          "image": {
+            "caption": [],
+            "type": "file",
+            "file": {
+              "expiry_time": "2026-12-16T08:35:55.546Z"
+            },
+            "_proxy": true,
+            "_blockId": "438b2a47-4a9d-8086-b623-d5885ca1ecc1"
           },
-          "archived": false,
-          "_children": [
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-8035-8f68-dbb3cd2da3fb",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Thành phần",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": true,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Thành phần",
-                      "href": null
-                    }
-                  ],
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Hàm lượng",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": true,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Hàm lượng",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-8096-8902-e1dfba4ed918",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Bột Mã tiền chế",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Bột Mã tiền chế",
-                      "href": null
-                    }
-                  ],
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "50 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "50 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-80d5-a81b-f2012079724a",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Tương đương:",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Tương đương:",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": " Mã tiền (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": " Mã tiền (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Semen Strychni",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Semen Strychni",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "50 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "50 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-8097-a52f-fb56868ab9e8",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Bột kép hỗn hợp dược liệu",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Bột kép hỗn hợp dược liệu",
-                      "href": null
-                    }
-                  ],
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "50 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "50 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-803e-83f6-e489ea7f0d01",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Tương đương:",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Tương đương:",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Thương truật (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Thương truật (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Rhizoma Atractylodis",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Rhizoma Atractylodis",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "20 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "20 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-802f-8160-da3d5bb73f96",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Hương phụ (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Hương phụ (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Rhizoma Cyperi",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Rhizoma Cyperi",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "13 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "13 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-808b-a38b-ddced28cb93b",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Mộc hương (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Mộc hương (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Radix Saussureae lappae",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Radix Saussureae lappae",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "8 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "8 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-80a9-9425-e84a9b120986",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Địa liền (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Địa liền (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Rhizoma Kaempferiae galangae",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Rhizoma Kaempferiae galangae",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "6 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "6 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            },
-            {
-              "object": "block",
-              "id": "438b2a47-4a9d-8088-903a-f36907af4641",
-              "parent": {
-                "type": "block_id",
-                "block_id": "438b2a47-4a9d-80a7-8005-e372e40864db"
-              },
-              "created_time": "2026-12-16T04:31:00.000Z",
-              "last_edited_time": "2026-12-16T04:31:00.000Z",
-              "created_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "last_edited_by": {
-                "object": "user",
-                "id": "430d872b-594c-81c5-9384-00028979445f"
-              },
-              "has_children": false,
-              "in_trash": false,
-              "type": "table_row",
-              "table_row": {
-                "cells": [
-                  [],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Quế chi (",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Quế chi (",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "Ramulus Cinnamomi",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": true,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "Ramulus Cinnamomi",
-                      "href": null
-                    },
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": ")",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": ")",
-                      "href": null
-                    }
-                  ],
-                  [
-                    {
-                      "type": "text",
-                      "text": {
-                        "content": "3 mg",
-                        "link": null
-                      },
-                      "annotations": {
-                        "bold": false,
-                        "italic": false,
-                        "strikethrough": false,
-                        "underline": false,
-                        "code": false,
-                        "color": "default"
-                      },
-                      "plain_text": "3 mg",
-                      "href": null
-                    }
-                  ]
-                ]
-              },
-              "archived": false
-            }
-          ]
+          "archived": false
         },
         {
           "object": "block",
@@ -3319,7 +2498,7 @@
         "page_id": "437b2a47-4a9d-8080-b45a-f4309eb2c6d2"
       },
       "created_time": "2026-12-16T04:29:00.000Z",
-      "last_edited_time": "2026-12-16T04:30:00.000Z",
+      "last_edited_time": "2026-12-16T06:32:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3729,7 +2908,7 @@
             "block_id": "438b2a47-4a9d-80df-ae1f-ffaf712b4ec9"
           },
           "created_time": "2026-12-16T04:30:00.000Z",
-          "last_edited_time": "2026-12-16T04:30:00.000Z",
+          "last_edited_time": "2026-12-16T06:32:00.000Z",
           "created_by": {
             "object": "user",
             "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -3742,7 +2921,115 @@
           "in_trash": false,
           "type": "paragraph",
           "paragraph": {
-            "rich_text": [],
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG 3",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG 3",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "438b2a47-4a9d-8030-9c18-c8429d966c27",
+          "parent": {
+            "type": "block_id",
+            "block_id": "438b2a47-4a9d-80df-ae1f-ffaf712b4ec9"
+          },
+          "created_time": "2026-12-16T06:31:00.000Z",
+          "last_edited_time": "2026-12-16T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trụ sở :16 Lê Đại Hành - Minh Khải - Hồng Bàng - Hải Phòng ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trụ sở :16 Lê Đại Hành - Minh Khải - Hồng Bàng - Hải Phòng ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "438b2a47-4a9d-8069-942f-f5284aea5608",
+          "parent": {
+            "type": "block_id",
+            "block_id": "438b2a47-4a9d-80df-ae1f-ffaf712b4ec9"
+          },
+          "created_time": "2026-12-16T06:32:00.000Z",
+          "last_edited_time": "2026-12-16T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhà máy: Số 28 - đường 351 - Nam Sơn - An Dương - Hải Phòng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhà máy: Số 28 - đường 351 - Nam Sơn - An Dương - Hải Phòng",
+                "href": null
+              }
+            ],
             "icon": null,
             "color": "default"
           },
@@ -3805,5 +3092,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-16T05:12:27.748Z"
+  "synced_at": "2026-12-16T07:36:01.687Z"
 }

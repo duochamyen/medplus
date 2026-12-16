@@ -3,7 +3,7 @@
     "object": "page",
     "id": "435b2a47-4a9d-8021-8bd5-e860fbbb42d2",
     "created_time": "2026-12-13T08:59:00.000Z",
-    "last_edited_time": "2026-12-15T02:21:00.000Z",
+    "last_edited_time": "2026-12-16T06:45:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -179,7 +179,7 @@
         "page_id": "435b2a47-4a9d-8021-8bd5-e860fbbb42d2"
       },
       "created_time": "2026-12-15T02:21:00.000Z",
-      "last_edited_time": "2026-12-15T02:21:00.000Z",
+      "last_edited_time": "2026-12-16T06:45:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -193,10 +193,12 @@
       "type": "image",
       "image": {
         "caption": [],
-        "type": "external",
-        "external": {
-          "url": ""
-        }
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-16T08:36:19.055Z"
+        },
+        "_proxy": true,
+        "_blockId": "437b2a47-4a9d-80be-a893-fb4379123e54"
       },
       "archived": false
     },
@@ -4691,5 +4693,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-15T02:41:32.542Z"
+  "synced_at": "2026-12-16T07:36:26.599Z"
 }
