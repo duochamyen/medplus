@@ -1,0 +1,3311 @@
+{
+  "page": {
+    "object": "page",
+    "id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10",
+    "created_time": "2026-12-16T08:48:00.000Z",
+    "last_edited_time": "2026-12-16T08:50:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": null
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Allopurinol",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Allopurinol",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "100mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "100mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/SADAPRON-438b2a474a9d808eb5dee594bdf1ad10",
+    "public_url": "https://coral-monday-f3f.notion.site/SADAPRON-438b2a474a9d808eb5dee594bdf1ad10",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "438b2a47-4a9d-8055-a24e-c7bd37b8dd5a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "external",
+        "external": {
+          "url": ""
+        }
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "33ed587b-9c5d-4188-9234-925f48a0cae8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON TABLETS",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON TABLETS",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ae3a868c-1727-460e-90d5-cc217f6ed886",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Mỗi viên nén chứa",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Mỗi viên nén chứa",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "50d5413d-6856-4827-a833-e825709d2856",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON 100 TABLETS:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON 100 TABLETS:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5e8e8865-3c11-4a7f-8e28-8c2e95c5948c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hoạt chất:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hoạt chất:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Allopurinol: 100mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Allopurinol: 100mg",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a2854fe2-3607-4d30-a8ab-37ecd0298360",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tá dược:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tá dược:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Povidon, lactose, tinh bột, cellulose microcrystallin, tinh bột natri glycolate, Magnesi stearate, Colloidal silicon dioxid, Talc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Povidon, lactose, tinh bột, cellulose microcrystallin, tinh bột natri glycolate, Magnesi stearate, Colloidal silicon dioxid, Talc.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "dcc3a59d-2e54-4711-8db8-0bcb2afdd606",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON 300 TABLETS:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON 300 TABLETS:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "1b4f55ba-8d29-4146-9305-031cfed78774",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hoạt chất:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hoạt chất:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Allopurinol: 300mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Allopurinol: 300mg",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "de8fc7cd-257e-459b-8ce0-13517a15ba57",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tá dược:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tá dược:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Povidon, lactose, tinh bột, cellulose microcrystallin, tinh bột natri glycolate, Magnesi stearate, Colloidal silicon dioxid, Talc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Povidon, lactose, tinh bột, cellulose microcrystallin, tinh bột natri glycolate, Magnesi stearate, Colloidal silicon dioxid, Talc.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a079a07e-508e-4729-bcbd-172121ead77c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "acf7b022-21db-4c5f-a9a9-128871562da3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Allopurinol là một chất ức chế xanthin-oxydase. Allopurinol và chất chuyển hóa chính của nó oxipurinol làm giảm nồng độ acid uric trong huyết tương và nước tiểu bằng cách ức chế xanthin oxydase, enzym này xúc tác quá trình oxy hóa hypoxanthin thành xanthin và xanthin thành acid uric. Ngoài việc ức chế dị hóa purin, nó còn ức chế phản hồi hypoxanthin-guanin phosphoribosyltransferase. Những chuyển hóa khác của allopurinol là allopurinol-riboside và oxipurinol-7-ribosid.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Allopurinol là một chất ức chế xanthin-oxydase. Allopurinol và chất chuyển hóa chính của nó oxipurinol làm giảm nồng độ acid uric trong huyết tương và nước tiểu bằng cách ức chế xanthin oxydase, enzym này xúc tác quá trình oxy hóa hypoxanthin thành xanthin và xanthin thành acid uric. Ngoài việc ức chế dị hóa purin, nó còn ức chế phản hồi hypoxanthin-guanin phosphoribosyltransferase. Những chuyển hóa khác của allopurinol là allopurinol-riboside và oxipurinol-7-ribosid.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5dc184cb-c8d8-41b5-a105-e12e15a9ddb4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "20ff0baf-2b91-45fd-b450-32e7e6e05179",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Allopurinol có hoạt tính khi uống và được hấp thu nhanh từ bộ máy tiêu hóa. Các nghiên cứu đã phát hiện allopurinol trong máu sau khi uống 30-60 phút. Sinh khả dụng thay đổi từ 67-90%. Nồng độ huyết tương đỉnh của allopurinol thường gặp khoảng 1,5 giờ sau khi uống, nhưng giảm nhanh và hầu như không còn sau 6 giờ. Nồng độ đỉnh trong huyết tương của oxipurinol thường gặp khoảng 3-5 giờ sau khi dùng allopurinol và kéo dài hơn nhiều.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Allopurinol có hoạt tính khi uống và được hấp thu nhanh từ bộ máy tiêu hóa. Các nghiên cứu đã phát hiện allopurinol trong máu sau khi uống 30-60 phút. Sinh khả dụng thay đổi từ 67-90%. Nồng độ huyết tương đỉnh của allopurinol thường gặp khoảng 1,5 giờ sau khi uống, nhưng giảm nhanh và hầu như không còn sau 6 giờ. Nồng độ đỉnh trong huyết tương của oxipurinol thường gặp khoảng 3-5 giờ sau khi dùng allopurinol và kéo dài hơn nhiều.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "4ad72fb9-c0ae-44d9-ba83-350afc84ea95",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Allopurinol gắn kết không đáng kể vào protein huyết tương và do đó sự thay đổi về gắn kết với protein không làm thay đổi đáng kể hệ số thanh thải. Thể tích biểu kiến của sự phân phối allopurinol khoảng 1,6 l/kg cho thấy sự phân phối tương đối rộng vào các mô.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Allopurinol gắn kết không đáng kể vào protein huyết tương và do đó sự thay đổi về gắn kết với protein không làm thay đổi đáng kể hệ số thanh thải. Thể tích biểu kiến của sự phân phối allopurinol khoảng 1,6 l/kg cho thấy sự phân phối tương đối rộng vào các mô.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "39707241-6efc-437a-b6a3-ab41b8ec87e0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chưa xếp allopurinol vào trong mô người, nhưng có thể sẽ có nồng độ cao nhất trong gan và niêm mạc ruột nơi có hoạt tính xanthin-oxydase cao. Khoảng 20% lượng thuốc uống vào được bài tiết trong phân. Chất chuyển hóa chính của allopurinol là oxipurinol. Thuốc chuyển hóa khác bao gồm allopurinol-ribosid và oxipurinol-7-ribosid. Thời gian bán thải trong huyết tương khoảng 1-2 giờ nhưng với oxipurinol trong huyết tương kéo dài hơn nhiều từ 13-30 giờ ở người. Vì vậy, sự ức chế hiệu quả xanthin oxydase được duy trì trong 24 giờ với một liều đơn allopurinol. Các bệnh nhân có chức năng thận bình thường tích lũy dần oxipurinol cho đến khi đạt được nồng độ ở trạng thái ổn định. Những bệnh nhân như vậy dùng 100 mg allopurinol mỗi ngày thường có nồng độ oxipurinol huyết tương khoảng 5-10 mg/l.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chưa xếp allopurinol vào trong mô người, nhưng có thể sẽ có nồng độ cao nhất trong gan và niêm mạc ruột nơi có hoạt tính xanthin-oxydase cao. Khoảng 20% lượng thuốc uống vào được bài tiết trong phân. Chất chuyển hóa chính của allopurinol là oxipurinol. Thuốc chuyển hóa khác bao gồm allopurinol-ribosid và oxipurinol-7-ribosid. Thời gian bán thải trong huyết tương khoảng 1-2 giờ nhưng với oxipurinol trong huyết tương kéo dài hơn nhiều từ 13-30 giờ ở người. Vì vậy, sự ức chế hiệu quả xanthin oxydase được duy trì trong 24 giờ với một liều đơn allopurinol. Các bệnh nhân có chức năng thận bình thường tích lũy dần oxipurinol cho đến khi đạt được nồng độ ở trạng thái ổn định. Những bệnh nhân như vậy dùng 100 mg allopurinol mỗi ngày thường có nồng độ oxipurinol huyết tương khoảng 5-10 mg/l.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3bc90393-c7aa-4f97-91b1-14618f94ad25",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Oxipurinol được thải trừ không đổi trong nước tiểu nhưng có thời gian bán thải dài hơn vì được tái hấp thu ở ống thận.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Oxipurinol được thải trừ không đổi trong nước tiểu nhưng có thời gian bán thải dài hơn vì được tái hấp thu ở ống thận.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ba93c1fa-1460-4cc3-a75f-f1c301521d5d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hệ số thanh thải allopurinol và oxipurinol giảm mạnh ở những bệnh nhân suy thận dẫn tới hàm lượng huyết tương cao hơn khi điều trị dài hạn. Những bệnh nhân suy thận có nồng độ hệ số thanh thải creatinin từ 10-20 ml/phút, cho thấy nồng độ oxipurinol huyết tương khoảng 30 mg/l sau khi điều trị dài hạn với 100 mg allopurinol/ngày. Nồng độ này có thể đạt được bằng liều 600 mg/ngày ở những bệnh nhân có chức năng thận bình thường. Vì thế, cần phải giảm liều ở những bệnh nhân suy thận.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hệ số thanh thải allopurinol và oxipurinol giảm mạnh ở những bệnh nhân suy thận dẫn tới hàm lượng huyết tương cao hơn khi điều trị dài hạn. Những bệnh nhân suy thận có nồng độ hệ số thanh thải creatinin từ 10-20 ml/phút, cho thấy nồng độ oxipurinol huyết tương khoảng 30 mg/l sau khi điều trị dài hạn với 100 mg allopurinol/ngày. Nồng độ này có thể đạt được bằng liều 600 mg/ngày ở những bệnh nhân có chức năng thận bình thường. Vì thế, cần phải giảm liều ở những bệnh nhân suy thận.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ee22ec98-e755-4d14-8820-b758b1b08931",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Oxipurinol qua được sữa mẹ và nhau thai.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Oxipurinol qua được sữa mẹ và nhau thai.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a2ce9249-12d9-4c04-9352-6a408386655f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Động học trên người cao tuổi:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Động học trên người cao tuổi:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5284bffa-0636-42d8-afb5-1528ee5b851d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dược động học thuốc này không thay đổi khác với sự suy giảm chức năng thận (xin đọc phần Dược động học ở bệnh nhân suy thận).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dược động học thuốc này không thay đổi khác với sự suy giảm chức năng thận (xin đọc phần Dược động học ở bệnh nhân suy thận).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9092db38-e21e-406c-84ef-0f131a3be0e2",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "b3812717-1271-476d-93ee-6fee74a25996",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sadapron được chỉ định điều trị chứng tăng acid uric máu tiên phát và thứ phát kèm theo bệnh gout, bệnh thận acid uric, tái phát sỏi thận acid uric, bệnh máu và u ác tính và/hoặc hóa trị ung thư.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sadapron được chỉ định điều trị chứng tăng acid uric máu tiên phát và thứ phát kèm theo bệnh gout, bệnh thận acid uric, tái phát sỏi thận acid uric, bệnh máu và u ác tính và/hoặc hóa trị ung thư.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a514e5d4-ba82-4643-8a0b-e1bc63eb53a9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU DÙNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5a53ef19-5784-4f35-80a3-6d3755ed581b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Người lớn:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Người lớn:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Liều khởi đầu thường là 100-300 mg một lần mỗi ngày kết hợp uống sau bữa ăn với một ít nước. Sau đó điều chỉnh liều theo nồng độ acid uric trong máu. Trong những trường hợp nặng liều 600-900 mg mỗi ngày được chia ra nhiều lần.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Liều khởi đầu thường là 100-300 mg một lần mỗi ngày kết hợp uống sau bữa ăn với một ít nước. Sau đó điều chỉnh liều theo nồng độ acid uric trong máu. Trong những trường hợp nặng liều 600-900 mg mỗi ngày được chia ra nhiều lần.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "426c36ff-bde1-40dc-9941-6c82cdc2696f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Trẻ em:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Trẻ em:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 10-20 mg/kg mỗi ngày, liều tối đa 400 mg. Ít dùng cho trẻ em ngoại trừ những trường hợp ung thư ác tính.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 10-20 mg/kg mỗi ngày, liều tối đa 400 mg. Ít dùng cho trẻ em ngoại trừ những trường hợp ung thư ác tính.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ff1c8893-ef80-49fb-acbb-5d13f1e87d4c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Người cao tuổi:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Người cao tuổi:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Trong trường hợp chưa có dữ liệu cụ thể, nên sử dụng liều thấp nhất làm giảm urat thỏa đáng nhất. Đặc biệt chú ý đến những lời khuyên ở phần Suy thận và Thận trọng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Trong trường hợp chưa có dữ liệu cụ thể, nên sử dụng liều thấp nhất làm giảm urat thỏa đáng nhất. Đặc biệt chú ý đến những lời khuyên ở phần Suy thận và Thận trọng.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e69d2ef0-5baa-407d-a5f6-597466b09f4a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Suy thận:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Suy thận:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Dùng liều tối đa hàng ngày 100 mg hoặc 100 mg mỗi lần dùng cách nhau trên 1 ngày nếu độ thanh thải creatinin dưới 20 ml/phút (nếu độ thanh thải creatinin là 10-20 ml/phút liều dùng 100-200 mg/ngày; độ thanh thải < 10 ml/phút: 100 mg/ngày hoặc cách quãng hơn). Nếu có thiết bị theo dõi nồng độ oxipurinol huyết tương, liều nên điều chỉnh để duy trì nồng độ oxipurinol huyết tương dưới 100 micromol/lít (15,2 mg/lít).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Dùng liều tối đa hàng ngày 100 mg hoặc 100 mg mỗi lần dùng cách nhau trên 1 ngày nếu độ thanh thải creatinin dưới 20 ml/phút (nếu độ thanh thải creatinin là 10-20 ml/phút liều dùng 100-200 mg/ngày; độ thanh thải < 10 ml/phút: 100 mg/ngày hoặc cách quãng hơn). Nếu có thiết bị theo dõi nồng độ oxipurinol huyết tương, liều nên điều chỉnh để duy trì nồng độ oxipurinol huyết tương dưới 100 micromol/lít (15,2 mg/lít).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8457b183-0d1f-474d-bd22-9c77409af196",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Suy gan:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Suy gan:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Nên giảm liều ở bệnh nhân suy gan. Khuyến cáo thử nghiệm định kỳ chức năng gan trong giai đoạn đầu trị liệu.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Nên giảm liều ở bệnh nhân suy gan. Khuyến cáo thử nghiệm định kỳ chức năng gan trong giai đoạn đầu trị liệu.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "cd1abf43-c16a-4190-bb67-c2b7216a1aee",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "d22bd09b-ce50-47b7-b80c-725f2638fc0c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Không ngừng thuốc ngay cả khi người bệnh đã có phản ứng quá mẫn với hoạt chất hoặc tá dược. Đợt cấp tính của bệnh gout (xem thêm phần thận trọng).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Không ngừng thuốc ngay cả khi người bệnh đã có phản ứng quá mẫn với hoạt chất hoặc tá dược. Đợt cấp tính của bệnh gout (xem thêm phần thận trọng).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e2d4b63d-925d-4e3f-b314-87ba2d6d7d4e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THẬN TRỌNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THẬN TRỌNG",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "598fdd2a-cdb1-4058-9b5e-7f18e8b94fff",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Điều trị nên ngừng ngay lập tức nếu có bất kỳ phản ứng nào ở da hoặc các dấu hiệu khác của sự mẫn cảm. Không dùng thuốc cho những bệnh nhân đã mẫn cảm với thuốc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Điều trị nên ngừng ngay lập tức nếu có bất kỳ phản ứng nào ở da hoặc các dấu hiệu khác của sự mẫn cảm. Không dùng thuốc cho những bệnh nhân đã mẫn cảm với thuốc.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ee689d2f-de68-4433-a91b-f371ad608d2a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Theo dõi thường xuyên chức năng gan, thận, máu. Giảm liều ở bệnh nhân suy gan hoặc suy thận. Lưu ý những bệnh nhân đang điều trị bệnh tăng huyết áp hoặc suy tim, ví dụ thuốc lợi tiểu hoặc thuốc ức chế men chuyển.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Theo dõi thường xuyên chức năng gan, thận, máu. Giảm liều ở bệnh nhân suy gan hoặc suy thận. Lưu ý những bệnh nhân đang điều trị bệnh tăng huyết áp hoặc suy tim, ví dụ thuốc lợi tiểu hoặc thuốc ức chế men chuyển.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "09ed7bed-5e0e-4158-95b4-16ca50fde64b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Để giảm nguy cơ lắng đọng xanthin ở thận, bệnh nhân phải uống mỗi ngày 2-3 lít nước.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Để giảm nguy cơ lắng đọng xanthin ở thận, bệnh nhân phải uống mỗi ngày 2-3 lít nước.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "d83be653-fd6d-437b-9b91-d41112c737d6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Nên dùng trong khi điều trị ban đầu bệnh gout bằng colchicin hoặc các thuốc kháng viêm khác để tránh cơn gout cấp bùng phát trong tiếp tục điều trị Sadapron và nên dùng thêm các thuốc kháng viêm hoặc colchicin trong ít nhất một tháng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Nên dùng trong khi điều trị ban đầu bệnh gout bằng colchicin hoặc các thuốc kháng viêm khác để tránh cơn gout cấp bùng phát trong tiếp tục điều trị Sadapron và nên dùng thêm các thuốc kháng viêm hoặc colchicin trong ít nhất một tháng.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8805782e-1095-4d37-aa32-b01300d79641",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ảnh hưởng của thuốc: Điều trị đầy đủ bằng Sadapron sẽ làm tan khối sỏi thận lớn có khả năng ảnh hưởng đến đường niệu.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ảnh hưởng của thuốc: Điều trị đầy đủ bằng Sadapron sẽ làm tan khối sỏi thận lớn có khả năng ảnh hưởng đến đường niệu.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "beee0b5e-0561-4d64-9a77-6044fb32c091",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thuốc có chứa lactose: Trong một số loại đường, hãy báo cho bác sĩ trước khi dùng thuốc này.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thuốc có chứa lactose: Trong một số loại đường, hãy báo cho bác sĩ trước khi dùng thuốc này.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "da25b54d-d9ae-4455-a108-441fbe0ec051",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THỜI KỲ MANG THAI",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THỜI KỲ MANG THAI",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6abce329-36a9-4b66-95ee-11688b36c0bb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Không có bằng chứng độc nào trên thai nhi. Chỉ được dùng khi có chỉ định rõ ràng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Không có bằng chứng độc nào trên thai nhi. Chỉ được dùng khi có chỉ định rõ ràng.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9e8350ac-989c-4650-bce0-4d1462173f55",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THỜI KỲ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THỜI KỲ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "cec4f204-6916-42f7-bace-a7ed313391a9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Allopurinol và oxipurinol qua sữa người. Dùng thận trọng khi cho con bú.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Allopurinol và oxipurinol qua sữa người. Dùng thận trọng khi cho con bú.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "b54d701b-ec6c-4d2e-b74a-73add582991a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "07cc9bc7-dba9-451d-9d22-ace2f4b1db19",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tác dụng phụ thường gặp nhất của allopurinol là mẩn nổi (rát sẩn hoặc ngứa). Có thể gặp các phản ứng quá mẫn nghiêm trọng bao gồm hội chứng Lyell và hội chứng Stevens-Johnson và tử độc. Tên riêng allopurinol còn gây ra buồn nôn, nôn, rối loạn tiêu hóa, viêm dạ dày, rối loạn vị giác, mất bạch cầu hạt, tăng huyết áp, rụng tóc, ngủ gật, liệt dương, vú to ở nam giới, tiểu đường, rối loạn máu, sỏi thận, giảm bạch cầu, đau khớp và viêm mạch.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tác dụng phụ thường gặp nhất của allopurinol là mẩn nổi (rát sẩn hoặc ngứa). Có thể gặp các phản ứng quá mẫn nghiêm trọng bao gồm hội chứng Lyell và hội chứng Stevens-Johnson và tử độc. Tên riêng allopurinol còn gây ra buồn nôn, nôn, rối loạn tiêu hóa, viêm dạ dày, rối loạn vị giác, mất bạch cầu hạt, tăng huyết áp, rụng tóc, ngủ gật, liệt dương, vú to ở nam giới, tiểu đường, rối loạn máu, sỏi thận, giảm bạch cầu, đau khớp và viêm mạch.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5dc86447-88c1-4e11-9977-a6b9735e0bf5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rất hiếm gặp viêm thần kinh ngoại biên, rụng tóc, buồn nôn, nôn, đau bụng, tiêu chảy, nhức đầu, buồn ngủ và chóng mặt.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rất hiếm gặp viêm thần kinh ngoại biên, rụng tóc, buồn nôn, nôn, đau bụng, tiêu chảy, nhức đầu, buồn ngủ và chóng mặt.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9e661321-95d2-4190-a717-1f88e7cb63b8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "002c3ca6-641f-419a-826e-f5b2cc4ca7d5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC THUỐC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "aa74f5a6-5478-4f56-9d82-b28261892614",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tránh dùng đồng thời sadapron với thuốc kháng đông dẫn chất coumarin. Tuy nhiên, một số có thể dùng đồng thời với sự thận trọng đặc biệt. Trong trường hợp này, bác sĩ của bạn có thể thay đổi liều hoặc áp dụng biện pháp phòng ngừa. Nếu bạn sử dụng sadapron hãy báo cho bác sĩ hoặc dược sĩ biết nếu bạn đang dùng các thuốc khác, và nhất là những thuốc sau đây không: mercaptopurin, azathioprin, adenarabin, salicylat, các thuốc làm tăng acid uric niệu, chlorpropamid, các thuốc chống động kinh, thuốc kháng sinh, ampicillin, amoxicillin, cyclophosphamid, doxorubicin, bleomycin, procarbazin, mechlorethamin, cyclosporin, theophyllin.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tránh dùng đồng thời sadapron với thuốc kháng đông dẫn chất coumarin. Tuy nhiên, một số có thể dùng đồng thời với sự thận trọng đặc biệt. Trong trường hợp này, bác sĩ của bạn có thể thay đổi liều hoặc áp dụng biện pháp phòng ngừa. Nếu bạn sử dụng sadapron hãy báo cho bác sĩ hoặc dược sĩ biết nếu bạn đang dùng các thuốc khác, và nhất là những thuốc sau đây không: mercaptopurin, azathioprin, adenarabin, salicylat, các thuốc làm tăng acid uric niệu, chlorpropamid, các thuốc chống động kinh, thuốc kháng sinh, ampicillin, amoxicillin, cyclophosphamid, doxorubicin, bleomycin, procarbazin, mechlorethamin, cyclosporin, theophyllin.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9fbc921a-e3d7-4ddb-b199-e03f46be2988",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG CỦA THUỐC ĐẾN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC ĐẾN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "b0e1c411-8299-4572-bfc6-258829a9ee97",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Phản ứng bất lợi như buồn ngủ, chóng mặt và mất điều hòa có thể xảy ra ở những bệnh nhân dùng sadapron, những bệnh nhân cần phải được cảnh báo về việc lái xe, vận hành máy móc hoặc tham gia các hoạt động nguy hiểm khác cho đến khi nào sadapron không còn ảnh hưởng tới khả năng của họ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Phản ứng bất lợi như buồn ngủ, chóng mặt và mất điều hòa có thể xảy ra ở những bệnh nhân dùng sadapron, những bệnh nhân cần phải được cảnh báo về việc lái xe, vận hành máy móc hoặc tham gia các hoạt động nguy hiểm khác cho đến khi nào sadapron không còn ảnh hưởng tới khả năng của họ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8d104298-0143-4aaa-a9fb-beecca1d158f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6bfcec7d-77ad-478a-a53e-6e71b455970d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đã gặp quá liều do cố ý hoặc vô tình khi uống tới 20g allopurinol. Các triệu chứng bao gồm buồn nôn, tiêu chảy, chóng mặt, choáng váng. Nên điều trị hỗ trợ chung. Nước cần đầy đủ để duy trì sự lợi tiểu tối ưu giúp bài tiết allopurinol và các chất chuyển hóa của nó. Thẩm phân phúc mạc có thể cần thiết trong những trường hợp nặng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đã gặp quá liều do cố ý hoặc vô tình khi uống tới 20g allopurinol. Các triệu chứng bao gồm buồn nôn, tiêu chảy, chóng mặt, choáng váng. Nên điều trị hỗ trợ chung. Nước cần đầy đủ để duy trì sự lợi tiểu tối ưu giúp bài tiết allopurinol và các chất chuyển hóa của nó. Thẩm phân phúc mạc có thể cần thiết trong những trường hợp nặng.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ad01f759-b57e-40ee-80e8-c0762a4d5f18",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐIỀU KIỆN BẢO QUẢN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐIỀU KIỆN BẢO QUẢN:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Bảo quản nơi khô mát, tránh ánh sáng, nhiệt độ dưới 25°C.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Bảo quản nơi khô mát, tránh ánh sáng, nhiệt độ dưới 25°C.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "95b77dd4-440d-4bc4-9ba0-f14fad371281",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HẠN DÙNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HẠN DÙNG:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 5 năm kể từ ngày sản xuất.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 5 năm kể từ ngày sản xuất.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "75446150-b9cc-4c8b-ac59-8a9bba40c726",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TRÌNH BÀY:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TRÌNH BÀY:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9b2b8307-3931-40ce-bbe3-7830fcf8d6cb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON 100 TABLETS:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON 100 TABLETS:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 10 viên/vỉ, 5 vỉ/hộp.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 10 viên/vỉ, 5 vỉ/hộp.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "870362ea-b956-42ac-a754-9afc824da9ac",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SADAPRON 300 TABLETS:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SADAPRON 300 TABLETS:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " 10 viên/vỉ, 3 vỉ/hộp.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " 10 viên/vỉ, 3 vỉ/hộp.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "35787672-ae09-4a4d-8181-372b27d91b00",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TIÊU CHUẨN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TIÊU CHUẨN:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " TCCS",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " TCCS",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f29fdee0-76b2-4155-b24e-d9bb77e7c500",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "52de95a5-fe78-4e84-8323-596d15acf6ce",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Nếu cần thêm thông tin, xin hỏi ý kiến bác sĩ.",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "adce0f23-f0fe-47ba-97c4-a72482a512b7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Để xa tầm tay trẻ em.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Để xa tầm tay trẻ em.",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ac956172-745e-46dd-9dc9-4b4a917b1117",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thuốc này chỉ dùng theo sự kê đơn của thầy thuốc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thuốc này chỉ dùng theo sự kê đơn của thầy thuốc.",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ef7663ad-df97-4ed6-a14a-ef2b8bdd43cb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sản xuất bởi",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sản xuất bởi",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "16556865-cf18-4fdf-91bb-750cbdb40072",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "REMEDICA LTD.",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "REMEDICA LTD.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "bd999564-6255-4d74-be35-8ab98a4e3dc3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Aharnon Street, Limassol Industrial Estate 3056, Limassol - Síp",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Aharnon Street, Limassol Industrial Estate 3056, Limassol - Síp",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "871ff6da-8411-4cd4-9d21-c947ab8fc16b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "438b2a47-4a9d-808e-b5de-e594bdf1ad10"
+      },
+      "created_time": "2026-12-16T08:48:00.000Z",
+      "last_edited_time": "2026-12-16T08:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "www.remedica.eu",
+              "link": {
+                "url": "https://www.google.com/url?sa=E&q=http%3A%2F%2Fwww.remedica.eu"
+              }
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "www.remedica.eu",
+            "href": "https://www.google.com/url?sa=E&q=http%3A%2F%2Fwww.remedica.eu"
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-16T08:51:48.411Z"
+}
