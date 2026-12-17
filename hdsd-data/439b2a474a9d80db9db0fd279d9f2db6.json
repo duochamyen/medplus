@@ -3,7 +3,7 @@
     "object": "page",
     "id": "439b2a47-4a9d-80db-9db0-fd279d9f2db6",
     "created_time": "2026-12-17T08:19:00.000Z",
-    "last_edited_time": "2026-12-17T08:36:00.000Z",
+    "last_edited_time": "2026-12-17T09:10:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -13,7 +13,10 @@
       "id": "430d872b-594c-81c5-9384-00028979445f"
     },
     "cover": null,
-    "icon": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
     "parent": {
       "type": "data_source_id",
       "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
@@ -115,11 +118,29 @@
       "Biệt dược": {
         "id": "title",
         "type": "title",
-        "title": []
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐƯƠNG QUY BỔ HUYẾT P/H",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐƯƠNG QUY BỔ HUYẾT P/H",
+            "href": null
+          }
+        ]
       }
     },
-    "url": "https://app.notion.com/p/439b2a474a9d80db9db0fd279d9f2db6",
-    "public_url": "https://coral-monday-f3f.notion.site/439b2a474a9d80db9db0fd279d9f2db6",
+    "url": "https://app.notion.com/p/NG-QUY-B-HUY-T-P-H-439b2a474a9d80db9db0fd279d9f2db6",
+    "public_url": "https://coral-monday-f3f.notion.site/NG-QUY-B-HUY-T-P-H-439b2a474a9d80db9db0fd279d9f2db6",
     "archived": false
   },
   "blocks": [
@@ -147,7 +168,7 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-17T09:47:19.074Z"
+          "expiry_time": "2026-12-17T10:43:53.526Z"
         },
         "_proxy": true,
         "_blockId": "439b2a47-4a9d-80ba-9d69-d3120450e1db"
@@ -2596,5 +2617,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-17T08:47:25.822Z"
+  "synced_at": "2026-12-17T09:43:59.820Z"
 }
