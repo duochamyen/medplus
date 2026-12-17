@@ -1,0 +1,2589 @@
+{
+  "page": {
+    "object": "page",
+    "id": "439b2a47-4a9d-8007-acb0-d09712993240",
+    "created_time": "2026-12-17T03:04:00.000Z",
+    "last_edited_time": "2026-12-17T03:27:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": null
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dinatri uridin monophosphat \nDinatri cytidin monophosphat",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dinatri uridin monophosphat \nDinatri cytidin monophosphat",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "3mg + 5mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "3mg + 5mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nang cứng",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nang cứng",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HORNOL",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HORNOL",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/HORNOL-439b2a474a9d8007acb0d09712993240",
+    "public_url": "https://coral-monday-f3f.notion.site/HORNOL-439b2a474a9d8007acb0d09712993240",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-8007-89ee-cec72ff1ce74",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "external",
+        "external": {
+          "url": ""
+        }
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "33642296-8120-41f0-b3a1-3b72738125cb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "THUỐC BÁN THEO ĐƠN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THUỐC BÁN THEO ĐƠN",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "b8a0fd99-2e74-44e7-aff4-fc69a87a03f4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_1",
+      "heading_1": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HORNOL",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HORNOL",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-808a-9d89-db163400efb0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:17:00.000Z",
+      "last_edited_time": "2026-12-17T03:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LƯU Ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LƯU Ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "yellow_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "12d58cee-d5e4-4ad9-b2c0-88b2bf1aac4a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-808a-9d89-db163400efb0"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "d6faa586-46cf-4856-9c5e-e5edaa578aa1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-808a-9d89-db163400efb0"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu cần thêm thông tin xin hỏi ý kiến thầy thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu cần thêm thông tin xin hỏi ý kiến thầy thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "83592096-791f-45db-9034-4ab1507c5733",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-808a-9d89-db163400efb0"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chỉ dùng thuốc này theo sự kê đơn của thầy thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chỉ dùng thuốc này theo sự kê đơn của thầy thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "4af8561c-e1b0-45c1-a64f-e3be6857f1e5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:17:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d0-be50-fbdb3f75dfc9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4af8561c-e1b0-45c1-a64f-e3be6857f1e5"
+          },
+          "created_time": "2026-12-17T03:17:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi viên nang chứa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi viên nang chứa:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-807c-a950-c96e67363197",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4af8561c-e1b0-45c1-a64f-e3be6857f1e5"
+          },
+          "created_time": "2026-12-17T03:17:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dinatri uridin monophosphat ................... 3 mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dinatri uridin monophosphat ................... 3 mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80e3-9a53-c463f5bb8025",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4af8561c-e1b0-45c1-a64f-e3be6857f1e5"
+          },
+          "created_time": "2026-12-17T03:17:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dinatri cytidin monophosphat ................... 5 mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dinatri cytidin monophosphat ................... 5 mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8070-88be-e4c2216a4fd8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4af8561c-e1b0-45c1-a64f-e3be6857f1e5"
+          },
+          "created_time": "2026-12-17T03:17:00.000Z",
+          "last_edited_time": "2026-12-17T03:17:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược: Cellulose vi tinh thể, calci phosphat dibasic khan, talc, magnesi stearat, croscarmellose natri, silicon dioxyd.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược: Cellulose vi tinh thể, calci phosphat dibasic khan, talc, magnesi stearat, croscarmellose natri, silicon dioxyd.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "aae23e6e-2409-4ba2-ad3c-1586fc43db7e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:21:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-808c-b56c-ddf03672c25e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aae23e6e-2409-4ba2-ad3c-1586fc43db7e"
+          },
+          "created_time": "2026-12-17T03:21:00.000Z",
+          "last_edited_time": "2026-12-17T03:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HORNOL bao gồm 2 thành phần: Dinatri cytidin monophosphat và Dinatri uridin monophosphat cung cấp phosphat cần thiết cho những thành phần chính của bao myelin, giúp cho sự trưởng thành và tái sinh sợi trục mô thần kinh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HORNOL bao gồm 2 thành phần: Dinatri cytidin monophosphat và Dinatri uridin monophosphat cung cấp phosphat cần thiết cho những thành phần chính của bao myelin, giúp cho sự trưởng thành và tái sinh sợi trục mô thần kinh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8035-a7d1-c4e36964f750",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aae23e6e-2409-4ba2-ad3c-1586fc43db7e"
+          },
+          "created_time": "2026-12-17T03:21:00.000Z",
+          "last_edited_time": "2026-12-17T03:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dinatri cytidin monophosphat làm trung gian cho quá trình tổng hợp các lipid phức tạp là một thành phần cấu tạo màng tế bào thần kinh, đặc biệt sphingomyelin, tiền chất lớp bao myelin. Dinatri cytidin monophosphat cũng là tiền thân của các acid nucleic (ADN và ARN), là những yếu tố cơ bản của sự chuyển hóa tế bào như trong quá trình tổng hợp protein.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dinatri cytidin monophosphat làm trung gian cho quá trình tổng hợp các lipid phức tạp là một thành phần cấu tạo màng tế bào thần kinh, đặc biệt sphingomyelin, tiền chất lớp bao myelin. Dinatri cytidin monophosphat cũng là tiền thân của các acid nucleic (ADN và ARN), là những yếu tố cơ bản của sự chuyển hóa tế bào như trong quá trình tổng hợp protein.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-806e-8ada-e2edbe471bbf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aae23e6e-2409-4ba2-ad3c-1586fc43db7e"
+          },
+          "created_time": "2026-12-17T03:21:00.000Z",
+          "last_edited_time": "2026-12-17T03:21:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dinatri uridin monophosphat tác động như coenzym trong quá trình tổng hợp glycolipid của cấu trúc neuron và lớp bao myelin, bổ sung hoạt động của Dinatri cytidin monophosphat.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dinatri uridin monophosphat tác động như coenzym trong quá trình tổng hợp glycolipid của cấu trúc neuron và lớp bao myelin, bổ sung hoạt động của Dinatri cytidin monophosphat.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "a026cab4-2738-46dd-a867-e1f6a7b4472e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:22:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "f9146295-6b4d-40f7-a387-98881df1b4a4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a026cab4-2738-46dd-a867-e1f6a7b4472e"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:22:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không có dữ liệu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không có dữ liệu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e81319ee-1d03-4a6c-83b6-09465311fed6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:22:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8010-b425-f475358c5d92",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e81319ee-1d03-4a6c-83b6-09465311fed6"
+          },
+          "created_time": "2026-12-17T03:22:00.000Z",
+          "last_edited_time": "2026-12-17T03:22:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hỗ trợ điều trị các bệnh về thần kinh ngoại biên liên quan đến bệnh xương - khớp, chuyển hóa, nhiễm khuẩn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hỗ trợ điều trị các bệnh về thần kinh ngoại biên liên quan đến bệnh xương - khớp, chuyển hóa, nhiễm khuẩn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-806a-86bb-f2945dd03d1c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e81319ee-1d03-4a6c-83b6-09465311fed6"
+          },
+          "created_time": "2026-12-17T03:22:00.000Z",
+          "last_edited_time": "2026-12-17T03:22:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hỗ trợ điều trị chứng đau dây thần kinh mặt, dây thần kinh sinh ba, thần kinh gian sườn, đau lưng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hỗ trợ điều trị chứng đau dây thần kinh mặt, dây thần kinh sinh ba, thần kinh gian sườn, đau lưng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "7e5d9798-72c8-4c97-8f20-c0eb731b5fa1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:22:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8006-82c8-ddbcf8d6034d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7e5d9798-72c8-4c97-8f20-c0eb731b5fa1"
+          },
+          "created_time": "2026-12-17T03:22:00.000Z",
+          "last_edited_time": "2026-12-17T03:22:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá mẫn với bất cứ thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá mẫn với bất cứ thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "07ae11d2-b514-4b7a-bdf8-a3a1c66cba8d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LƯU Ý ĐẶC BIỆT VÀ THẬN TRỌNG KHI SỬ DỤNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LƯU Ý ĐẶC BIỆT VÀ THẬN TRỌNG KHI SỬ DỤNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80cd-8b3a-e48de62c9bd8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "07ae11d2-b514-4b7a-bdf8-a3a1c66cba8d"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng cho phụ nữ có thai. Thuốc không chống chỉ định dùng trong thai kỳ, nhưng phải có ý kiến của bác sỹ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng cho phụ nữ có thai. Thuốc không chống chỉ định dùng trong thai kỳ, nhưng phải có ý kiến của bác sỹ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d7-80d9-f1adf37c0c47",
+          "parent": {
+            "type": "block_id",
+            "block_id": "07ae11d2-b514-4b7a-bdf8-a3a1c66cba8d"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ em.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ em.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "8627f2b8-a5ed-4588-b503-1c7d54a2b198",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SỬ DỤNG CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SỬ DỤNG CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8076-972e-f0e478351f6a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8627f2b8-a5ed-4588-b503-1c7d54a2b198"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng cho phụ nữ mang thai.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng cho phụ nữ mang thai.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "fd02837b-b1d0-47ee-bc22-e04b7e827ccc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80f1-be97-c2b28ad860f1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd02837b-b1d0-47ee-bc22-e04b7e827ccc"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa được ghi nhận.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa được ghi nhận.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d7-a608-f6a10eebde8c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd02837b-b1d0-47ee-bc22-e04b7e827ccc"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho thầy thuốc các tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho thầy thuốc các tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "06a4a88f-afcf-4c61-bf24-de9afdf531f8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC ĐỘNG TRÊN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC ĐỘNG TRÊN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802c-8b86-e4bf4ba101cd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "06a4a88f-afcf-4c61-bf24-de9afdf531f8"
+          },
+          "created_time": "2026-12-17T03:23:00.000Z",
+          "last_edited_time": "2026-12-17T03:23:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không có.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không có.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "adc6cc86-66c2-4e28-9168-f03850bc0a1e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU LƯỢNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU LƯỢNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80be-9ca1-e2a5a848b26c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "adc6cc86-66c2-4e28-9168-f03850bc0a1e"
+          },
+          "created_time": "2026-12-17T03:24:00.000Z",
+          "last_edited_time": "2026-12-17T03:24:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người lớn: uống 1 - 2 viên x 2 lần/ ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người lớn: uống 1 - 2 viên x 2 lần/ ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-800e-8de0-ca272b884b1f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "adc6cc86-66c2-4e28-9168-f03850bc0a1e"
+          },
+          "created_time": "2026-12-17T03:24:00.000Z",
+          "last_edited_time": "2026-12-17T03:24:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em: uống 1 viên x 2 lần/ ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em: uống 1 viên x 2 lần/ ngày.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-80e4-80cd-fca5453583bd",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-800e-8de0-ca272b884b1f"
+              },
+              "created_time": "2026-12-17T03:24:00.000Z",
+              "last_edited_time": "2026-12-17T03:24:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Theo chỉ định của bác sỹ.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Theo chỉ định của bác sỹ.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "2dcc63aa-4ded-4b57-9744-e80e45b9720e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC THUỐC, CÁC DẠNG TƯƠNG TÁC KHÁC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC THUỐC, CÁC DẠNG TƯƠNG TÁC KHÁC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "b387143c-eda8-4b67-a5ca-7f5299304e7f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "2dcc63aa-4ded-4b57-9744-e80e45b9720e"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:24:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa được biết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa được biết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e0a6911a-8c20-4ddd-81d0-e1f55c4732a5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:24:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU - XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU - XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "39a81619-29e5-4bd6-bbf0-e19d8f142f11",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e0a6911a-8c20-4ddd-81d0-e1f55c4732a5"
+          },
+          "created_time": "2026-12-17T03:12:00.000Z",
+          "last_edited_time": "2026-12-17T03:24:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không dự đoán được xảy ra quá liều do hiếm gặp độc tính của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không dự đoán được xảy ra quá liều do hiếm gặp độc tính của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-8065-b365-ef3528c8c355",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:24:00.000Z",
+      "last_edited_time": "2026-12-17T03:25:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THÊM",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THÊM",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802f-ba9f-c889311abfdf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:26:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "ĐÓNG GÓI",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "ĐÓNG GÓI",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8075-896a-c4991ee168cf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 3 vỉ x 10 viên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 3 vỉ x 10 viên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8066-a2df-c8b2b1e137aa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 9 vỉ x 10 viên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 9 vỉ x 10 viên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80de-8ae4-ebeee9f06940",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "BẢO QUẢN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "BẢO QUẢN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nơi khô ráo, tránh ánh sáng, nhiệt độ không quá 30°C.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nơi khô ráo, tránh ánh sáng, nhiệt độ không quá 30°C.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802a-915b-cdb1c5924d0c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TIÊU CHUẨN CHẤT LƯỢNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tiêu chuẩn nhà sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tiêu chuẩn nhà sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80af-8a92-e51a2da8be1f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 36 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 36 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-801a-8979-d3dfd6ffb76c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sản xuất tại:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sản xuất tại:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM ĐẠT VI PHÚ (DAVIPHARM)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM ĐẠT VI PHÚ (DAVIPHARM)",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8044-af56-fd63830610ec",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lô M7A, Đường D17, Khu Công nghiệp Mỹ Phước 1, Phường Thới Hòa, Thị xã Bến Cát, Tỉnh Bình Dương, Việt Nam",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lô M7A, Đường D17, Khu Công nghiệp Mỹ Phước 1, Phường Thới Hòa, Thị xã Bến Cát, Tỉnh Bình Dương, Việt Nam",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ff-8f82-e1ba24b50db8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8065-b365-ef3528c8c355"
+          },
+          "created_time": "2026-12-17T03:25:00.000Z",
+          "last_edited_time": "2026-12-17T03:25:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tel: 0274.3567.687      Fax: 0274.3567.688",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tel: 0274.3567.687      Fax: 0274.3567.688",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "189473a2-c9e6-44e2-9782-eb77952f16f1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-8007-acb0-d09712993240"
+      },
+      "created_time": "2026-12-17T03:12:00.000Z",
+      "last_edited_time": "2026-12-17T03:25:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-17T03:35:45.885Z"
+}

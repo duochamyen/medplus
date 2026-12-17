@@ -1,0 +1,3969 @@
+{
+  "page": {
+    "object": "page",
+    "id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f",
+    "created_time": "2026-12-17T02:45:00.000Z",
+    "last_edited_time": "2026-12-17T03:04:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "👁️"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1KChkoPJk8LnSytDU3Ey4BmmF0tiOWmLl/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Fluorometholone acetate",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Fluorometholone acetate",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "5mg/5ml",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "5mg/5ml",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hỗn dịch nhỏ mắt",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hỗn dịch nhỏ mắt",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "NAVALDO",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "NAVALDO",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/NAVALDO-439b2a474a9d80a79c60d9df7b455c8f",
+    "public_url": "https://coral-monday-f3f.notion.site/NAVALDO-439b2a474a9d80a79c60d9df7b455c8f",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-800f-bef9-c6e20699d68e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T03:04:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-17T04:35:46.454Z"
+        },
+        "_proxy": true,
+        "_blockId": "439b2a47-4a9d-800f-bef9-c6e20699d68e"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "7450f3f7-820e-4ca9-a10c-f7fc00a7d3a1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:47:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx - Thuốc kê đơn ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx - Thuốc kê đơn ",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "4f1a5e74-331f-4d06-bb9e-67911630517f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:47:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HỖN DỊCH NHỎ MẮT",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HỖN DỊCH NHỎ MẮT",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "66e5f984-c960-42ce-93d5-347f642f76bb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:47:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_1",
+      "heading_1": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "NAVALDO",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "NAVALDO",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "035f2e72-e35f-474c-b36c-5f5a7365d310",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:47:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "FLUOROMETHOLONE ACETATE 0,1%",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "FLUOROMETHOLONE ACETATE 0,1%",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-807f-91b3-f37ebcbe0088",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:50:00.000Z",
+      "last_edited_time": "2026-12-17T02:50:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHÚ Ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHÚ Ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "yellow_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "8662c44a-6ce0-436c-a6e2-98100c47e51e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-807f-91b3-f37ebcbe0088"
+          },
+          "created_time": "2026-12-17T02:47:00.000Z",
+          "last_edited_time": "2026-12-17T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "THUỐC NÀY CHỈ DÙNG THEO ĐƠN THUỐC",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "THUỐC NÀY CHỈ DÙNG THEO ĐƠN THUỐC",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "2f53181d-1806-4318-9402-5e71665b1ac7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-807f-91b3-f37ebcbe0088"
+          },
+          "created_time": "2026-12-17T02:47:00.000Z",
+          "last_edited_time": "2026-12-17T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "THUỐC NHỎ MẮT. LẮC KỸ TRƯỚC KHI SỬ DỤNG",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "THUỐC NHỎ MẮT. LẮC KỸ TRƯỚC KHI SỬ DỤNG",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "ad12154a-8531-4bcc-8825-29f0c3556c2f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-807f-91b3-f37ebcbe0088"
+          },
+          "created_time": "2026-12-17T02:47:00.000Z",
+          "last_edited_time": "2026-12-17T02:50:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "ĐỂ XA TẦM TAY TRẺ EM. ĐỌC KỸ HƯỚNG DẪN SỬ DỤNG TRƯỚC KHI DÙNG",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "ĐỂ XA TẦM TAY TRẺ EM. ĐỌC KỸ HƯỚNG DẪN SỬ DỤNG TRƯỚC KHI DÙNG",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "dc328404-c774-4d5b-8621-8af933967ac5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:51:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80b5-9e05-c2b50da326fd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "dc328404-c774-4d5b-8621-8af933967ac5"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần dược chất:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần dược chất:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-809b-9a0f-e840b545d826",
+          "parent": {
+            "type": "block_id",
+            "block_id": "dc328404-c774-4d5b-8621-8af933967ac5"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi lọ 5 ml chứa: Fluorometholone acetate.........5 mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi lọ 5 ml chứa: Fluorometholone acetate.........5 mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-807f-868a-c2204cd688c6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "dc328404-c774-4d5b-8621-8af933967ac5"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần tá dược: Tyloxapol, hydroxyethyl cellulose, natri clorid, acid boric, natri borat, dinatri edetat, benzalkonium clorid, acid clohydric, natri hydroxyd, nước cất",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần tá dược: Tyloxapol, hydroxyethyl cellulose, natri clorid, acid boric, natri borat, dinatri edetat, benzalkonium clorid, acid clohydric, natri hydroxyd, nước cất",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "023a0f2d-4072-43d7-8763-ed869d35ec89",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:51:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fe-9c5a-fae0d9913c66",
+          "parent": {
+            "type": "block_id",
+            "block_id": "023a0f2d-4072-43d7-8763-ed869d35ec89"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hỗn dịch nhỏ mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hỗn dịch nhỏ mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d7-aa74-df6afa007c58",
+          "parent": {
+            "type": "block_id",
+            "block_id": "023a0f2d-4072-43d7-8763-ed869d35ec89"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hỗn dịch màu trắng, đóng trong lọ nhựa màu trắng vô khuẩn dung tích 5 ml, có bộ phận nhỏ giọt và nắp nhựa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hỗn dịch màu trắng, đóng trong lọ nhựa màu trắng vô khuẩn dung tích 5 ml, có bộ phận nhỏ giọt và nắp nhựa",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "b855220e-0bc7-4942-b602-902e1e39d29b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:51:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-807a-8e71-f4f98cfdc765",
+          "parent": {
+            "type": "block_id",
+            "block_id": "b855220e-0bc7-4942-b602-902e1e39d29b"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị các trường hợp viêm đáp ứng với steroid của kết mạc mí mắt, kết mạc nhãn cầu, giác mạc và phần phía trước nhãn cầu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị các trường hợp viêm đáp ứng với steroid của kết mạc mí mắt, kết mạc nhãn cầu, giác mạc và phần phía trước nhãn cầu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "cc08e635-1dfa-478d-8284-b2481e8a169a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:51:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU DÙNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-803c-bf33-da8455ccc2e3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8074-9778-d67142bec4c0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhỏ 1 - 2 giọt vào mắt bị tổn thương, 4 lần mỗi ngày. Trong 24 đến 48 giờ đầu, có thể tăng liều đến 2 giọt/lần, 2 giờ/lần. Hỏi ý kiến bác sĩ nếu các triệu chứng không cải thiện sau 2 tuần điều trị",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhỏ 1 - 2 giọt vào mắt bị tổn thương, 4 lần mỗi ngày. Trong 24 đến 48 giờ đầu, có thể tăng liều đến 2 giọt/lần, 2 giờ/lần. Hỏi ý kiến bác sĩ nếu các triệu chứng không cải thiện sau 2 tuần điều trị",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a7-8e9f-e767ef9af274",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8023-ad0a-cf422b8c50ce",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc chỉ dùng để nhỏ mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc chỉ dùng để nhỏ mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8013-b86a-d0e9de84ffcf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lắc kỹ trước khi dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lắc kỹ trước khi dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-804c-97f0-d4ed8a5666ee",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để tránh tạp nhiễm vào đầu nhỏ giọt và hỗn dịch thuốc, không để đầu nhỏ giọt của lọ thuốc tiếp xúc với mí mắt, vùng xung quanh hoặc bất cứ vật nào. Đậy nắp sau khi sử dụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để tránh tạp nhiễm vào đầu nhỏ giọt và hỗn dịch thuốc, không để đầu nhỏ giọt của lọ thuốc tiếp xúc với mí mắt, vùng xung quanh hoặc bất cứ vật nào. Đậy nắp sau khi sử dụng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80be-a353-c82780465d6c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bỏ kính áp tròng trước khi sử dụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bỏ kính áp tròng trước khi sử dụng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-800c-bb11-dc0ab425b48b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không kê đơn lần đầu nhiều hơn 20 ml, việc kê đơn dùng thuốc tiếp phải được đánh giá thêm",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không kê đơn lần đầu nhiều hơn 20 ml, việc kê đơn dùng thuốc tiếp phải được đánh giá thêm",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8053-8480-f250ffa6499f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "cc08e635-1dfa-478d-8284-b2481e8a169a"
+          },
+          "created_time": "2026-12-17T02:51:00.000Z",
+          "last_edited_time": "2026-12-17T02:51:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong trường hợp điều trị lâu dài, việc ngừng thuốc được thực hiện bằng cách giảm dần số lần sử dụng thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong trường hợp điều trị lâu dài, việc ngừng thuốc được thực hiện bằng cách giảm dần số lần sử dụng thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "65a86c09-7346-4ea4-81bb-a11e5c9e856c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:52:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8060-ac54-dcac0d23e887",
+          "parent": {
+            "type": "block_id",
+            "block_id": "65a86c09-7346-4ea4-81bb-a11e5c9e856c"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viêm biểu mô giác mạc cấp tính do ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viêm biểu mô giác mạc cấp tính do ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Herpes simplex",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Herpes simplex",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " (viêm giác mạc dạng cành cây), bệnh đậu mùa, thủy đậu và hầu hết các bệnh khác do virus gây ra ở kết mạc và giác mạc. Nhiễm ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " (viêm giác mạc dạng cành cây), bệnh đậu mùa, thủy đậu và hầu hết các bệnh khác do virus gây ra ở kết mạc và giác mạc. Nhiễm ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mycobacterium",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mycobacterium",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " ở mắt. Bệnh do nấm gây ra ở các tổ chức của mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " ở mắt. Bệnh do nấm gây ra ở các tổ chức của mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80dd-afda-f43f443e9490",
+          "parent": {
+            "type": "block_id",
+            "block_id": "65a86c09-7346-4ea4-81bb-a11e5c9e856c"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhiễm khuẩn sinh mủ ở mắt chưa được điều trị và các bệnh khác do vi sinh vật gây ra (khi sử dụng corticosteroid có thể che lấp hoặc làm trầm trọng hơn các triệu chứng của bệnh)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhiễm khuẩn sinh mủ ở mắt chưa được điều trị và các bệnh khác do vi sinh vật gây ra (khi sử dụng corticosteroid có thể che lấp hoặc làm trầm trọng hơn các triệu chứng của bệnh)",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80da-bc94-c211816b5e81",
+          "parent": {
+            "type": "block_id",
+            "block_id": "65a86c09-7346-4ea4-81bb-a11e5c9e856c"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân quá mẫn với fluorometholone acetate hoặc bất kỳ thành phần nào của thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân quá mẫn với fluorometholone acetate hoặc bất kỳ thành phần nào của thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:52:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8093-a76a-f9b05900ad58",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chỉ dùng để nhỏ mắt. Không dùng để tiêm vào mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chỉ dùng để nhỏ mắt. Không dùng để tiêm vào mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-801a-ba8d-cb55219a8f9c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc nhỏ mắt chứa corticosteroid không nên sử dụng trong thời gian dài hơn 1 tuần, trừ khi có sự giám sát chặt chẽ của bác sĩ nhãn khoa có kết hợp đo áp lực nội nhãn thường xuyên",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc nhỏ mắt chứa corticosteroid không nên sử dụng trong thời gian dài hơn 1 tuần, trừ khi có sự giám sát chặt chẽ của bác sĩ nhãn khoa có kết hợp đo áp lực nội nhãn thường xuyên",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80dc-a84a-f31e3417b233",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng corticosteroid kéo dài có thể gây tăng áp lực nội nhãn (IOP) với nguy cơ phát triển của bệnh glaucom và tổn thương dây thần kinh thị giác, làm giảm thị lực và các vấn đề về tầm nhìn, hình thành đục thủy tinh thể dưới bao sau và chậm lành vết thương. Sử dụng thuốc trong thời gian dài làm tăng nguy cơ nhiễm trùng thứ phát ở mắt do ức chế đáp ứng miễn dịch của cơ thể. Thận trọng khi sử dụng corticosteroid ở bệnh nhân có tiền sử tăng nhãn áp, phải kiểm tra nhãn áp thường xuyên",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng corticosteroid kéo dài có thể gây tăng áp lực nội nhãn (IOP) với nguy cơ phát triển của bệnh glaucom và tổn thương dây thần kinh thị giác, làm giảm thị lực và các vấn đề về tầm nhìn, hình thành đục thủy tinh thể dưới bao sau và chậm lành vết thương. Sử dụng thuốc trong thời gian dài làm tăng nguy cơ nhiễm trùng thứ phát ở mắt do ức chế đáp ứng miễn dịch của cơ thể. Thận trọng khi sử dụng corticosteroid ở bệnh nhân có tiền sử tăng nhãn áp, phải kiểm tra nhãn áp thường xuyên",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80e6-97e1-defc0b110e85",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng các thuốc steroid có thể che lấp hoặc làm nặng thêm tình trạng nhiễm trùng cấp tính không được điều trị ở mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng các thuốc steroid có thể che lấp hoặc làm nặng thêm tình trạng nhiễm trùng cấp tính không được điều trị ở mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ef-9654-f2e8bf9d845f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng steroid tại mắt có thể kéo dài thời gian điều trị và làm trầm trọng thêm các bệnh nhiễm virus trên mắt (bao gồm ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng steroid tại mắt có thể kéo dài thời gian điều trị và làm trầm trọng thêm các bệnh nhiễm virus trên mắt (bao gồm ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Herpes simplex",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Herpes simplex",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "). Thận trọng khi sử dụng corticosteroid trong điều trị cho bệnh nhân có tiền sử viêm giác mạc do ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "). Thận trọng khi sử dụng corticosteroid trong điều trị cho bệnh nhân có tiền sử viêm giác mạc do ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Herpes simplex",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Herpes simplex",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "; nếu cần thiết phải khám định kì bằng đèn khe",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "; nếu cần thiết phải khám định kì bằng đèn khe",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80b0-9f3b-ec16cd9b3e24",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "An toàn và hiệu quả của thuốc ở trẻ em dưới 2 tuổi chưa được thiết lập",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "An toàn và hiệu quả của thuốc ở trẻ em dưới 2 tuổi chưa được thiết lập",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80e7-8c0f-f5aa96125cec",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ee0d2ba3-6fdc-4446-9091-6244e212bb74"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:52:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Navaldo chứa benzalkonium clorid, có thể gây kích ứng mắt và làm biến màu của kính áp tròng mềm. Tránh tiếp xúc với kính áp tròng mềm. Tháo bỏ kính áp tròng trước khi nhỏ Navaldo và chờ ít nhất 15 phút sau khi nhỏ thuốc mới đeo kính áp tròng trở lại",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Navaldo chứa benzalkonium clorid, có thể gây kích ứng mắt và làm biến màu của kính áp tròng mềm. Tránh tiếp xúc với kính áp tròng mềm. Tháo bỏ kính áp tròng trước khi nhỏ Navaldo và chờ ít nhất 15 phút sau khi nhỏ thuốc mới đeo kính áp tròng trở lại",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "d7dd2e5b-3342-4ade-8d92-aaa5d3544756",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:53:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8063-82cc-d0d4f748b044",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d7dd2e5b-3342-4ade-8d92-aaa5d3544756"
+          },
+          "created_time": "2026-12-17T02:52:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-809b-8569-ccfc77e2ec14",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d7dd2e5b-3342-4ade-8d92-aaa5d3544756"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa có hoặc có rất ít dữ liệu về việc sử dụng fluorometholone ở phụ nữ có thai. Các nghiên cứu trên động vật đã cho thấy độc tính sinh sản của fluorometholone. Fluorometholone không được khuyến cáo sử dụng cho phụ nữ có thai",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa có hoặc có rất ít dữ liệu về việc sử dụng fluorometholone ở phụ nữ có thai. Các nghiên cứu trên động vật đã cho thấy độc tính sinh sản của fluorometholone. Fluorometholone không được khuyến cáo sử dụng cho phụ nữ có thai",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-809a-993f-ed5e8cc32ab7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d7dd2e5b-3342-4ade-8d92-aaa5d3544756"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ cho con bú",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ cho con bú",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a0-b15f-c99148d39e2a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d7dd2e5b-3342-4ade-8d92-aaa5d3544756"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa biết chắc liệu fluorometholone dùng tại chỗ ở mắt có bài tiết trong sữa mẹ hay không. Không nên sử dụng fluorometholone cho phụ nữ đang cho con bú",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa biết chắc liệu fluorometholone dùng tại chỗ ở mắt có bài tiết trong sữa mẹ hay không. Không nên sử dụng fluorometholone cho phụ nữ đang cho con bú",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "daed4140-9169-45fa-b1a8-6dd67185f3dc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:53:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80f1-a550-ccac6e9cf5f9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "daed4140-9169-45fa-b1a8-6dd67185f3dc"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khi nhỏ thuốc vào mắt có thể dẫn đến mờ mắt thoáng qua. Nếu tầm nhìn bị ảnh hưởng, không lái xe, sử dụng máy móc hoặc thực hiện bất cứ hoạt động nào, cho đến khi tầm nhìn trở lại rõ ràng và bạn chắc chắn có thể thực hiện các hoạt động này một cách an toàn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khi nhỏ thuốc vào mắt có thể dẫn đến mờ mắt thoáng qua. Nếu tầm nhìn bị ảnh hưởng, không lái xe, sử dụng máy móc hoặc thực hiện bất cứ hoạt động nào, cho đến khi tầm nhìn trở lại rõ ràng và bạn chắc chắn có thể thực hiện các hoạt động này một cách an toàn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ed07e54f-1589-4e0d-8ff9-5a89662a76e8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:53:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ad-9a4d-d855b0c4b68d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ed07e54f-1589-4e0d-8ff9-5a89662a76e8"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chưa có nghiên cứu về tương tác thuốc được thực hiện",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chưa có nghiên cứu về tương tác thuốc được thực hiện",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "8e796438-0a0c-415e-bbcd-90913bd2154e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:53:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8061-a468-e38de10c3e1d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tần suất được xác định là: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tần suất được xác định là: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " >1/100 và <1/10 bệnh nhân; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " >1/100 và <1/10 bệnh nhân; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "tần suất chưa xác định:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "tần suất chưa xác định:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Không thể ước tính từ dữ liệu có sẵn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Không thể ước tính từ dữ liệu có sẵn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8021-bb12-d80cb03bd3a2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ thống miễn dịch:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ thống miễn dịch:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tần suất chưa xác định: Quá mẫn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tần suất chưa xác định: Quá mẫn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ad-8812-ee58410f4549",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8017-96d1-e0cdd055cb60",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tăng áp lực nội nhãn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tăng áp lực nội nhãn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8091-8478-cc01389ac019",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tần suất chưa xác định:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tần suất chưa xác định:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Kích ứng mắt, sung huyết kết mạc/mắt, đau mắt, rối loạn thị giác, cảm giác có dị vật trong mắt, phù mi mắt, mờ mắt, chảy mủ ở mắt, ngứa mắt, tăng chảy nước mắt, phù mắt/sưng mắt, giãn đồng tử, đục thủy tinh thể (cả dưới bao sau), loét giác mạc, nhiễm trùng mắt (gồm nhiễm vi khuẩn, nấm và nhiễm virus), các vấn đề về tầm nhìn, viêm giác mạc đốm",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Kích ứng mắt, sung huyết kết mạc/mắt, đau mắt, rối loạn thị giác, cảm giác có dị vật trong mắt, phù mi mắt, mờ mắt, chảy mủ ở mắt, ngứa mắt, tăng chảy nước mắt, phù mắt/sưng mắt, giãn đồng tử, đục thủy tinh thể (cả dưới bao sau), loét giác mạc, nhiễm trùng mắt (gồm nhiễm vi khuẩn, nấm và nhiễm virus), các vấn đề về tầm nhìn, viêm giác mạc đốm",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8025-b3a9-ec9e786be839",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu hóa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu hóa:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tần suất chưa xác định: Loạn vị giác",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tần suất chưa xác định: Loạn vị giác",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-804a-848f-daadc1cf3d2f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Da và các mô dưới da:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Da và các mô dưới da:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tần suất chưa xác định: Phát ban",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tần suất chưa xác định: Phát ban",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c3-84ae-fd7f65b8bf16",
+          "parent": {
+            "type": "block_id",
+            "block_id": "8e796438-0a0c-415e-bbcd-90913bd2154e"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:53:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "a3155554-2242-43f7-885e-f1b0c271dff0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:53:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-806a-9410-e8d5283b1002",
+          "parent": {
+            "type": "block_id",
+            "block_id": "a3155554-2242-43f7-885e-f1b0c271dff0"
+          },
+          "created_time": "2026-12-17T02:53:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá liều khi sử dụng tại mắt thường không gây ra vấn đề nghiêm trọng. Nếu tình cờ nhỏ quá liều thuốc vào mắt, rửa sạch mắt bằng nước hoặc nước muối sinh lý. Nếu vô tình nuốt phải, uống nhiều nước để pha loãng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá liều khi sử dụng tại mắt thường không gây ra vấn đề nghiêm trọng. Nếu tình cờ nhỏ quá liều thuốc vào mắt, rửa sạch mắt bằng nước hoặc nước muối sinh lý. Nếu vô tình nuốt phải, uống nhiều nước để pha loãng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "5ac1bdad-712a-4609-991f-0e095cdf84c1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8074-9ebf-c3ab3e64efbe",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5ac1bdad-712a-4609-991f-0e095cdf84c1"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhóm dược lý trị liệu: Thuốc nhãn khoa, chống viêm, corticosteroid đơn lẻ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhóm dược lý trị liệu: Thuốc nhãn khoa, chống viêm, corticosteroid đơn lẻ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8029-98ba-d8b75633a695",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5ac1bdad-712a-4609-991f-0e095cdf84c1"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mã ATC: S01BA07",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mã ATC: S01BA07",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8086-a3f4-d56eb9edc0dd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5ac1bdad-712a-4609-991f-0e095cdf84c1"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Fluorometholone là một glucocorticoid tổng hợp, một dẫn xuất của desoxyprednisolone. Nó là một chất nằm trong nhóm các corticosteroid phổ biến được sử dụng để điều trị viêm ở mắt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Fluorometholone là một glucocorticoid tổng hợp, một dẫn xuất của desoxyprednisolone. Nó là một chất nằm trong nhóm các corticosteroid phổ biến được sử dụng để điều trị viêm ở mắt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8047-a024-c06bc18ad412",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5ac1bdad-712a-4609-991f-0e095cdf84c1"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Glucocorticoid liên kết với các thụ thể của tế bào chất và kiểm soát sự tổng hợp các chất trung gian gây nhiễm khuẩn do đó làm giảm các phản ứng viêm (sưng, lắng đọng fibrin, giãn mao mạch, di chuyển thực bào) và làm tăng sinh mao mạch, lắng đọng collagen và hình thành sẹo",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Glucocorticoid liên kết với các thụ thể của tế bào chất và kiểm soát sự tổng hợp các chất trung gian gây nhiễm khuẩn do đó làm giảm các phản ứng viêm (sưng, lắng đọng fibrin, giãn mao mạch, di chuyển thực bào) và làm tăng sinh mao mạch, lắng đọng collagen và hình thành sẹo",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8001-9cdc-ea7774551b65",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5ac1bdad-712a-4609-991f-0e095cdf84c1"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mặc dù, corticosteroid điều trị tại chỗ thường làm tăng áp lực nội nhãn cả ở mắt bình thường và mắt của bệnh nhân bị tăng nhãn áp, tuy nhiên, fluorometholone ít gây tăng áp lực nội nhãn hơn dexamethasone. Một nghiên cứu cho thấy sau sáu tuần điều trị với fluorometholone gây tăng áp lực nội nhãn ít hơn dexamethasone có ý nghĩa thống kê (dexamethasone gây tăng 9 mmHg, còn fluorometholone gây tăng 3 mmHg)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mặc dù, corticosteroid điều trị tại chỗ thường làm tăng áp lực nội nhãn cả ở mắt bình thường và mắt của bệnh nhân bị tăng nhãn áp, tuy nhiên, fluorometholone ít gây tăng áp lực nội nhãn hơn dexamethasone. Một nghiên cứu cho thấy sau sáu tuần điều trị với fluorometholone gây tăng áp lực nội nhãn ít hơn dexamethasone có ý nghĩa thống kê (dexamethasone gây tăng 9 mmHg, còn fluorometholone gây tăng 3 mmHg)",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "499aae35-1881-4ce1-baf2-357187790d45",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-804b-bb82-e9041bdac85c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "499aae35-1881-4ce1-baf2-357187790d45"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Fluorometholone hấp thu vào thủy dịch, giác mạc, đồng tử và thể mi. Nếu nhỏ thuốc nhiều lần, thuốc hấp thu vào toàn thân đáng kể",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Fluorometholone hấp thu vào thủy dịch, giác mạc, đồng tử và thể mi. Nếu nhỏ thuốc nhiều lần, thuốc hấp thu vào toàn thân đáng kể",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-8061-bd76-d7584711db34",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:54:00.000Z",
+      "last_edited_time": "2026-12-17T02:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THÊM",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THÊM",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8020-baf8-ebc7756b4ae6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "QUY CÁCH ĐÓNG GÓI",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "QUY CÁCH ĐÓNG GÓI",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8094-8c92-c423b6cf78e7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 1 lọ 5 ml",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 1 lọ 5 ml",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a2-9321-cec7838272da",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TIÊU CHUẨN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TIÊU CHUẨN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tiêu chuẩn cơ sở",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tiêu chuẩn cơ sở",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802f-99d5-da69eed32541",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fb-998e-f5bbed000eae",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "24 tháng kể từ ngày sản xuất. Sử dụng thuốc trong vòng 30 ngày sau khi mở nắp lần đầu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "24 tháng kể từ ngày sản xuất. Sử dụng thuốc trong vòng 30 ngày sau khi mở nắp lần đầu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8049-a2f1-d8f811d3b056",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sản xuất bởi: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sản xuất bởi: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "meraplion",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "meraplion",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c9-bf7d-fdcd4811ebcc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN TẬP ĐOÀN MERAP",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN TẬP ĐOÀN MERAP",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8070-a49b-d0f667a437dc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8061-bd76-d7584711db34"
+          },
+          "created_time": "2026-12-17T02:54:00.000Z",
+          "last_edited_time": "2026-12-17T02:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bá Khê, Tân Tiến, Văn Giang, Hưng Yên, Việt Nam",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bá Khê, Tân Tiến, Văn Giang, Hưng Yên, Việt Nam",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "bbf9ef12-1df7-4289-8d26-52f3b8bd59f8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80a7-9c60-d9df7b455c8f"
+      },
+      "created_time": "2026-12-17T02:47:00.000Z",
+      "last_edited_time": "2026-12-17T02:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-17T03:35:53.096Z"
+}
