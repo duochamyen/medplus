@@ -1,0 +1,4850 @@
+{
+  "page": {
+    "object": "page",
+    "id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08",
+    "created_time": "2026-12-17T07:27:00.000Z",
+    "last_edited_time": "2026-12-17T07:54:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💊"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/10Xi1fy3sgdHduEjvG79HROoHGiaxgEEQ/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Desloratadin",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Desloratadin",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "5mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "5mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén phân tán trong miệng",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén phân tán trong miệng",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DESLORATADIN ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DESLORATADIN ",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/DESLORATADIN-439b2a474a9d80ffb43cd440b5d8ff08",
+    "public_url": "https://coral-monday-f3f.notion.site/DESLORATADIN-439b2a474a9d80ffb43cd440b5d8ff08",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-808b-868f-e3a0e4051803",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:54:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-17T08:54:27.306Z"
+        },
+        "_proxy": true,
+        "_blockId": "439b2a47-4a9d-808b-868f-e3a0e4051803"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a9fcaabf-2ed7-4b58-bdbb-d4cb9fccb49b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:31:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_1",
+      "heading_1": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DESLORATADIN ODT 5",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DESLORATADIN ODT 5",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-8070-a430-fd845e45869e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:33:00.000Z",
+      "last_edited_time": "2026-12-17T07:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lưu ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lưu ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "yellow_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "d5a44ca7-eca1-464e-8a5a-47cda3976fa2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8070-a430-fd845e45869e"
+          },
+          "created_time": "2026-12-17T07:31:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "\"Để xa tầm tay trẻ em\"",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\"Để xa tầm tay trẻ em\"",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "3261c629-531d-43b7-ab70-6b12af0dc920",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-8070-a430-fd845e45869e"
+          },
+          "created_time": "2026-12-17T07:31:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "\"Đọc kỹ hướng dẫn sử dụng trước khi dùng\"",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\"Đọc kỹ hướng dẫn sử dụng trước khi dùng\"",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "f3b64876-ef1f-4d67-b15c-4fbd52690bc3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN CÔNG THỨC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN CÔNG THỨC",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802c-bf99-fc5a4fc4ee8d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "f3b64876-ef1f-4d67-b15c-4fbd52690bc3"
+          },
+          "created_time": "2026-12-17T07:33:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi viên nén phân tán trong miệng chứa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi viên nén phân tán trong miệng chứa:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-800f-a4e8-d798f664ea1a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "f3b64876-ef1f-4d67-b15c-4fbd52690bc3"
+          },
+          "created_time": "2026-12-17T07:33:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần dược chất:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần dược chất:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Desloratadin 5mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Desloratadin 5mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80b5-984f-d3a452a39b0f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "f3b64876-ef1f-4d67-b15c-4fbd52690bc3"
+          },
+          "created_time": "2026-12-17T07:33:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần tá dược:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần tá dược:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Amino methacrylate copolymer, mannitol, natri starch glycolat, crospovidon, hương trái cây, oxy sắt đỏ, acid citric monohydrat, natri bicarbonat, sucralose, cellulose vi tinh thể, silic dioxyd keo khan, talc, magnesi stearat.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Amino methacrylate copolymer, mannitol, natri starch glycolat, crospovidon, hương trái cây, oxy sắt đỏ, acid citric monohydrat, natri bicarbonat, sucralose, cellulose vi tinh thể, silic dioxyd keo khan, talc, magnesi stearat.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "957ba539-a59f-46f6-8ab3-8bc7ef50df1a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a2-9268-c9a9d90a84ca",
+          "parent": {
+            "type": "block_id",
+            "block_id": "957ba539-a59f-46f6-8ab3-8bc7ef50df1a"
+          },
+          "created_time": "2026-12-17T07:33:00.000Z",
+          "last_edited_time": "2026-12-17T07:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viên nén phân tán trong miệng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viên nén phân tán trong miệng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "62f48ca9-0fbb-4d90-8721-c498b38f6897",
+          "parent": {
+            "type": "block_id",
+            "block_id": "957ba539-a59f-46f6-8ab3-8bc7ef50df1a"
+          },
+          "created_time": "2026-12-17T07:31:00.000Z",
+          "last_edited_time": "2026-12-17T07:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mô tả:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mô tả:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Viên nén hình trụ, màu đỏ nhạt lốm đốm, thành, cạnh viên lành lặn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Viên nén hình trụ, màu đỏ nhạt lốm đốm, thành, cạnh viên lành lặn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "b33075eb-e9fa-4c75-a9a4-3680c1cc1cb6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c2-b366-f852f62744e5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "b33075eb-e9fa-4c75-a9a4-3680c1cc1cb6"
+          },
+          "created_time": "2026-12-17T07:34:00.000Z",
+          "last_edited_time": "2026-12-17T07:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Giảm triệu chứng trong bệnh viêm mũi dị ứng theo mùa ở bệnh nhân từ 2 tuổi trở lên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Giảm triệu chứng trong bệnh viêm mũi dị ứng theo mùa ở bệnh nhân từ 2 tuổi trở lên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-808a-8a4a-ef3bec60c4b1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "b33075eb-e9fa-4c75-a9a4-3680c1cc1cb6"
+          },
+          "created_time": "2026-12-17T07:34:00.000Z",
+          "last_edited_time": "2026-12-17T07:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Giảm triệu chứng trong bệnh viêm mũi dị ứng quanh năm ở bệnh nhân từ 6 tháng tuổi trở lên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Giảm triệu chứng trong bệnh viêm mũi dị ứng quanh năm ở bệnh nhân từ 6 tháng tuổi trở lên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3659d1f2-8883-44e0-beb6-311e429f6f48",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CÁCH DÙNG, LIỀU DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CÁCH DÙNG, LIỀU DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80bb-a42c-e062e8f1675b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3659d1f2-8883-44e0-beb6-311e429f6f48"
+          },
+          "created_time": "2026-12-17T07:34:00.000Z",
+          "last_edited_time": "2026-12-17T07:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Thuốc có thể uống cùng hoặc không cùng với bữa ăn. Đặt thuốc trên lưỡi và để cho viên thuốc rã ra trước khi nuốt. Có thể uống hoặc không uống với nước. Uống thuốc ngay khi bóc viên thuốc ra khỏi vỉ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Thuốc có thể uống cùng hoặc không cùng với bữa ăn. Đặt thuốc trên lưỡi và để cho viên thuốc rã ra trước khi nuốt. Có thể uống hoặc không uống với nước. Uống thuốc ngay khi bóc viên thuốc ra khỏi vỉ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3659d1f2-8883-44e0-beb6-311e429f6f48"
+          },
+          "created_time": "2026-12-17T07:34:00.000Z",
+          "last_edited_time": "2026-12-17T07:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-8054-ae77-d9f98d11a0b9",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70"
+              },
+              "created_time": "2026-12-17T07:34:00.000Z",
+              "last_edited_time": "2026-12-17T07:34:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Người lớn và trẻ em từ 12 tuổi trở lên: 5 mg/lần/ngày.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Người lớn và trẻ em từ 12 tuổi trở lên: 5 mg/lần/ngày.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-8025-a4db-c3847f03f583",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70"
+              },
+              "created_time": "2026-12-17T07:34:00.000Z",
+              "last_edited_time": "2026-12-17T07:34:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Trẻ em từ 6 đến 11 tuổi: 2,5 mg/lần/ ngày, nên dùng viên với hàm lượng phù hợp.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Trẻ em từ 6 đến 11 tuổi: 2,5 mg/lần/ ngày, nên dùng viên với hàm lượng phù hợp.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-8053-b286-caf207a21085",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70"
+              },
+              "created_time": "2026-12-17T07:34:00.000Z",
+              "last_edited_time": "2026-12-17T07:34:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Trẻ em dưới 6 tuổi: Khuyến cáo dùng dạng bào chế khác phù hợp với trẻ.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Trẻ em dưới 6 tuổi: Khuyến cáo dùng dạng bào chế khác phù hợp với trẻ.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-8015-9e41-dea8de8b6ddc",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70"
+              },
+              "created_time": "2026-12-17T07:34:00.000Z",
+              "last_edited_time": "2026-12-17T07:34:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Bệnh nhân suy gan hoặc suy thận: Liều khuyến cáo: 5mg, uống cách ngày. Chưa có dữ liệu về liều dùng cho trẻ suy gan hoặc suy thận.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Bệnh nhân suy gan hoặc suy thận: Liều khuyến cáo: 5mg, uống cách ngày. Chưa có dữ liệu về liều dùng cho trẻ suy gan hoặc suy thận.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-805f-a827-f6df92c70c8d",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80b0-933f-fcf75ecceb70"
+              },
+              "created_time": "2026-12-17T07:34:00.000Z",
+              "last_edited_time": "2026-12-17T07:34:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Người cao tuổi: Các nghiên cứu lâm sàng không có đủ số lượng người tham gia từ 65 tuổi trở lên để xác định sự khác biệt về đáp ứng của người cao tuổi so với người trẻ. Nhìn chung, thận trọng khi chọn liều cho người cao tuổi do thường có suy giảm chức năng gan, thận, tim, mắc nhiều bệnh và sử dụng đồng thời nhiều thuốc.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Người cao tuổi: Các nghiên cứu lâm sàng không có đủ số lượng người tham gia từ 65 tuổi trở lên để xác định sự khác biệt về đáp ứng của người cao tuổi so với người trẻ. Nhìn chung, thận trọng khi chọn liều cho người cao tuổi do thường có suy giảm chức năng gan, thận, tim, mắc nhiều bệnh và sử dụng đồng thời nhiều thuốc.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "595b2a54-6d92-4764-9528-dfc9d6201ac1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:35:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8025-94ea-d61c2c50c95e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "595b2a54-6d92-4764-9528-dfc9d6201ac1"
+          },
+          "created_time": "2026-12-17T07:35:00.000Z",
+          "last_edited_time": "2026-12-17T07:35:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá mẫn với desloratadin, loratadin hoặc với bất kì thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá mẫn với desloratadin, loratadin hoặc với bất kì thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "6fc6b347-fcb8-474f-ac1f-b8ef2495f5f5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "453e4368-5421-4b93-910d-f11fcec43534",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6fc6b347-fcb8-474f-ac1f-b8ef2495f5f5"
+          },
+          "created_time": "2026-12-17T07:31:00.000Z",
+          "last_edited_time": "2026-12-17T07:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đã có báo cáo về phản ứng quá mẫn (bao gồm phát ban, ngứa, mày đay, phù, khó thở) và phản ứng phản vệ khi uống desloratadin. Nếu xuất hiện các triệu chứng trên, ngừng dùng desloratadin và điều trị thay thế thích hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đã có báo cáo về phản ứng quá mẫn (bao gồm phát ban, ngứa, mày đay, phù, khó thở) và phản ứng phản vệ khi uống desloratadin. Nếu xuất hiện các triệu chứng trên, ngừng dùng desloratadin và điều trị thay thế thích hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "daa353c3-3e34-451e-be88-fcabb0878c49",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:38:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SỬ DỤNG CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SỬ DỤNG CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8014-8a87-dbadfd287caa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "daa353c3-3e34-451e-be88-fcabb0878c49"
+          },
+          "created_time": "2026-12-17T07:37:00.000Z",
+          "last_edited_time": "2026-12-17T07:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thời kỳ mang thai:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thời kỳ mang thai:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8039-97cd-cf6ecae9304c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "daa353c3-3e34-451e-be88-fcabb0878c49"
+          },
+          "created_time": "2026-12-17T07:37:00.000Z",
+          "last_edited_time": "2026-12-17T07:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin không gây độc tính trên phôi thai chuột ở liều lên đến 48 mg/kg/ngày và trên phôi thai thỏ ở liều lên đến 60 mg/kg/ngày. Trong một nghiên cứu đơn lẻ, số lượng trứng không làm tổ tăng và số lượng trứng làm tổ, hình thành thai giảm đáng chú ý ở chuột với liều 24 mg/kg/ngày. Đã có báo cáo về chó sơ sinh nhẹ cân và phản ứng chậm ở liều 9 mg/kg/ngày trở lên. Desloratadin không ảnh hưởng đến sự phát triển của chó con ở liều 3 mg/kg/ngày. Tuy nhiên, chưa có nghiên cứu đầy đủ và kiểm soát tốt về sử dụng desloratadin trên phụ nữ có thai. Do các nghiên cứu về sinh sản trên động vật không phải lúc nào cũng dự đoán được ảnh hưởng trên người, desloratadin chỉ nên sử dụng trên phụ nữ mang thai khi cần thiết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin không gây độc tính trên phôi thai chuột ở liều lên đến 48 mg/kg/ngày và trên phôi thai thỏ ở liều lên đến 60 mg/kg/ngày. Trong một nghiên cứu đơn lẻ, số lượng trứng không làm tổ tăng và số lượng trứng làm tổ, hình thành thai giảm đáng chú ý ở chuột với liều 24 mg/kg/ngày. Đã có báo cáo về chó sơ sinh nhẹ cân và phản ứng chậm ở liều 9 mg/kg/ngày trở lên. Desloratadin không ảnh hưởng đến sự phát triển của chó con ở liều 3 mg/kg/ngày. Tuy nhiên, chưa có nghiên cứu đầy đủ và kiểm soát tốt về sử dụng desloratadin trên phụ nữ có thai. Do các nghiên cứu về sinh sản trên động vật không phải lúc nào cũng dự đoán được ảnh hưởng trên người, desloratadin chỉ nên sử dụng trên phụ nữ mang thai khi cần thiết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8048-b39c-e957be55ec21",
+          "parent": {
+            "type": "block_id",
+            "block_id": "daa353c3-3e34-451e-be88-fcabb0878c49"
+          },
+          "created_time": "2026-12-17T07:37:00.000Z",
+          "last_edited_time": "2026-12-17T07:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thời kỳ cho con bú:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thời kỳ cho con bú:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fe-a363-c4d5bcdc6108",
+          "parent": {
+            "type": "block_id",
+            "block_id": "daa353c3-3e34-451e-be88-fcabb0878c49"
+          },
+          "created_time": "2026-12-17T07:37:00.000Z",
+          "last_edited_time": "2026-12-17T07:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin qua được sữa mẹ. Vì vậy, cần cân nhắc giữa lợi ích của thuốc đối với bà mẹ và nguy cơ trên trẻ bú mẹ, để đưa ra quyết định ngừng uống desloratadin hoặc ngừng cho con bú.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin qua được sữa mẹ. Vì vậy, cần cân nhắc giữa lợi ích của thuốc đối với bà mẹ và nguy cơ trên trẻ bú mẹ, để đưa ra quyết định ngừng uống desloratadin hoặc ngừng cho con bú.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "7d168ad2-83b3-4007-a69b-79378beee07b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:39:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE VÀ VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8078-8b5b-fde741879d62",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7d168ad2-83b3-4007-a69b-79378beee07b"
+          },
+          "created_time": "2026-12-17T07:39:00.000Z",
+          "last_edited_time": "2026-12-17T07:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dựa trên các thử nghiệm lâm sàng, thuốc không có ảnh hưởng hoặc không ảnh hưởng đáng kể lên khả năng lái xe và vận hành máy móc. Bệnh nhân có thể gặp phải tình trạng ngủ gà. Tuy nhiên, do sự khác biệt giữa các cá thể trong đáp ứng với thuốc, khuyến cáo bệnh nhân không lái xe hoặc vận hành máy móc cho tới khi biết rõ đáp ứng của chính họ đối với thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dựa trên các thử nghiệm lâm sàng, thuốc không có ảnh hưởng hoặc không ảnh hưởng đáng kể lên khả năng lái xe và vận hành máy móc. Bệnh nhân có thể gặp phải tình trạng ngủ gà. Tuy nhiên, do sự khác biệt giữa các cá thể trong đáp ứng với thuốc, khuyến cáo bệnh nhân không lái xe hoặc vận hành máy móc cho tới khi biết rõ đáp ứng của chính họ đối với thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:40:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ CỦA THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-801d-bc90-fd4a62eddb97",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a"
+          },
+          "created_time": "2026-12-17T07:40:00.000Z",
+          "last_edited_time": "2026-12-17T07:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tương tác của thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tương tác của thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80e6-8b0b-fc4657b716ad",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a"
+          },
+          "created_time": "2026-12-17T07:40:00.000Z",
+          "last_edited_time": "2026-12-17T07:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc ức chế cytochrom P450 3A4: Trong các nghiên cứu lâm sàng có đối chứng sử dụng đồng thời desloratadin với ketoconazol, erythromycin, azithromycin, nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương tăng lên nhưng không có thay đổi lâm sàng liên quan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc ức chế cytochrom P450 3A4: Trong các nghiên cứu lâm sàng có đối chứng sử dụng đồng thời desloratadin với ketoconazol, erythromycin, azithromycin, nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương tăng lên nhưng không có thay đổi lâm sàng liên quan.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a2-ab1a-e9a38c6afc63",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a"
+          },
+          "created_time": "2026-12-17T07:40:00.000Z",
+          "last_edited_time": "2026-12-17T07:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Fluoxetin: Trong các nghiên cứu lâm sàng có đối chứng, sử dụng đồng thời desloratadin và fluoxetin (thuốc ức chế tái hấp thu chọn lọc serotonin) làm tăng nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương nhưng không có thay đổi lâm sàng liên quan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Fluoxetin: Trong các nghiên cứu lâm sàng có đối chứng, sử dụng đồng thời desloratadin và fluoxetin (thuốc ức chế tái hấp thu chọn lọc serotonin) làm tăng nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương nhưng không có thay đổi lâm sàng liên quan.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-806b-8114-f367038f9955",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a"
+          },
+          "created_time": "2026-12-17T07:40:00.000Z",
+          "last_edited_time": "2026-12-17T07:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cimetidin: Trong các nghiên cứu lâm sàng có đối chứng, sử dụng đồng thời desloratadin và cimetidin (thuốc kháng histamin H2) làm tăng nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương nhưng không có thay đổi lâm sàng liên quan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cimetidin: Trong các nghiên cứu lâm sàng có đối chứng, sử dụng đồng thời desloratadin và cimetidin (thuốc kháng histamin H2) làm tăng nồng độ desloratadin và 3 hydroxy desloratadin trong huyết tương nhưng không có thay đổi lâm sàng liên quan.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8099-8132-eb2cfd876c72",
+          "parent": {
+            "type": "block_id",
+            "block_id": "fd310585-8ac8-42fb-a7d0-4597b5e1746a"
+          },
+          "created_time": "2026-12-17T07:40:00.000Z",
+          "last_edited_time": "2026-12-17T07:40:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tương kỵ của thuốc:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tương kỵ của thuốc:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn thuốc này với các thuốc khác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn thuốc này với các thuốc khác.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:42:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d5-bce9-c4cf8b41bb39",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp, 1/100<ADR < 1/10:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp, 1/100<ADR < 1/10:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80dc-a4ad-c5aa6edeb2d1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ thần kinh: Nhức đầu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ thần kinh: Nhức đầu.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8015-b0f4-f65316850bf9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ tiêu hóa: Khô miệng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ tiêu hóa: Khô miệng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8013-857c-fcdeb70aadba",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chung: Mệt mỏi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chung: Mệt mỏi.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80f4-b2a5-eda90ba2233c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm gặp, ADR < 1/10000:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm gặp, ADR < 1/10000:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fc-844e-f17770dfc51f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tâm thần: Ảo giác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tâm thần: Ảo giác.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8085-b604-c79c067c9684",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ thần kinh: Chóng mặt, ngủ gà, mất ngủ, tăng động, co giật.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ thần kinh: Chóng mặt, ngủ gà, mất ngủ, tăng động, co giật.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80e6-97a2-d53b11f239c9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tim: Nhịp tim nhanh, đánh trống ngực.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tim: Nhịp tim nhanh, đánh trống ngực.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80b4-a29d-d304d47bc2a5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tiêu hóa: Đau bụng, buồn nôn, nôn, khó tiêu, tiêu chảy.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tiêu hóa: Đau bụng, buồn nôn, nôn, khó tiêu, tiêu chảy.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-801e-b838-cb1baf368b7a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn gan mật: Tăng men gan, tăng bilirubin, viêm gan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn gan mật: Tăng men gan, tăng bilirubin, viêm gan.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c7-9ca9-ff9343b8446f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn cơ xương khớp và các mô liên kết: Đau cơ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn cơ xương khớp và các mô liên kết: Đau cơ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8027-adcf-d5a165990c7a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chung: Phản ứng quá mẫn (phản vệ, phù mạch, khó thở...).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chung: Phản ứng quá mẫn (phản vệ, phù mạch, khó thở...).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8015-b0f0-c75e7ae0df5d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:42:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tần suất không rõ (không xác định được trên dữ liệu hiện có):",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tần suất không rõ (không xác định được trên dữ liệu hiện có):",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8055-a181-e429fe195dcb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chuyển hóa và dinh dưỡng: Tăng thèm ăn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chuyển hóa và dinh dưỡng: Tăng thèm ăn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a4-8aaf-e7a5c38052e9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tâm thần: Hành vi bất thường, gây sự.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tâm thần: Hành vi bất thường, gây sự.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8060-8337-f0e974c101b7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tim: Kéo dài khoảng QT.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tim: Kéo dài khoảng QT.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80d7-bada-f7528f83d5bd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn gan mật: Vàng da.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn gan mật: Vàng da.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80aa-a3ff-c942d0737888",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:42:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn cơ xương khớp và các mô liên kết: Nhạy cảm ánh sáng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn cơ xương khớp và các mô liên kết: Nhạy cảm ánh sáng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ad-8bce-effd324124cf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:42:00.000Z",
+          "last_edited_time": "2026-12-17T07:42:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hướng dẫn cách xử trí tác dụng không mong muốn:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hướng dẫn cách xử trí tác dụng không mong muốn:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "439b2a47-4a9d-8010-8db3-db3b8e585aa0",
+              "parent": {
+                "type": "block_id",
+                "block_id": "439b2a47-4a9d-80ad-8bce-effd324124cf"
+              },
+              "created_time": "2026-12-17T07:41:00.000Z",
+              "last_edited_time": "2026-12-17T07:42:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Ngừng thuốc và điều trị thay thế nếu cần.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Ngừng thuốc và điều trị thay thế nếu cần.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-808a-8dd5-c015e9bf88fa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "aa0f387d-b3db-4ea9-ab94-f221ff9a134c"
+          },
+          "created_time": "2026-12-17T07:41:00.000Z",
+          "last_edited_time": "2026-12-17T07:41:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sỹ hoặc dược sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sỹ hoặc dược sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "93b1bc37-4c50-47ec-aba0-1339dbd55d00",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:43:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c4-bc93-e250cb0b991b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "93b1bc37-4c50-47ec-aba0-1339dbd55d00"
+          },
+          "created_time": "2026-12-17T07:43:00.000Z",
+          "last_edited_time": "2026-12-17T07:43:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá liều:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá liều:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Các tác dụng bất lợi liên quan đến quá liều tương tự như các tác dụng bất lợi ở liều điều trị, nhưng mức độ có thể nặng hơn. Trong một thử nghiệm lâm sàng nhiều liều, với liều desloratadin 45mg (gấp 9 lần liều thường dùng), không quan sát được các triệu chứng lâm sàng liên quan.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Các tác dụng bất lợi liên quan đến quá liều tương tự như các tác dụng bất lợi ở liều điều trị, nhưng mức độ có thể nặng hơn. Trong một thử nghiệm lâm sàng nhiều liều, với liều desloratadin 45mg (gấp 9 lần liều thường dùng), không quan sát được các triệu chứng lâm sàng liên quan.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c3-96f0-ccffb1f780c7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "93b1bc37-4c50-47ec-aba0-1339dbd55d00"
+          },
+          "created_time": "2026-12-17T07:43:00.000Z",
+          "last_edited_time": "2026-12-17T07:44:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách xử trí:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách xử trí:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Trong trường hợp quá liều, xem xét các biện pháp để loại bỏ desloratadin chưa được hấp thu trong dạ dày. Điều trị hỗ trợ và điều trị triệu chứng nếu cần. Không loại được desloratadin bằng thẩm phân máu, không rõ có loại được desloratadin bằng thẩm phân màng bụng không.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Trong trường hợp quá liều, xem xét các biện pháp để loại bỏ desloratadin chưa được hấp thu trong dạ dày. Điều trị hỗ trợ và điều trị triệu chứng nếu cần. Không loại được desloratadin bằng thẩm phân máu, không rõ có loại được desloratadin bằng thẩm phân màng bụng không.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "d585eaed-9017-4d90-b874-e674c200dfc4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:45:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-807c-93a9-cf03972ae2e0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:44:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhóm dược lý: thuốc kháng histamin - thuốc kháng H1, mã ATC:R06AX27",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhóm dược lý: thuốc kháng histamin - thuốc kháng H1, mã ATC:R06AX27",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a7-ae15-fe6ca6c894e0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cơ chế hoạt động",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cơ chế hoạt động",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-805d-9862-fbe2969f5913",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin là thuốc kháng histamin, ít có tác dụng ức chế thần kinh trung ương, có tác dụng kéo dài với hoạt tính kháng chọn lọc receptor H1 ngoại biên. Sau khi uống, desloratadin kháng chọn lọc receptor H1 ngoại biên do desloratadin khó thâm nhập vào hệ thần kinh trung ương.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin là thuốc kháng histamin, ít có tác dụng ức chế thần kinh trung ương, có tác dụng kéo dài với hoạt tính kháng chọn lọc receptor H1 ngoại biên. Sau khi uống, desloratadin kháng chọn lọc receptor H1 ngoại biên do desloratadin khó thâm nhập vào hệ thần kinh trung ương.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-801b-a21f-ca307d6eb118",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin đã được chứng minh có đặc tính chống dị ứng từ các nghiên cứu in vitro, bao gồm: ức chế sự giải phóng các cytokin tiền viêm như IL-4, IL-6, IL-8 và IL-13 từ tế bào mast của người, cũng như ức chế sự biểu hiện của P- selectin trên tế bào nội mạc. Sự liên quan lâm sàng của những quan sát này vẫn đang được xác nhận.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin đã được chứng minh có đặc tính chống dị ứng từ các nghiên cứu in vitro, bao gồm: ức chế sự giải phóng các cytokin tiền viêm như IL-4, IL-6, IL-8 và IL-13 từ tế bào mast của người, cũng như ức chế sự biểu hiện của P- selectin trên tế bào nội mạc. Sự liên quan lâm sàng của những quan sát này vẫn đang được xác nhận.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-806f-bc80-efc39aaeb89c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiệu quả lâm sàng và an toàn",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiệu quả lâm sàng và an toàn",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8021-b2f7-d43e0a665ba5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong một thử nghiệm lâm sàng đa liều, dùng 20 mg desloratadin / ngày trong 14 ngày, không thấy có tác dụng lên tim mạch liên quan đến thống kê hoặc lâm sàng. Trong một thử nghiệm dược lý lâm sàng sử dụng liều 45 mg desloratadin / ngày (gấp 9 lần liều lâm sàng) trong 10 ngày không thấy kéo dài khoảng QTc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong một thử nghiệm lâm sàng đa liều, dùng 20 mg desloratadin / ngày trong 14 ngày, không thấy có tác dụng lên tim mạch liên quan đến thống kê hoặc lâm sàng. Trong một thử nghiệm dược lý lâm sàng sử dụng liều 45 mg desloratadin / ngày (gấp 9 lần liều lâm sàng) trong 10 ngày không thấy kéo dài khoảng QTc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8098-89ca-e23177017a26",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không có thay đổi liên quan đến lâm sàng về nồng độ trong huyết tương của desloratadin được quan sát trong các thử nghiệm tương tác với ketoconazol và erythromycin đa liều.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không có thay đổi liên quan đến lâm sàng về nồng độ trong huyết tương của desloratadin được quan sát trong các thử nghiệm tương tác với ketoconazol và erythromycin đa liều.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8083-9d4a-d3354ba47a0f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin khó thâm nhập vào hệ thần kinh trung ương. Trong các thử nghiệm lâm sàng có kiểm soát, với liều khuyến cáo là 5 mg / ngày, tỷ lệ ngủ gà tương đương so với giả dược. Desloratadin dùng với liều đơn 7,5 mg / ngày, không ảnh hưởng đến biểu hiện tâm thần vận động trong các thử nghiệm lâm sàng. Trong một nghiên cứu đơn liều được thực hiện ở người lớn, desloratadin 5 mg không ảnh hưởng đến giới hạn chuẩn của quy trình bay, bao gồm không làm tăng mức độ của cơn buồn ngủ chủ quan hoặc không ảnh hưởng đến các bài tập liên quan đến bay.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin khó thâm nhập vào hệ thần kinh trung ương. Trong các thử nghiệm lâm sàng có kiểm soát, với liều khuyến cáo là 5 mg / ngày, tỷ lệ ngủ gà tương đương so với giả dược. Desloratadin dùng với liều đơn 7,5 mg / ngày, không ảnh hưởng đến biểu hiện tâm thần vận động trong các thử nghiệm lâm sàng. Trong một nghiên cứu đơn liều được thực hiện ở người lớn, desloratadin 5 mg không ảnh hưởng đến giới hạn chuẩn của quy trình bay, bao gồm không làm tăng mức độ của cơn buồn ngủ chủ quan hoặc không ảnh hưởng đến các bài tập liên quan đến bay.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8026-bfe8-fd86bbb54d88",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong các thử nghiệm dược lý lâm sàng, phối hợp desloratadin với rượu không làm tăng tác dụng làm giảm khả năng hoạt động của rượu đến người uống hoặc tăng buồn ngủ. Không có sự khác biệt đáng kể đã được tìm thấy trong các kết quả thử nghiệm tâm thần giữa nhóm desloratadin và nhóm giả dược, cho dù dùng desloratadin một mình hoặc với rượu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong các thử nghiệm dược lý lâm sàng, phối hợp desloratadin với rượu không làm tăng tác dụng làm giảm khả năng hoạt động của rượu đến người uống hoặc tăng buồn ngủ. Không có sự khác biệt đáng kể đã được tìm thấy trong các kết quả thử nghiệm tâm thần giữa nhóm desloratadin và nhóm giả dược, cho dù dùng desloratadin một mình hoặc với rượu.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-800b-aa4a-f29830603d6e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ở những bệnh nhân bị viêm mũi dị ứng, desloratadin có hiệu quả trong việc làm giảm các triệu chứng như hắt hơi, chảy nước mũi và ngứa, cũng như ngứa mắt, chảy nước mắt và đỏ mắt, ngứa vòm miệng. Desloratadin kiểm soát triệu chứng hiệu quả trong 24 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ở những bệnh nhân bị viêm mũi dị ứng, desloratadin có hiệu quả trong việc làm giảm các triệu chứng như hắt hơi, chảy nước mũi và ngứa, cũng như ngứa mắt, chảy nước mắt và đỏ mắt, ngứa vòm miệng. Desloratadin kiểm soát triệu chứng hiệu quả trong 24 giờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80a4-8c25-c55475111287",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8022-9b9e-c04886b0e2b7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d585eaed-9017-4d90-b874-e674c200dfc4"
+          },
+          "created_time": "2026-12-17T07:45:00.000Z",
+          "last_edited_time": "2026-12-17T07:45:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiệu quả của desloratadin chưa được chứng minh rõ ràng trong các thử nghiệm với bệnh nhân vị thành niên từ 12 đến 17 tuổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiệu quả của desloratadin chưa được chứng minh rõ ràng trong các thử nghiệm với bệnh nhân vị thành niên từ 12 đến 17 tuổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "0483c686-1ba9-49aa-9431-dddcdc513f6a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:31:00.000Z",
+      "last_edited_time": "2026-12-17T07:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8041-879c-f8d92b1351cb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:47:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hấp thu",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hấp thu",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80c7-b718-e47e630f1532",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nồng độ desloratadin trong huyết tương có thể xuất hiện trong vòng 30 phút sau khi uống.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nồng độ desloratadin trong huyết tương có thể xuất hiện trong vòng 30 phút sau khi uống.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80cc-8b99-d5663da10f0c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin được hấp thu tốt, thời gian đạt nồng độ tối đa khoảng 3 giờ, thời gian bán thải pha cuối là khoảng 27 giờ. Mức độ tích lũy của desloratadin phù hợp với thời gian bán thải của desloratadin (khoảng 27 giờ) và tần suất dùng thuốc mỗi ngày một lần. Sinh khả dụng của desloratadin tỷ lệ với liều trong khoảng từ 5 mg đến 20 mg.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin được hấp thu tốt, thời gian đạt nồng độ tối đa khoảng 3 giờ, thời gian bán thải pha cuối là khoảng 27 giờ. Mức độ tích lũy của desloratadin phù hợp với thời gian bán thải của desloratadin (khoảng 27 giờ) và tần suất dùng thuốc mỗi ngày một lần. Sinh khả dụng của desloratadin tỷ lệ với liều trong khoảng từ 5 mg đến 20 mg.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fc-a51d-dbdbedfa58aa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong một thử nghiệm dược động học trên quần thể bệnh nhân có đặc điểm nhân khẩu học tương đương với quần thể viêm mũi dị ứng theo mùa nói chung, 4% đối tượng đạt được nồng độ desloratadin cao hơn. Tỷ lệ này có thể thay đổi tùy theo dân tộc. Nồng độ desloratadin tối đa cao hơn khoảng 3 lần trong khoảng 7 giờ với thời gian bán thải pha cuối khoảng 89 giờ. Hồ sơ an toàn của những đối tượng này không khác biệt so với quần thể chung.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong một thử nghiệm dược động học trên quần thể bệnh nhân có đặc điểm nhân khẩu học tương đương với quần thể viêm mũi dị ứng theo mùa nói chung, 4% đối tượng đạt được nồng độ desloratadin cao hơn. Tỷ lệ này có thể thay đổi tùy theo dân tộc. Nồng độ desloratadin tối đa cao hơn khoảng 3 lần trong khoảng 7 giờ với thời gian bán thải pha cuối khoảng 89 giờ. Hồ sơ an toàn của những đối tượng này không khác biệt so với quần thể chung.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-809d-ad0d-f2ba1f9a2660",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phân bố",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phân bố",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8033-a141-c20776f40176",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Desloratadin liên kết với protein huyết tương khoảng 83% - 87%. Không có bằng chứng về sự tích lũy thuốc có liên quan đến lâm sàng sau khi dùng liều desloratadin hàng ngày (5 mg đến 20 mg) trong 14 ngày.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Desloratadin liên kết với protein huyết tương khoảng 83% - 87%. Không có bằng chứng về sự tích lũy thuốc có liên quan đến lâm sàng sau khi dùng liều desloratadin hàng ngày (5 mg đến 20 mg) trong 14 ngày.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8081-9868-d90e79e3805f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chuyển hóa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chuyển hóa",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80ab-9f1b-cc0eb5ab9292",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Enzym chịu trách nhiệm chuyển hóa desloratadin chưa được xác định và do đó, một số tương tác với các thuốc khác không thể loại trừ hoàn toàn. Desloratadin không ức chế CYP3A4 in vivo và các nghiên cứu in vitro đã chỉ ra rằng desloratadin không ức chế CYP2D6 và không phải là chất nền cũng không phải là chất ức chế P-glycoprotein.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Enzym chịu trách nhiệm chuyển hóa desloratadin chưa được xác định và do đó, một số tương tác với các thuốc khác không thể loại trừ hoàn toàn. Desloratadin không ức chế CYP3A4 in vivo và các nghiên cứu in vitro đã chỉ ra rằng desloratadin không ức chế CYP2D6 và không phải là chất nền cũng không phải là chất ức chế P-glycoprotein.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fe-8e07-df4c060a75ef",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thải trừ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thải trừ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-808f-819f-f41565b9fc40",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong một thử nghiệm đơn liều, sử dụng liều 7,5 mg desloratadin, thực phẩm (bữa sáng nhiều chất béo, nhiều calo) không ảnh hưởng đến việc sử dụng desloratadin. Trong một nghiên cứu khác, nước ép bưởi không ảnh hưởng đến chuyển hóa thải trừ desloratadin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong một thử nghiệm đơn liều, sử dụng liều 7,5 mg desloratadin, thực phẩm (bữa sáng nhiều chất béo, nhiều calo) không ảnh hưởng đến việc sử dụng desloratadin. Trong một nghiên cứu khác, nước ép bưởi không ảnh hưởng đến chuyển hóa thải trừ desloratadin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8069-898e-d933c6138047",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân suy thận",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân suy thận",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8005-acd1-f0d4dc840e9b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0483c686-1ba9-49aa-9431-dddcdc513f6a"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dược động học của desloratadin ở bệnh nhân suy thận mạn tính (CRI) được so sánh với các đối tượng khỏe mạnh trong một nghiên cứu đơn liều và một nghiên cứu đa liều. Trong nghiên cứu đơn liều, mức độ phơi nhiễm với desloratadin cao hơn tương ứng khoảng 2 và 2,5 lần ở những người có CRI nhẹ đến trung bình và nặng, so với người khỏe mạnh. Trong nghiên cứu đa liều, trạng thái ổn định đã đạt được sau ngày thứ 11, và so với các đối tượng khỏe mạnh, mức độ phơi nhiễm với desloratadin cao hơn ~ 1,5 lần ở những người có CRI nhẹ đến trung bình và cao hơn ~2,5 lần ở những người có CRI nặng. Trong cả hai nghiên cứu, những thay đổi về phơi nhiễm (AUC và C max ) của desloratadin và 3-hydroxydesloratadin không liên quan đến lâm sàng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dược động học của desloratadin ở bệnh nhân suy thận mạn tính (CRI) được so sánh với các đối tượng khỏe mạnh trong một nghiên cứu đơn liều và một nghiên cứu đa liều. Trong nghiên cứu đơn liều, mức độ phơi nhiễm với desloratadin cao hơn tương ứng khoảng 2 và 2,5 lần ở những người có CRI nhẹ đến trung bình và nặng, so với người khỏe mạnh. Trong nghiên cứu đa liều, trạng thái ổn định đã đạt được sau ngày thứ 11, và so với các đối tượng khỏe mạnh, mức độ phơi nhiễm với desloratadin cao hơn ~ 1,5 lần ở những người có CRI nhẹ đến trung bình và cao hơn ~2,5 lần ở những người có CRI nặng. Trong cả hai nghiên cứu, những thay đổi về phơi nhiễm (AUC và C max ) của desloratadin và 3-hydroxydesloratadin không liên quan đến lâm sàng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "439b2a47-4a9d-801e-851a-fbe579dc954f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "439b2a47-4a9d-80ff-b43c-d440b5d8ff08"
+      },
+      "created_time": "2026-12-17T07:48:00.000Z",
+      "last_edited_time": "2026-12-17T07:48:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THÊM",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THÊM",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8033-a904-e36591960ff1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quy cách đóng gói:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quy cách đóng gói:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Hộp 6 vỉ x 10 viên. Kèm theo tờ hướng dẫn sử dụng bên trong hộp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Hộp 6 vỉ x 10 viên. Kèm theo tờ hướng dẫn sử dụng bên trong hộp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8036-b2b9-c27db536f0ee",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều kiện bảo quản, hạn dùng, tiêu chuẩn chất lượng thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều kiện bảo quản, hạn dùng, tiêu chuẩn chất lượng thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80f6-ac8f-f4c9bad439cb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều kiện bảo quản: Nơi khô, nhiệt độ không quá 30°C",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều kiện bảo quản: Nơi khô, nhiệt độ không quá 30°C",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-80fe-ad0d-c65fa0d12a05",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hạn dùng: 24 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hạn dùng: 24 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8054-ac96-e8fb9de33b7b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tiêu chuẩn chất lượng thuốc: TCCS.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tiêu chuẩn chất lượng thuốc: TCCS.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-800f-9f0f-cd87bd5357cf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tên, địa chỉ của cơ sở sản xuất",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tên, địa chỉ của cơ sở sản xuất",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-802f-b865-c59aed96232a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tên cơ sở sản xuất: CÔNG TY CỔ PHẦN DƯỢC PHẨM ME DI SUN",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tên cơ sở sản xuất: CÔNG TY CỔ PHẦN DƯỢC PHẨM ME DI SUN",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-8073-94ca-f1614389c752",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Địa chỉ: Số 521, khu phố An Lợi, phường Hòa Lợi, thành phố Hồ Chí Minh",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Địa chỉ: Số 521, khu phố An Lợi, phường Hòa Lợi, thành phố Hồ Chí Minh",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "439b2a47-4a9d-807d-9133-cc2a7fba3a2a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "439b2a47-4a9d-801e-851a-fbe579dc954f"
+          },
+          "created_time": "2026-12-17T07:48:00.000Z",
+          "last_edited_time": "2026-12-17T07:48:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Số điện thoại: 0274 3589036",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Số điện thoại: 0274 3589036",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    }
+  ],
+  "synced_at": "2026-12-17T07:54:34.691Z"
+}
