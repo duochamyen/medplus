@@ -3,7 +3,7 @@
     "object": "page",
     "id": "43eb2a47-4a9d-804e-82cf-e6d75b1fa0a3",
     "created_time": "2026-12-22T07:38:00.000Z",
-    "last_edited_time": "2026-12-22T07:49:00.000Z",
+    "last_edited_time": "2026-12-22T12:01:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -53,7 +53,7 @@
           {
             "type": "text",
             "text": {
-              "content": "Húng chanh (",
+              "content": "Húng chanh+ Núc nác +Cineol ",
               "link": null
             },
             "annotations": {
@@ -64,75 +64,7 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "Húng chanh (",
-            "href": null
-          },
-          {
-            "type": "text",
-            "text": {
-              "content": "Folium Plectranthi",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": true,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "Folium Plectranthi",
-            "href": null
-          },
-          {
-            "type": "text",
-            "text": {
-              "content": ")\nNúc nác (",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": ")\nNúc nác (",
-            "href": null
-          },
-          {
-            "type": "text",
-            "text": {
-              "content": "Cortex Oroxylum indicum",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": true,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": "Cortex Oroxylum indicum",
-            "href": null
-          },
-          {
-            "type": "text",
-            "text": {
-              "content": ")\nCineol ",
-              "link": null
-            },
-            "annotations": {
-              "bold": false,
-              "italic": false,
-              "strikethrough": false,
-              "underline": false,
-              "code": false,
-              "color": "default"
-            },
-            "plain_text": ")\nCineol ",
+            "plain_text": "Húng chanh+ Núc nác +Cineol ",
             "href": null
           }
         ]
@@ -236,7 +168,7 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-22T12:59:19.214Z"
+          "expiry_time": "2026-12-22T20:10:02.997Z"
         },
         "_proxy": true,
         "_blockId": "43eb2a47-4a9d-809c-84b1-fca655b3c18d"
@@ -3679,5 +3611,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-22T11:59:25.331Z"
+  "synced_at": "2026-12-22T19:10:09.639Z"
 }
