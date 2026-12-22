@@ -3,7 +3,7 @@
     "object": "page",
     "id": "438b2a47-4a9d-8078-8b3c-d40d78cc24f4",
     "created_time": "2026-12-16T09:31:00.000Z",
-    "last_edited_time": "2026-12-17T03:48:00.000Z",
+    "last_edited_time": "2026-12-22T06:11:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -122,7 +122,7 @@
           {
             "type": "text",
             "text": {
-              "content": "CAPTOPRL Hctz",
+              "content": "CAPTOPRL Hctz ",
               "link": null
             },
             "annotations": {
@@ -133,14 +133,31 @@
               "code": false,
               "color": "default"
             },
-            "plain_text": "CAPTOPRL Hctz",
+            "plain_text": "CAPTOPRL Hctz ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "DWP 25/15mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DWP 25/15mg",
             "href": null
           }
         ]
       }
     },
-    "url": "https://app.notion.com/p/CAPTOPRL-Hctz-438b2a474a9d80788b3cd40d78cc24f4",
-    "public_url": "https://coral-monday-f3f.notion.site/CAPTOPRL-Hctz-438b2a474a9d80788b3cd40d78cc24f4",
+    "url": "https://app.notion.com/p/CAPTOPRL-Hctz-DWP-25-15mg-438b2a474a9d80788b3cd40d78cc24f4",
+    "public_url": "https://coral-monday-f3f.notion.site/CAPTOPRL-Hctz-DWP-25-15mg-438b2a474a9d80788b3cd40d78cc24f4",
     "archived": false
   },
   "blocks": [
@@ -168,7 +185,7 @@
         "caption": [],
         "type": "file",
         "file": {
-          "expiry_time": "2026-12-17T05:41:15.508Z"
+          "expiry_time": "2026-12-22T13:00:53.429Z"
         },
         "_proxy": true,
         "_blockId": "438b2a47-4a9d-8022-b8af-d189b4342d96"
@@ -13163,5 +13180,5 @@
       "archived": false
     }
   ],
-  "synced_at": "2026-12-17T04:41:23.144Z"
+  "synced_at": "2026-12-22T12:01:01.295Z"
 }

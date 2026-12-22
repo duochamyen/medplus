@@ -1,0 +1,2574 @@
+{
+  "page": {
+    "object": "page",
+    "id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c",
+    "created_time": "2026-12-22T06:26:00.000Z",
+    "last_edited_time": "2026-12-22T06:43:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "🥃"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1dcOt8XSo2pbrJccjNTmj6aT0eTDgLrmO/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Vitamin C",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Vitamin C",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "100mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "100mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Viên nén sủi bọt",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Viên nén sủi bọt",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "VITAMIN C – OPC",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "VITAMIN C – OPC",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/VITAMIN-C-OPC-43eb2a474a9d80aaa51fece0bc38bd3c",
+    "public_url": "https://coral-monday-f3f.notion.site/VITAMIN-C-OPC-43eb2a474a9d80aaa51fece0bc38bd3c",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "43eb2a47-4a9d-8078-9ec8-d16388b2e8bb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:43:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-22T12:59:42.537Z"
+        },
+        "_proxy": true,
+        "_blockId": "43eb2a47-4a9d-8078-9ec8-d16388b2e8bb"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "fc22b985-7864-4139-8d9b-99499187bc28",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:30:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "VITAMIN C – OPC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "VITAMIN C – OPC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "43eb2a47-4a9d-8013-a02c-d69eb3c13131",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:29:00.000Z",
+      "last_edited_time": "2026-12-22T06:29:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "100 mg Hương Cam",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "100 mg Hương Cam",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "43eb2a47-4a9d-80b8-9a5e-f57a465ecfdb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:31:00.000Z",
+      "last_edited_time": "2026-12-22T06:31:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LƯU Ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LƯU Ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "yellow_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "51a433fe-3265-455d-a23c-77145eee4be3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-80b8-9a5e-f57a465ecfdb"
+          },
+          "created_time": "2026-12-22T06:26:00.000Z",
+          "last_edited_time": "2026-12-22T06:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ em",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ em",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8067-be60-e173e078a36f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-80b8-9a5e-f57a465ecfdb"
+          },
+          "created_time": "2026-12-22T06:27:00.000Z",
+          "last_edited_time": "2026-12-22T06:31:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "9cdf6893-e3e4-4768-9a7d-8f0670a05395",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:32:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CÔNG THỨC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CÔNG THỨC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80e2-b108-f42b951835a3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "9cdf6893-e3e4-4768-9a7d-8f0670a05395"
+          },
+          "created_time": "2026-12-22T06:32:00.000Z",
+          "last_edited_time": "2026-12-22T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cho 1 viên",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cho 1 viên",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80d1-a84a-d0aa206a7a4b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "9cdf6893-e3e4-4768-9a7d-8f0670a05395"
+          },
+          "created_time": "2026-12-22T06:32:00.000Z",
+          "last_edited_time": "2026-12-22T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần hoạt chất:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần hoạt chất:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "43eb2a47-4a9d-80b7-8257-ffc80c8ffe71",
+              "parent": {
+                "type": "block_id",
+                "block_id": "43eb2a47-4a9d-80d1-a84a-d0aa206a7a4b"
+              },
+              "created_time": "2026-12-22T06:32:00.000Z",
+              "last_edited_time": "2026-12-22T06:32:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Vitamin C....................................................................................................100 mg",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Vitamin C....................................................................................................100 mg",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80df-860c-fd576c27c312",
+          "parent": {
+            "type": "block_id",
+            "block_id": "9cdf6893-e3e4-4768-9a7d-8f0670a05395"
+          },
+          "created_time": "2026-12-22T06:32:00.000Z",
+          "last_edited_time": "2026-12-22T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thành phần tá dược:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thành phần tá dược:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "43eb2a47-4a9d-80fa-b0a5-fd540f484bd1",
+              "parent": {
+                "type": "block_id",
+                "block_id": "43eb2a47-4a9d-80df-860c-fd576c27c312"
+              },
+              "created_time": "2026-12-22T06:32:00.000Z",
+              "last_edited_time": "2026-12-22T06:32:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Natri hydrocarbonat, acid citric khan, povidon, tinh dầu cam, natri saccarin, aspartam, màu vàng sunset, natri benzoat.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Natri hydrocarbonat, acid citric khan, povidon, tinh dầu cam, natri saccarin, aspartam, màu vàng sunset, natri benzoat.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ea3d8f68-a576-4a2e-91d3-f75ece4834f6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:32:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80cf-a4e0-ff8a858a6064",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea3d8f68-a576-4a2e-91d3-f75ece4834f6"
+          },
+          "created_time": "2026-12-22T06:32:00.000Z",
+          "last_edited_time": "2026-12-22T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viên nén sủi bọt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viên nén sủi bọt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "b3a8df7b-b1cf-4aa8-a173-15dbbe69ee14",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ea3d8f68-a576-4a2e-91d3-f75ece4834f6"
+          },
+          "created_time": "2026-12-22T06:26:00.000Z",
+          "last_edited_time": "2026-12-22T06:32:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mô tả sản phẩm: Viên nén sủi bọt, hình trụ tròn dẹt, màu đốm da cam, cạnh và thành viên lành, không sứt mẻ. Viên khi tan trong nước sủi bọt và tạo thành dung dịch màu cam, mùi thơm của cam; vị chua, ngọt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mô tả sản phẩm: Viên nén sủi bọt, hình trụ tròn dẹt, màu đốm da cam, cạnh và thành viên lành, không sứt mẻ. Viên khi tan trong nước sủi bọt và tạo thành dung dịch màu cam, mùi thơm của cam; vị chua, ngọt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e4ccf4df-c741-4095-a895-c306fccffffb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-800c-871b-c707bc262502",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e4ccf4df-c741-4095-a895-c306fccffffb"
+          },
+          "created_time": "2026-12-22T06:32:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bổ sung vitamin C cho cơ thể.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bổ sung vitamin C cho cơ thể.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-804a-a77e-f4bc0bd7f157",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e4ccf4df-c741-4095-a895-c306fccffffb"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng trong các trường hợp mệt mỏi do gắng sức, cơ thể suy nhược.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng trong các trường hợp mệt mỏi do gắng sức, cơ thể suy nhược.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "18d57281-7a60-4a0b-8b66-c38fa19706fc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "LIỀU DÙNG VÀ CÁCH DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "LIỀU DÙNG VÀ CÁCH DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80f0-99f5-fc68cfaff4ac",
+          "parent": {
+            "type": "block_id",
+            "block_id": "18d57281-7a60-4a0b-8b66-c38fa19706fc"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người lớn uống mỗi lần 1 viên, ngày 1 – 2 lần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người lớn uống mỗi lần 1 viên, ngày 1 – 2 lần.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80ae-9818-dbd71e294b0b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "18d57281-7a60-4a0b-8b66-c38fa19706fc"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hoà tan viên thuốc trong nửa ly nước.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hoà tan viên thuốc trong nửa ly nước.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "d721b0ca-49f4-4de1-b06b-97592371f81c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80a1-ba29-c8fc4e850283",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d721b0ca-49f4-4de1-b06b-97592371f81c"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chống chỉ định dùng vitamin C liều cao cho người bị thiếu hụt glucose-6-phosphat dehydrogenase (G6PD) (nguy cơ thiếu máu huyết tán).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chống chỉ định dùng vitamin C liều cao cho người bị thiếu hụt glucose-6-phosphat dehydrogenase (G6PD) (nguy cơ thiếu máu huyết tán).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8099-93cf-dfa0d21dc2b2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d721b0ca-49f4-4de1-b06b-97592371f81c"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người mẫn cảm với bất kỳ thành phần nào của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người mẫn cảm với bất kỳ thành phần nào của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "19518ce2-e1dd-4ad1-8382-af1f5bbb42db",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:33:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8016-9e4e-fbbe19d4dc61",
+          "parent": {
+            "type": "block_id",
+            "block_id": "19518ce2-e1dd-4ad1-8382-af1f5bbb42db"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng thận trọng với người có tiền sử sỏi thận, tăng oxalat niệu và rối loạn chuyển hóa oxalat (tăng nguy cơ sỏi thận), bị bệnh thalassemia (tăng nguy cơ hấp thu sắt).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng thận trọng với người có tiền sử sỏi thận, tăng oxalat niệu và rối loạn chuyển hóa oxalat (tăng nguy cơ sỏi thận), bị bệnh thalassemia (tăng nguy cơ hấp thu sắt).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80f6-937c-e896f4110320",
+          "parent": {
+            "type": "block_id",
+            "block_id": "19518ce2-e1dd-4ad1-8382-af1f5bbb42db"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi dùng liều cao, kéo dài cho phụ nữ có thai.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi dùng liều cao, kéo dài cho phụ nữ có thai.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80f7-8fcb-c6219f75edec",
+          "parent": {
+            "type": "block_id",
+            "block_id": "19518ce2-e1dd-4ad1-8382-af1f5bbb42db"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Khi sử dụng chế độ ăn kiêng, dùng ít hay không dùng muối Natri, cần chú ý mỗi viên Vitamin C – OPC 100 mg Hương cam có chứa khoảng 332,5 mg Natri.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Khi sử dụng chế độ ăn kiêng, dùng ít hay không dùng muối Natri, cần chú ý mỗi viên Vitamin C – OPC 100 mg Hương cam có chứa khoảng 332,5 mg Natri.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80a8-bf3f-fb8a717aeb93",
+          "parent": {
+            "type": "block_id",
+            "block_id": "19518ce2-e1dd-4ad1-8382-af1f5bbb42db"
+          },
+          "created_time": "2026-12-22T06:33:00.000Z",
+          "last_edited_time": "2026-12-22T06:33:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này có chứa 15,00 mg Aspartam trong mỗi viên. Aspartam là nguồn dinh dưỡng giàu phenyialanine. Chất này có thể có hại nếu bệnh nhân mắc chứng phenylceton niệu, một rối loạn di truyền hiếm gặp gây tích lũy phenylalanine do cơ thể không thể đào thải nó như bình thường. Có thể gây các phản ứng dị ứng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này có chứa 15,00 mg Aspartam trong mỗi viên. Aspartam là nguồn dinh dưỡng giàu phenyialanine. Chất này có thể có hại nếu bệnh nhân mắc chứng phenylceton niệu, một rối loạn di truyền hiếm gặp gây tích lũy phenylalanine do cơ thể không thể đào thải nó như bình thường. Có thể gây các phản ứng dị ứng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "59594e09-814f-4005-b05b-879a899e516d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "SỬ DỤNG THUỐC CHO PHỤ NỮ CÓ THAI VÀ CHO CON BÚ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80c6-b946-e60f08a74ac3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "59594e09-814f-4005-b05b-879a899e516d"
+          },
+          "created_time": "2026-12-22T06:34:00.000Z",
+          "last_edited_time": "2026-12-22T06:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Vitamin C đi qua nhau thai, nồng độ máu trong dây rốn gấp 2 – 4 lần nồng độ trong máu mẹ. Nếu dùng vitamin C theo nhu cầu hàng ngày thì chưa thấy xảy ra vấn đề gì trên người. Tuy nhiên, uống những lượng lớn vitamin C trong khi mang thai có thể làm tăng nhu cầu về vitamin C và dẫn đến bệnh scorbut ở trẻ sơ sinh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Vitamin C đi qua nhau thai, nồng độ máu trong dây rốn gấp 2 – 4 lần nồng độ trong máu mẹ. Nếu dùng vitamin C theo nhu cầu hàng ngày thì chưa thấy xảy ra vấn đề gì trên người. Tuy nhiên, uống những lượng lớn vitamin C trong khi mang thai có thể làm tăng nhu cầu về vitamin C và dẫn đến bệnh scorbut ở trẻ sơ sinh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8037-8b43-d701839612e7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "59594e09-814f-4005-b05b-879a899e516d"
+          },
+          "created_time": "2026-12-22T06:34:00.000Z",
+          "last_edited_time": "2026-12-22T06:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Vitamin C phân bố trong sữa mẹ. Sữa của người mẹ có chế độ ăn bình thường chứa 40 – 70 microgam vitamin C/ml, chưa thấy có vấn đề gì xảy ra đối với trẻ sơ sinh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Vitamin C phân bố trong sữa mẹ. Sữa của người mẹ có chế độ ăn bình thường chứa 40 – 70 microgam vitamin C/ml, chưa thấy có vấn đề gì xảy ra đối với trẻ sơ sinh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "750c14b8-e9aa-4012-b427-244d69e10ca4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ẢNH HƯỞNG CỦA THUỐC LÊN KHẢ NĂNG LÁI XE, VẬN HÀNH MÁY MÓC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80ac-81e0-e757fc47c2b0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "750c14b8-e9aa-4012-b427-244d69e10ca4"
+          },
+          "created_time": "2026-12-22T06:34:00.000Z",
+          "last_edited_time": "2026-12-22T06:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không ảnh hưởng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không ảnh hưởng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "24137aa1-89bc-4f3b-a091-69aa17d81d96",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:34:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC, TƯƠNG KỴ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC, TƯƠNG KỴ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8021-8a0f-ca2fe6db32e0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "24137aa1-89bc-4f3b-a091-69aa17d81d96"
+          },
+          "created_time": "2026-12-22T06:34:00.000Z",
+          "last_edited_time": "2026-12-22T06:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "a) Tương tác của thuốc: Không dùng đồng thời Vitamin C với sắt nguyên tố, Aspirin, Fluphenazin, Vitamin B12, Selen. Vì Vitamin C là chất khử mạnh, nên ảnh hưởng đến nhiều xét nghiệm dựa trên phản ứng oxy hoá - khử.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "a) Tương tác của thuốc: Không dùng đồng thời Vitamin C với sắt nguyên tố, Aspirin, Fluphenazin, Vitamin B12, Selen. Vì Vitamin C là chất khử mạnh, nên ảnh hưởng đến nhiều xét nghiệm dựa trên phản ứng oxy hoá - khử.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80c7-9a42-ff820213f9b0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "24137aa1-89bc-4f3b-a091-69aa17d81d96"
+          },
+          "created_time": "2026-12-22T06:34:00.000Z",
+          "last_edited_time": "2026-12-22T06:34:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "b) Tương kỵ của thuốc: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn thuốc này với thuốc khác.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "b) Tương kỵ của thuốc: Do không có các nghiên cứu về tính tương kỵ của thuốc, không trộn lẫn thuốc này với thuốc khác.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "93b8ba76-ffff-4f13-bee7-78f72e4927d7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-802a-9348-f9285fb689b2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "93b8ba76-ffff-4f13-bee7-78f72e4927d7"
+          },
+          "created_time": "2026-12-22T06:36:00.000Z",
+          "last_edited_time": "2026-12-22T06:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tăng oxalat niệu, buồn nôn, nôn, ợ nóng, co cứng cơ bụng, mệt mỏi, đỏ bừng, nhức đầu, mất ngủ và tình trạng buồn ngủ đã xảy ra. Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tăng oxalat niệu, buồn nôn, nôn, ợ nóng, co cứng cơ bụng, mệt mỏi, đỏ bừng, nhức đầu, mất ngủ và tình trạng buồn ngủ đã xảy ra. Thông báo ngay cho bác sĩ hoặc dược sĩ những phản ứng có hại gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e831ae84-d3c4-47ac-bb2d-b3f40fad9cf2",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-806e-aa24-c86882e02749",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e831ae84-d3c4-47ac-bb2d-b3f40fad9cf2"
+          },
+          "created_time": "2026-12-22T06:36:00.000Z",
+          "last_edited_time": "2026-12-22T06:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Những triệu chứng quá liều gồm sỏi thận, buồn nôn, viêm dạ dày và ỉa chảy. Gây lợi tiểu bằng truyền dịch có thể có tác dụng sau khi uống liều lớn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Những triệu chứng quá liều gồm sỏi thận, buồn nôn, viêm dạ dày và ỉa chảy. Gây lợi tiểu bằng truyền dịch có thể có tác dụng sau khi uống liều lớn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "4de4498b-6ae4-44fa-8679-feab635f73b9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-807e-92c5-e9d87619db8d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4de4498b-6ae4-44fa-8679-feab635f73b9"
+          },
+          "created_time": "2026-12-22T06:36:00.000Z",
+          "last_edited_time": "2026-12-22T06:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Vitamin C cần thiết để tổng hợp colagen và các thành phần của mô liên kết, có khả năng khử trong nhiều phản ứng sinh học oxy hóa – khử, tham gia như một chất khử trong hệ thống enzym chuyển hóa thuốc cùng với cytochrom P450. Một số chức năng sinh học của vitamin C đã được xác định rõ gồm : sinh tổng hợp colagen, carnitin, catecholamin, tyrosin, corticosteroid và aldosteron. Vitamin C còn điều hòa hấp thu, vận chuyển và dự trữ sắt và là một chất bảo vệ chống oxy hóa hữu hiệu. Có một vài chứng cứ vitamin C có thể điều hòa tổng hợp prostaglandin cho tác dụng giãn phế quản, giãn mạch và chống đông vón máu, khả năng chuyển acid folic thành acid folinic, chuyển hóa carbohydrat, tổng hợp lipid, protein, kháng nhiễm khuẩn và hô hấp tế bào. Thiếu hụt vitamin C dẫn đến bệnh scorbut, rất hiếm xảy ra ở người lớn, nhưng có thể thấy ở trẻ nhỏ, người nghiện rượu hoặc người cao tuổi. Thiếu hụt biểu hiện ở triệu chứng dễ chảy máu (mạch máu nhỏ, chân răng lợi), thành mao mạch dễ vỡ, thiếu máu, tổn thương sụn và xương, chậm liền vết thương. Dùng vitamin C làm mất hoàn toàn các triệu chứng trên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Vitamin C cần thiết để tổng hợp colagen và các thành phần của mô liên kết, có khả năng khử trong nhiều phản ứng sinh học oxy hóa – khử, tham gia như một chất khử trong hệ thống enzym chuyển hóa thuốc cùng với cytochrom P450. Một số chức năng sinh học của vitamin C đã được xác định rõ gồm : sinh tổng hợp colagen, carnitin, catecholamin, tyrosin, corticosteroid và aldosteron. Vitamin C còn điều hòa hấp thu, vận chuyển và dự trữ sắt và là một chất bảo vệ chống oxy hóa hữu hiệu. Có một vài chứng cứ vitamin C có thể điều hòa tổng hợp prostaglandin cho tác dụng giãn phế quản, giãn mạch và chống đông vón máu, khả năng chuyển acid folic thành acid folinic, chuyển hóa carbohydrat, tổng hợp lipid, protein, kháng nhiễm khuẩn và hô hấp tế bào. Thiếu hụt vitamin C dẫn đến bệnh scorbut, rất hiếm xảy ra ở người lớn, nhưng có thể thấy ở trẻ nhỏ, người nghiện rượu hoặc người cao tuổi. Thiếu hụt biểu hiện ở triệu chứng dễ chảy máu (mạch máu nhỏ, chân răng lợi), thành mao mạch dễ vỡ, thiếu máu, tổn thương sụn và xương, chậm liền vết thương. Dùng vitamin C làm mất hoàn toàn các triệu chứng trên.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "2eb551f0-f516-4846-8432-4b6390b4eb3b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:26:00.000Z",
+      "last_edited_time": "2026-12-22T06:36:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8052-b95d-e103b4a960e7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "2eb551f0-f516-4846-8432-4b6390b4eb3b"
+          },
+          "created_time": "2026-12-22T06:36:00.000Z",
+          "last_edited_time": "2026-12-22T06:36:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Vitamin C được hấp thu dễ dàng sau khi uống. Hấp thu vitamin C ở dạ dày – ruột có thể giảm ở người ỉa chảy hoặc có bệnh về dạ dày – ruột. Vitamin C phân bố rộng rãi trong các mô cơ thể. Khoảng 25% vitamin C trong huyết tương kết hợp với protein. Acid ascorbic qua được nhau thai và phân bố trong sữa mẹ. Vitamin C oxy-hóa thuận nghịch thành acid dehydroascorbic. Một ít vitamin C chuyển hóa thành các hợp chất không có hoạt tính gồm ascorbic acid-2-sulfat và acid oxalic được bài tiết trong nước tiểu. Lượng vitamin C vượt quá yêu cầu của cơ thể cũng được nhanh chóng đào thải qua nước tiểu dưới dạng không biến đổi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Vitamin C được hấp thu dễ dàng sau khi uống. Hấp thu vitamin C ở dạ dày – ruột có thể giảm ở người ỉa chảy hoặc có bệnh về dạ dày – ruột. Vitamin C phân bố rộng rãi trong các mô cơ thể. Khoảng 25% vitamin C trong huyết tương kết hợp với protein. Acid ascorbic qua được nhau thai và phân bố trong sữa mẹ. Vitamin C oxy-hóa thuận nghịch thành acid dehydroascorbic. Một ít vitamin C chuyển hóa thành các hợp chất không có hoạt tính gồm ascorbic acid-2-sulfat và acid oxalic được bài tiết trong nước tiểu. Lượng vitamin C vượt quá yêu cầu của cơ thể cũng được nhanh chóng đào thải qua nước tiểu dưới dạng không biến đổi.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "43eb2a47-4a9d-8013-8528-d9a10247c459",
+      "parent": {
+        "type": "page_id",
+        "page_id": "43eb2a47-4a9d-80aa-a51f-ece0bc38bd3c"
+      },
+      "created_time": "2026-12-22T06:36:00.000Z",
+      "last_edited_time": "2026-12-22T06:37:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THÊM",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THÊM",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-80c3-a6e0-f82b0adbb747",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-8013-8528-d9a10247c459"
+          },
+          "created_time": "2026-12-22T06:37:00.000Z",
+          "last_edited_time": "2026-12-22T06:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "QUY CÁCH ĐÓNG GÓI:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "QUY CÁCH ĐÓNG GÓI:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tuýp 20 viên; Tuýp 10 viên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tuýp 20 viên; Tuýp 10 viên.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-806c-850d-db49aa73d66d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-8013-8528-d9a10247c459"
+          },
+          "created_time": "2026-12-22T06:37:00.000Z",
+          "last_edited_time": "2026-12-22T06:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "BẢO QUẢN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "BẢO QUẢN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nơi khô, nhiệt độ không quá 30 °C. Đóng nắp kín ngay sau khi sử dụng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nơi khô, nhiệt độ không quá 30 °C. Đóng nắp kín ngay sau khi sử dụng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-805e-89ca-fd0d5ab081a9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-8013-8528-d9a10247c459"
+          },
+          "created_time": "2026-12-22T06:37:00.000Z",
+          "last_edited_time": "2026-12-22T06:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 24 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 24 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8072-b234-ff8a6091ae5a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-8013-8528-d9a10247c459"
+          },
+          "created_time": "2026-12-22T06:37:00.000Z",
+          "last_edited_time": "2026-12-22T06:37:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TIÊU CHUẨN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TIÊU CHUẨN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " TCCS.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " TCCS.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "43eb2a47-4a9d-8049-a024-c2b6b2d9a372",
+          "parent": {
+            "type": "block_id",
+            "block_id": "43eb2a47-4a9d-8013-8528-d9a10247c459"
+          },
+          "created_time": "2026-12-22T06:37:00.000Z",
+          "last_edited_time": "2026-12-22T06:39:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM OPC\n1017 Hồng Bàng, P.12, Q.6, TP.HCM - ĐT: 028.37517111 - Fax: 028.38752048\nSản xuất tại Chi nhánh Công ty Cổ phần Dược phẩm OPC tại Bình Dương - Nhà máy Dược phẩm OPC - Số 09/ĐX04-TH, Tổ 7, Khu phố Tân Hóa, Phường Tân Vĩnh Hiệp, Thành phố Tân Uyên, Tỉnh Bình Dương\nEmail: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM OPC\n1017 Hồng Bàng, P.12, Q.6, TP.HCM - ĐT: 028.37517111 - Fax: 028.38752048\nSản xuất tại Chi nhánh Công ty Cổ phần Dược phẩm OPC tại Bình Dương - Nhà máy Dược phẩm OPC - Số 09/ĐX04-TH, Tổ 7, Khu phố Tân Hóa, Phường Tân Vĩnh Hiệp, Thành phố Tân Uyên, Tỉnh Bình Dương\nEmail: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "info@opcpharma.com",
+                  "link": {
+                    "url": "https://www.google.com/url?sa=E&q=mailto%3Ainfo%40opcpharma.com"
+                  }
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "info@opcpharma.com",
+                "href": "https://www.google.com/url?sa=E&q=mailto%3Ainfo%40opcpharma.com"
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "   -   Website: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "   -   Website: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "www.opcpharma.com",
+                  "link": {
+                    "url": "https://www.google.com/url?sa=E&q=http%3A%2F%2Fwww.opcpharma.com"
+                  }
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "www.opcpharma.com",
+                "href": "https://www.google.com/url?sa=E&q=http%3A%2F%2Fwww.opcpharma.com"
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    }
+  ],
+  "synced_at": "2026-12-22T11:59:50.861Z"
+}
