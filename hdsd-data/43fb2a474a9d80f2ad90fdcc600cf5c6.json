@@ -3,7 +3,7 @@
     "object": "page",
     "id": "43fb2a47-4a9d-80f2-ad90-fdcc600cf5c6",
     "created_time": "2026-12-23T04:23:00.000Z",
-    "last_edited_time": "2026-12-23T04:29:00.000Z",
+    "last_edited_time": "2026-12-23T09:49:00.000Z",
     "created_by": {
       "object": "user",
       "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -44,7 +44,7 @@
       "HDSD": {
         "id": "nNwz",
         "type": "url",
-        "url": null
+        "url": "https://drive.google.com/file/d/1e1y9RfJwpyK-kg4h_8kYX6lhmP_sXO_E/view?usp=sharing"
       },
       "Hoạt chất": {
         "id": "njqp",
@@ -134,7 +134,7 @@
         "page_id": "43fb2a47-4a9d-80f2-ad90-fdcc600cf5c6"
       },
       "created_time": "2026-12-23T04:23:00.000Z",
-      "last_edited_time": "2026-12-23T04:23:00.000Z",
+      "last_edited_time": "2026-12-23T06:33:00.000Z",
       "created_by": {
         "object": "user",
         "id": "430d872b-594c-81c5-9384-00028979445f"
@@ -148,10 +148,12 @@
       "type": "image",
       "image": {
         "caption": [],
-        "type": "external",
-        "external": {
-          "url": ""
-        }
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-23T14:13:15.819Z"
+        },
+        "_proxy": true,
+        "_blockId": "43fb2a47-4a9d-806e-b132-d1496de54ff0"
       },
       "archived": false
     },
@@ -2915,5 +2917,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-23T05:40:18.866Z"
+  "synced_at": "2026-12-23T13:13:23.134Z"
 }
