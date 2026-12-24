@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d80a4ac8fe5a56ce1df36",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: Cotrimoxazol 800/160 | Hoạt chất: Sulfamethoxazol + trimethoprim",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d80a4ac8fe5a56ce1df36",
+    "time": 1798108145235,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d807297bafad0fa666bb8",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: CALDIHASAN | Hoạt chất: Calci carbonat + Vitamin D3",
@@ -390,13 +398,5 @@
     "url": "https://www.duochy.io.vn/?hdsd=8e2b2a474a9d8202b1bb81d729b646e1",
     "time": 1797209302268,
     "source": "manual"
-  },
-  {
-    "id": "drug_update_432b2a474a9d80188772e1031a964407",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: BUPITROY HEAVY | Hoạt chất: Bupivacain hydroclorid",
-    "url": "https://duochy.io.vn/?hdsd=432b2a474a9d80188772e1031a964407",
-    "time": 1796974471668,
-    "source": "drug_update"
   }
 ]
