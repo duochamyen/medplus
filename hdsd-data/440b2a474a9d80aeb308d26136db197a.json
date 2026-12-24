@@ -1,0 +1,4426 @@
+{
+  "page": {
+    "object": "page",
+    "id": "440b2a47-4a9d-80ae-b308-d26136db197a",
+    "created_time": "2026-12-24T07:04:00.000Z",
+    "last_edited_time": "2026-12-24T07:20:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "🥛"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1gTbIxtqxfjAjRgJgPPNA1fJPjE-jXpZR/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Cephalexin",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Cephalexin",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "250mg",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "250mg",
+            "href": null
+          }
+        ]
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thuốc bột uống",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thuốc bột uống",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CEFACYL® 250",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CEFACYL® 250",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/CEFACYL-250-440b2a474a9d80aeb308d26136db197a",
+    "public_url": "https://coral-monday-f3f.notion.site/CEFACYL-250-440b2a474a9d80aeb308d26136db197a",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "440b2a47-4a9d-80cf-aa87-d3c77fbe99c5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:20:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-24T15:44:31.147Z"
+        },
+        "_proxy": true,
+        "_blockId": "440b2a47-4a9d-80cf-aa87-d3c77fbe99c5"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "440b2a47-4a9d-8065-9744-d3bde89aec2a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:05:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx Thuốc bán theo đơn",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx Thuốc bán theo đơn",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "440b2a47-4a9d-8013-a457-c50bf775203f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:05:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CEFACYL® 250",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CEFACYL® 250",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:18:00.000Z",
+      "last_edited_time": "2026-12-24T07:18:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lưu ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lưu ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "yellow_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-806d-afdf-ed810246059f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a"
+          },
+          "created_time": "2026-12-24T07:16:00.000Z",
+          "last_edited_time": "2026-12-24T07:18:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ am",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ am",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-800e-8eab-e9f22bd262a4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a"
+          },
+          "created_time": "2026-12-24T07:16:00.000Z",
+          "last_edited_time": "2026-12-24T07:18:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc ký hướng dẫn sử dụng trước khi dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc ký hướng dẫn sử dụng trước khi dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-808c-a79c-e93f9a23ce0e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a"
+          },
+          "created_time": "2026-12-24T07:17:00.000Z",
+          "last_edited_time": "2026-12-24T07:18:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này chỉ dùng theo đơn của bác sỹ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này chỉ dùng theo đơn của bác sỹ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80c3-8137-ebce9f7de843",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a"
+          },
+          "created_time": "2026-12-24T07:17:00.000Z",
+          "last_edited_time": "2026-12-24T07:18:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu cần thêm thông tin, xin hỏi ý kiến của bác sỹ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu cần thêm thông tin, xin hỏi ý kiến của bác sỹ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8089-b060-c6da2f010663",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-80df-80a3-ef2a73bf6b0a"
+          },
+          "created_time": "2026-12-24T07:17:00.000Z",
+          "last_edited_time": "2026-12-24T07:18:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sỹ những tác dụng không mong muốn gặp phải khi sử dụng thuốc",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "4bae885c-59f1-4619-8ef1-68ff206b2fe9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:20:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8013-b9a8-f25c42f75bed",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4bae885c-59f1-4619-8ef1-68ff206b2fe9"
+          },
+          "created_time": "2026-12-24T07:06:00.000Z",
+          "last_edited_time": "2026-12-24T07:07:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cephalexin monohydrat (tương đương với Cephalexin)……….250mg",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cephalexin monohydrat (tương đương với Cephalexin)……….250mg",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80e6-bded-fb3ee8c301fb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4bae885c-59f1-4619-8ef1-68ff206b2fe9"
+          },
+          "created_time": "2026-12-24T07:08:00.000Z",
+          "last_edited_time": "2026-12-24T07:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược vừa đủ………………………………………………………………………1 Gói",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược vừa đủ………………………………………………………………………1 Gói",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "b59b5d0c-c28b-41f0-8b3e-8b2b57e7f39a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4bae885c-59f1-4619-8ef1-68ff206b2fe9"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "(Tá dược gồm: Đường trắng, Manitol, Tinh bột mì, Màu Erythrosin, Aspartam, Silicon dioxyd, Bột hương vị dâu (hay cam), Bột hương vanilin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "(Tá dược gồm: Đường trắng, Manitol, Tinh bột mì, Màu Erythrosin, Aspartam, Silicon dioxyd, Bột hương vị dâu (hay cam), Bột hương vanilin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8053-ab80-f8245d39abd3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4bae885c-59f1-4619-8ef1-68ff206b2fe9"
+          },
+          "created_time": "2026-12-24T07:08:00.000Z",
+          "last_edited_time": "2026-12-24T07:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "f721c2d4-46d5-429f-9b1e-1925f56ce2e2",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:08:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80bf-a5a8-c9522b310e93",
+          "parent": {
+            "type": "block_id",
+            "block_id": "f721c2d4-46d5-429f-9b1e-1925f56ce2e2"
+          },
+          "created_time": "2026-12-24T07:08:00.000Z",
+          "last_edited_time": "2026-12-24T07:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc bột uống.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc bột uống.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "31d1b386-4a24-4687-af43-b79e3bf09a9f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:09:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUY CÁCH ĐÓNG GÓI:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUY CÁCH ĐÓNG GÓI:",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80c4-be87-dc4ca509ee32",
+          "parent": {
+            "type": "block_id",
+            "block_id": "31d1b386-4a24-4687-af43-b79e3bf09a9f"
+          },
+          "created_time": "2026-12-24T07:08:00.000Z",
+          "last_edited_time": "2026-12-24T07:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 10 gói x 3 gam thuốc bột. (Kèm tờ hướng dẫn sử dụng).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 10 gói x 3 gam thuốc bột. (Kèm tờ hướng dẫn sử dụng).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80e1-85e8-d4b28b6d8e19",
+          "parent": {
+            "type": "block_id",
+            "block_id": "31d1b386-4a24-4687-af43-b79e3bf09a9f"
+          },
+          "created_time": "2026-12-24T07:09:00.000Z",
+          "last_edited_time": "2026-12-24T07:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hộp 30 gói x 3 gam thuốc bột. (Kèm tờ hướng dẫn sử dụng).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hộp 30 gói x 3 gam thuốc bột. (Kèm tờ hướng dẫn sử dụng).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:11:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80e8-a7ab-cb7e30f21776",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:09:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cephalexin được chỉ định trong điều trị các nhiễm khuẩn do các vi khuẩn nhạy cảm, nhưng không chỉ định điều trị các nhiễm khuẩn nặng. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cephalexin được chỉ định trong điều trị các nhiễm khuẩn do các vi khuẩn nhạy cảm, nhưng không chỉ định điều trị các nhiễm khuẩn nặng. ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8027-bfb4-d98db1034cc5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm khuẩn đường hô hấp: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm khuẩn đường hô hấp: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viêm phế quản cấp và mạn tính và giãn phế quản nhiễm khuẩn. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viêm phế quản cấp và mạn tính và giãn phế quản nhiễm khuẩn. ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-809e-b0d5-cf0cb41cf049",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm khuẩn tai, mũi, họng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm khuẩn tai, mũi, họng",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ": Viêm tai giữa, viêm xương chũm, viêm xoang, viêm amidan hốc và viêm họng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ": Viêm tai giữa, viêm xương chũm, viêm xoang, viêm amidan hốc và viêm họng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80a6-a29d-d74caf5ecf91",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Viêm đường tiết niệu:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Viêm đường tiết niệu:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Viêm bàng quang và viêm tuyến tiền liệt. Điều trị dự phòng nhiễm khuẩn đường niệu tái phát.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Viêm bàng quang và viêm tuyến tiền liệt. Điều trị dự phòng nhiễm khuẩn đường niệu tái phát.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-805a-9543-eea65755eebb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm khuẩn sản và phụ khoa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm khuẩn sản và phụ khoa",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ". ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ". ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80a1-9481-d2ee251c0be6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm khuẩn da, mô mềm và xương. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm khuẩn da, mô mềm và xương. ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8013-92ee-c52788e74913",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh lậu (khi penicilin không phù hợp). ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh lậu (khi penicilin không phù hợp). ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80b5-ad06-fd1c76123e72",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhiễm khuẩn răng. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhiễm khuẩn răng. ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80cc-a8a4-c1a08a3900d4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:10:00.000Z",
+          "last_edited_time": "2026-12-24T07:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị dự phòng thay penicilin cho người bệnh mắc bệnh tim phải điều trị răng. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị dự phòng thay penicilin cho người bệnh mắc bệnh tim phải điều trị răng. ",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80c5-b13f-efd99ef51a96",
+          "parent": {
+            "type": "block_id",
+            "block_id": "6c9f928f-ae23-4feb-bbf2-16c990f39bcc"
+          },
+          "created_time": "2026-12-24T07:11:00.000Z",
+          "last_edited_time": "2026-12-24T07:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ghi chú: Nên tiến hành nuôi cấy và thử nghiệm tính nhạy cảm của vi khuẩn trước và trong khi điều trị. Cần đánh giá chức năng thận khi có chỉ định.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ghi chú: Nên tiến hành nuôi cấy và thử nghiệm tính nhạy cảm của vi khuẩn trước và trong khi điều trị. Cần đánh giá chức năng thận khi có chỉ định.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CÁCH DÙNG VÀ LIỀU DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CÁCH DÙNG VÀ LIỀU DÙNG",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80b9-9063-f88cfcca76fa",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055"
+          },
+          "created_time": "2026-12-24T07:11:00.000Z",
+          "last_edited_time": "2026-12-24T07:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nên uống thuốc bột CEFACYL® 250 trước các bữa ăn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nên uống thuốc bột CEFACYL® 250 trước các bữa ăn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80db-9914-f08a5f96194c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055"
+          },
+          "created_time": "2026-12-24T07:11:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Người lớn:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Người lớn:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cephalexin dùng theo đường uống. Liều thường dùng cho người lớn, uống 250 - 500 mg cách 6 giờ/1 lần, tùy theo mức độ nhiễm khuẩn. Liều có thể lên tới 4 g/ngày. Nhưng khi cần liều cao hơn, cần cân nhắc dùng một cephalosporin tiêm.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cephalexin dùng theo đường uống. Liều thường dùng cho người lớn, uống 250 - 500 mg cách 6 giờ/1 lần, tùy theo mức độ nhiễm khuẩn. Liều có thể lên tới 4 g/ngày. Nhưng khi cần liều cao hơn, cần cân nhắc dùng một cephalosporin tiêm.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8085-b8de-e466ca24806f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055"
+          },
+          "created_time": "2026-12-24T07:12:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Liều thường dùng là 25 - 60 mg/kg thể trọng trong 24 giờ, chia thành 2 - 3 lần uống. Trường hợp nhiễm khuẩn nặng, liều tối đa là 100 mg/kg thể trọng trong 24 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Liều thường dùng là 25 - 60 mg/kg thể trọng trong 24 giờ, chia thành 2 - 3 lần uống. Trường hợp nhiễm khuẩn nặng, liều tối đa là 100 mg/kg thể trọng trong 24 giờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8074-9e03-df4ba950d07d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055"
+          },
+          "created_time": "2026-12-24T07:12:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lưu ý:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lưu ý:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Thời gian điều trị nên kéo dài ít nhất từ 7 đến 10 ngày, nhưng trong các nhiễm khuẩn đường niệu phức tạp, tái phát, mạn tính, nên điều trị 2 tuần (1 g/lần, ngày uống 2 lần). Với bệnh lậu, thường dùng liều duy nhất 3 g với 1 g probenecid cho nam hay 2 g với 0,5 g probenecid cho nữ. Dùng kết hợp với probenecid sẽ kéo dài thời gian đào thải của cephalexin và làm tăng nồng độ trong huyết thanh từ 50 - 100%. Cho đến nay, cephalexin chưa thấy có độc tính với thận. Tuy nhiên, cũng như đối với những kháng sinh đào thải chủ yếu qua thận, có thể có tích tụ thuốc trong cơ thể khi chức năng thận giảm dưới một nửa mức bình thường. Do đó, nên giảm liều tối đa khuyến cáo (nghĩa là 6 g/ngày cho người lớn, 4 g/ngày cho trẻ em) cho phù hợp với những bệnh này. Ở người cao tuổi, cần đánh giá mức độ suy thận. Điều chỉnh liều khi có suy thận: Nếu độ thanh thải creatinin (TTC) > 50 ml/phút, creatinin huyết thanh (CHT) < 132 micromol/l, liều duy trì tối đa (LDTTĐ) 1 g, 4 lần trong 24 giờ. Nếu TTC là 49 - 20 ml/phút, CHT: 133 - 295 micromol/lít, LDTTĐ: 1 g, 3 lần trong 24 giờ; nếu TTC là 19 - 10 ml/phút, CHT: 296 - 470 micromol/lít, LDTTĐ: 500 mg, 3 lần trong 24 giờ; nếu TTC < 10 ml/phút, CHT > 471 micromol/lít, LDTTĐ: 250 mg, 2 lần trong 24 giờ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Thời gian điều trị nên kéo dài ít nhất từ 7 đến 10 ngày, nhưng trong các nhiễm khuẩn đường niệu phức tạp, tái phát, mạn tính, nên điều trị 2 tuần (1 g/lần, ngày uống 2 lần). Với bệnh lậu, thường dùng liều duy nhất 3 g với 1 g probenecid cho nam hay 2 g với 0,5 g probenecid cho nữ. Dùng kết hợp với probenecid sẽ kéo dài thời gian đào thải của cephalexin và làm tăng nồng độ trong huyết thanh từ 50 - 100%. Cho đến nay, cephalexin chưa thấy có độc tính với thận. Tuy nhiên, cũng như đối với những kháng sinh đào thải chủ yếu qua thận, có thể có tích tụ thuốc trong cơ thể khi chức năng thận giảm dưới một nửa mức bình thường. Do đó, nên giảm liều tối đa khuyến cáo (nghĩa là 6 g/ngày cho người lớn, 4 g/ngày cho trẻ em) cho phù hợp với những bệnh này. Ở người cao tuổi, cần đánh giá mức độ suy thận. Điều chỉnh liều khi có suy thận: Nếu độ thanh thải creatinin (TTC) > 50 ml/phút, creatinin huyết thanh (CHT) < 132 micromol/l, liều duy trì tối đa (LDTTĐ) 1 g, 4 lần trong 24 giờ. Nếu TTC là 49 - 20 ml/phút, CHT: 133 - 295 micromol/lít, LDTTĐ: 1 g, 3 lần trong 24 giờ; nếu TTC là 19 - 10 ml/phút, CHT: 296 - 470 micromol/lít, LDTTĐ: 500 mg, 3 lần trong 24 giờ; nếu TTC < 10 ml/phút, CHT > 471 micromol/lít, LDTTĐ: 250 mg, 2 lần trong 24 giờ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-803b-be1f-f946aa56325b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "e98b46a1-0c03-4a47-a6a5-2d3bb3eb5055"
+          },
+          "created_time": "2026-12-24T07:12:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hoặc theo sự hướng dẫn của thầy thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hoặc theo sự hướng dẫn của thầy thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "1cf28d4f-9833-4779-b35c-8d89c26eeb04",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80ec-803a-c600392c0439",
+          "parent": {
+            "type": "block_id",
+            "block_id": "1cf28d4f-9833-4779-b35c-8d89c26eeb04"
+          },
+          "created_time": "2026-12-24T07:12:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cephalexin không dùng cho người bệnh có tiền sử dị ứng với kháng sinh nhóm cephalosporin",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cephalexin không dùng cho người bệnh có tiền sử dị ứng với kháng sinh nhóm cephalosporin",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "9683fe7a-926d-4c08-bb61-7ef8c4ca7512",
+          "parent": {
+            "type": "block_id",
+            "block_id": "1cf28d4f-9833-4779-b35c-8d89c26eeb04"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không dùng cephalosporin cho người bệnh có tiền sử sốc phản vệ do penicilin hoặc phản ứng trầm trọng khác qua trung gian globulin miễn dịch IgE.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không dùng cephalosporin cho người bệnh có tiền sử sốc phản vệ do penicilin hoặc phản ứng trầm trọng khác qua trung gian globulin miễn dịch IgE.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "1d7dac65-40fc-4ef8-96de-ba0e00656f90",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THẬN TRỌNG KHI DÙNG THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THẬN TRỌNG KHI DÙNG THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80e7-8934-dfc0ee1fed92",
+          "parent": {
+            "type": "block_id",
+            "block_id": "1d7dac65-40fc-4ef8-96de-ba0e00656f90"
+          },
+          "created_time": "2026-12-24T07:12:00.000Z",
+          "last_edited_time": "2026-12-24T07:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cephalexin thường được dung nạp tốt ngay cả ở người bệnh dị ứng với penicilin, tuy nhiên cũng có một số rất ít bị dị ứng chéo. Giống như những kháng sinh phổ rộng khác, sử dụng cephalexin dài ngày có thể làm phát triển quá mức các vi khuẩn không nhạy cảm (ví dụ, ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cephalexin thường được dung nạp tốt ngay cả ở người bệnh dị ứng với penicilin, tuy nhiên cũng có một số rất ít bị dị ứng chéo. Giống như những kháng sinh phổ rộng khác, sử dụng cephalexin dài ngày có thể làm phát triển quá mức các vi khuẩn không nhạy cảm (ví dụ, ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Candida",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Candida",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Enterococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Enterococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Clostridium difficile",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Clostridium difficile",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "), trong trường hợp này nên ngừng thuốc. Đã có thông báo viêm đại tràng màng giả khi sử dụng các kháng sinh phổ rộng, vì vậy cần phải chú ý tới việc chẩn đoán bệnh này ở người bệnh tiêu chảy nặng trong hoặc sau khi dùng kháng sinh. Giống như với những kháng sinh được đào thải chủ yếu qua thận, khi thận suy, phải giảm liều cephalexin cho thích hợp. Thực nghiệm trên labo và kinh nghiệm lâm sàng không có bằng chứng gây quái thai, tuy nhiên nên thận trọng khi dùng trong những tháng đầu của thai kì như đối với mọi loại thuốc khác. Ở người bệnh dùng cephalexin có thể có phản ứng dương tính giả khi xét nghiệm glucose niệu bằng dung dịch \"Benedict\", dung dịch \"Fehling\" hay viên \"Clinitest\", nhưng với các xét nghiệm bằng enzym thì không bị ảnh hưởng. Có thông báo cephalexin gây dương tính thử nghiệm Coombs. Cefalexin có thể ảnh hưởng đến việc định lượng creatinin bằng picrat kiềm, cho kết quả cao giả tạo, tuy nhiên mức tăng dường như không có ý nghĩa trong lâm sàng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "), trong trường hợp này nên ngừng thuốc. Đã có thông báo viêm đại tràng màng giả khi sử dụng các kháng sinh phổ rộng, vì vậy cần phải chú ý tới việc chẩn đoán bệnh này ở người bệnh tiêu chảy nặng trong hoặc sau khi dùng kháng sinh. Giống như với những kháng sinh được đào thải chủ yếu qua thận, khi thận suy, phải giảm liều cephalexin cho thích hợp. Thực nghiệm trên labo và kinh nghiệm lâm sàng không có bằng chứng gây quái thai, tuy nhiên nên thận trọng khi dùng trong những tháng đầu của thai kì như đối với mọi loại thuốc khác. Ở người bệnh dùng cephalexin có thể có phản ứng dương tính giả khi xét nghiệm glucose niệu bằng dung dịch \"Benedict\", dung dịch \"Fehling\" hay viên \"Clinitest\", nhưng với các xét nghiệm bằng enzym thì không bị ảnh hưởng. Có thông báo cephalexin gây dương tính thử nghiệm Coombs. Cefalexin có thể ảnh hưởng đến việc định lượng creatinin bằng picrat kiềm, cho kết quả cao giả tạo, tuy nhiên mức tăng dường như không có ý nghĩa trong lâm sàng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "6651f95e-17c0-4feb-a032-595d45466719",
+          "parent": {
+            "type": "block_id",
+            "block_id": "1d7dac65-40fc-4ef8-96de-ba0e00656f90"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thời kỳ mang thai:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thời kỳ mang thai:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nghiên cứu thực nghiệm và kinh nghiệm lâm sàng chưa cho thấy có dấu hiệu về độc tính cho thai và gây quái thai. Tuy nhiên chỉ nên dùng cephalexin cho người mang thai khi thật cần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nghiên cứu thực nghiệm và kinh nghiệm lâm sàng chưa cho thấy có dấu hiệu về độc tính cho thai và gây quái thai. Tuy nhiên chỉ nên dùng cephalexin cho người mang thai khi thật cần.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "8acdbe53-90e3-474a-9c2f-63f623566bb7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "1d7dac65-40fc-4ef8-96de-ba0e00656f90"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thời kỳ cho con bú",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thời kỳ cho con bú",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ":",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ":",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nồng độ cephalexin trong sữa mẹ rất thấp. Mặc dù vậy, vẫn nên cân nhắc việc ngừng cho con bú nhất thời trong thời gian mà người mẹ dùng cephalexin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nồng độ cephalexin trong sữa mẹ rất thấp. Mặc dù vậy, vẫn nên cân nhắc việc ngừng cho con bú nhất thời trong thời gian mà người mẹ dùng cephalexin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ed3ba24c-d3d9-4807-bcf9-3f3fc7a1a76b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TƯƠNG TÁC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TƯƠNG TÁC THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-807a-8745-cf8a9c3e0cc7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ed3ba24c-d3d9-4807-bcf9-3f3fc7a1a76b"
+          },
+          "created_time": "2026-12-24T07:13:00.000Z",
+          "last_edited_time": "2026-12-24T07:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng cephalosporin liều cao cùng với các thuốc khác cũng độc với thận, như aminoglycosid hay thuốc lợi tiểu mạnh (ví dụ furosemid, acid ethacrynic và piretanid) có thể ảnh hưởng xấu tới chức năng thận. Kinh nghiệm lâm sàng cho thấy không có vấn đề gì với cephalexin ở mức liều đã khuyến cáo. Đã có những thông báo lẻ tẻ về cephalexin làm giảm tác dụng của oestrogen trong thuốc uống tránh thai. Cholestyramin gắn với cephalexin ở ruột làm chậm sự hấp thu của chúng. Tương tác này có thể ít quan trọng. Probenecid làm tăng nồng độ trong huyết thanh và tăng thời gian bán thải của cephalexin. Tuy nhiên, thường không cần phải quan tâm gì đặc biệt. Tương tác này đã được khai thác để điều trị bệnh lậu (xin đọc phần \"liều lượng\").",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng cephalosporin liều cao cùng với các thuốc khác cũng độc với thận, như aminoglycosid hay thuốc lợi tiểu mạnh (ví dụ furosemid, acid ethacrynic và piretanid) có thể ảnh hưởng xấu tới chức năng thận. Kinh nghiệm lâm sàng cho thấy không có vấn đề gì với cephalexin ở mức liều đã khuyến cáo. Đã có những thông báo lẻ tẻ về cephalexin làm giảm tác dụng của oestrogen trong thuốc uống tránh thai. Cholestyramin gắn với cephalexin ở ruột làm chậm sự hấp thu của chúng. Tương tác này có thể ít quan trọng. Probenecid làm tăng nồng độ trong huyết thanh và tăng thời gian bán thải của cephalexin. Tuy nhiên, thường không cần phải quan tâm gì đặc biệt. Tương tác này đã được khai thác để điều trị bệnh lậu (xin đọc phần \"liều lượng\").",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "c31142eb-0171-4904-a5e5-d932d93ae99a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÁC DỤNG KHÔNG MONG MUỐN (ADR)",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÁC DỤNG KHÔNG MONG MUỐN (ADR)",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8041-8595-f2f4568130a9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "c31142eb-0171-4904-a5e5-d932d93ae99a"
+          },
+          "created_time": "2026-12-24T07:13:00.000Z",
+          "last_edited_time": "2026-12-24T07:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tỉ lệ phản ứng không mong muốn khoảng 3 - 6% trên toàn bộ số người bệnh điều trị. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tỉ lệ phản ứng không mong muốn khoảng 3 - 6% trên toàn bộ số người bệnh điều trị. ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thường gặp, ADR > 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thường gặp, ADR > 1/100",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tiêu hóa: Tiêu chảy, buồn nôn. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tiêu hóa: Tiêu chảy, buồn nôn. ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ít gặp, 1/1000 < ADR < 1/100",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ít gặp, 1/1000 < ADR < 1/100",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Máu: Tăng bạch cầu ưa eosin. Da: Nổi ban, mày đay, ngứa. Gan: Tăng transaminase gan có hồi phục. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Máu: Tăng bạch cầu ưa eosin. Da: Nổi ban, mày đay, ngứa. Gan: Tăng transaminase gan có hồi phục. ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiếm gặp, ADR < 1/1000",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiếm gặp, ADR < 1/1000",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Toàn thân: Đau đầu, chóng mặt, phản ứng phản vệ, mệt mỏi. Máu: Giảm bạch cầu trung tính, giảm tiểu cầu. Tiêu hóa: Rối loạn tiêu hóa, đau bụng, viêm đại tràng giả mạc. Da: Hội chứng Stevens - Johnson, hồng ban đa dạng, hoại tử biểu bì nhiễm độc (hội chứng Lyell), phù Quincke. Gan: Viêm gan, vàng da ứ mật. Tiết niệu - sinh dục: Ngứa bộ phận sinh dục, viêm âm đạo, viêm thận kẽ có hồi phục. Đã có thông báo về những triệu chứng thần kinh trung ương như chóng mặt, lẫn, kích động và ảo giác, nhưng chưa hoàn toàn chứng minh được mối liên quan với cephalexin.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Toàn thân: Đau đầu, chóng mặt, phản ứng phản vệ, mệt mỏi. Máu: Giảm bạch cầu trung tính, giảm tiểu cầu. Tiêu hóa: Rối loạn tiêu hóa, đau bụng, viêm đại tràng giả mạc. Da: Hội chứng Stevens - Johnson, hồng ban đa dạng, hoại tử biểu bì nhiễm độc (hội chứng Lyell), phù Quincke. Gan: Viêm gan, vàng da ứ mật. Tiết niệu - sinh dục: Ngứa bộ phận sinh dục, viêm âm đạo, viêm thận kẽ có hồi phục. Đã có thông báo về những triệu chứng thần kinh trung ương như chóng mặt, lẫn, kích động và ảo giác, nhưng chưa hoàn toàn chứng minh được mối liên quan với cephalexin.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "ddcf4f86-5a3f-477e-a0b4-e833ebeb1a21",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HƯỚNG DẪN CÁCH XỬ TRÍ ADR",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HƯỚNG DẪN CÁCH XỬ TRÍ ADR",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80a4-8377-e9abf128639f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ddcf4f86-5a3f-477e-a0b4-e833ebeb1a21"
+          },
+          "created_time": "2026-12-24T07:13:00.000Z",
+          "last_edited_time": "2026-12-24T07:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Ngừng cephalexin. Nếu dị ứng hoặc quá mẫn nghiêm trọng, cần tiến hành điều trị hỗ trợ (đảm bảo thông khí và sử dụng epinephrin, oxygen, tiêm steroid tĩnh mạch).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Ngừng cephalexin. Nếu dị ứng hoặc quá mẫn nghiêm trọng, cần tiến hành điều trị hỗ trợ (đảm bảo thông khí và sử dụng epinephrin, oxygen, tiêm steroid tĩnh mạch).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "7a10378d-6335-400c-902a-c2dc496b230f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "ddcf4f86-5a3f-477e-a0b4-e833ebeb1a21"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu viêm đại tràng có màng giả thể nhẹ thường chỉ cần ngừng thuốc, các trường hợp thể vừa và nặng, cần lưu ý cho dùng các dịch và chất điện giải, bổ sung protein và điều trị kháng sinh có tác dụng điều trị viêm đại tràng do ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu viêm đại tràng có màng giả thể nhẹ thường chỉ cần ngừng thuốc, các trường hợp thể vừa và nặng, cần lưu ý cho dùng các dịch và chất điện giải, bổ sung protein và điều trị kháng sinh có tác dụng điều trị viêm đại tràng do ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "C. difficile",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "C. difficile",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ".",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ".",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "49ec748b-dbd8-489c-82da-30c49c878d5d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80c3-86e6-dcf6041c900b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "49ec748b-dbd8-489c-82da-30c49c878d5d"
+          },
+          "created_time": "2026-12-24T07:14:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cephalexin là kháng sinh nhóm cephalosporin thế hệ 1. Cephalexin là kháng sinh uống, có phổ kháng khuẩn như các cephalosporin thế hệ 1. Cephalexin bền vững với penicilinase của ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cephalexin là kháng sinh nhóm cephalosporin thế hệ 1. Cephalexin là kháng sinh uống, có phổ kháng khuẩn như các cephalosporin thế hệ 1. Cephalexin bền vững với penicilinase của ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", do đó có tác dụng với cả các chủng ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", do đó có tác dụng với cả các chủng ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus aureus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus aureus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " tiết penicilinase kháng penicilin (hay ampicillin). Cephalexin có tác dụng in vitro trên các vi khuẩn sau: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " tiết penicilinase kháng penicilin (hay ampicillin). Cephalexin có tác dụng in vitro trên các vi khuẩn sau: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Streptococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Streptococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " beta tan máu; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " beta tan máu; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", gồm các chủng tiết coagulase (+), coagulase (-) và penicilinase; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", gồm các chủng tiết coagulase (+), coagulase (-) và penicilinase; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Streptococcus pneumoniae",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Streptococcus pneumoniae",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "; một số ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "; một số ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Escherichia coli",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Escherichia coli",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Proteus mirabilis",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Proteus mirabilis",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "; một số ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "; một số ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Klebsiella",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Klebsiella",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " spp. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " spp. ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Branhamella catarrhalis",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Branhamella catarrhalis",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Shigella",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Shigella",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ". ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ". ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Haemophilus influenzae",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Haemophilus influenzae",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " thường giảm nhạy cảm. Cephalexin cũng có tác dụng trên đa số các ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " thường giảm nhạy cảm. Cephalexin cũng có tác dụng trên đa số các ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "E. coli",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "E. coli",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " kháng ampicillin. Hầu hết các chủng ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " kháng ampicillin. Hầu hết các chủng ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Enterococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Enterococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " (",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " (",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Streptococcus faecalis",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Streptococcus faecalis",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ") và một ít chủng ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ") và một ít chủng ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " kháng cephalexin. ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " kháng cephalexin. ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Proteus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Proteus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " indol dương tính, một số ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " indol dương tính, một số ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Enterobacter",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Enterobacter",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " spp, ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " spp, ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Pseudomonas aeruginosa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Pseudomonas aeruginosa",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bacteroides",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bacteroides",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " spp, cũng thấy có kháng thuốc. Khi thử nghiệm in vitro, ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " spp, cũng thấy có kháng thuốc. Khi thử nghiệm in vitro, ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " biểu lộ khả năng kháng chéo giữa cephalexin và các kháng sinh loại methicilin. Theo số liệu (ASTS) 1997, cephalexin có tác dụng với ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " biểu lộ khả năng kháng chéo giữa cephalexin và các kháng sinh loại methicilin. Theo số liệu (ASTS) 1997, cephalexin có tác dụng với ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Staphylococcus aureus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Staphylococcus aureus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Salmonella",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Salmonella",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ", ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ", ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "E. coli",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "E. coli",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " có tỉ lệ kháng cephalexin khoảng 50%; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " có tỉ lệ kháng cephalexin khoảng 50%; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Proteus",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Proteus",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " có tỉ lệ kháng khoảng 25%; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " có tỉ lệ kháng khoảng 25%; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Enterobacter",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Enterobacter",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " có tỉ lệ kháng khoảng 23%; ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " có tỉ lệ kháng khoảng 23%; ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Pseudomonas aeruginosa",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Pseudomonas aeruginosa",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " có tỉ lệ kháng khoảng 20%.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " có tỉ lệ kháng khoảng 20%.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "7c8bb36e-ffac-4544-9d43-c5f9dca0b097",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80ad-aaf4-cd42c9a48542",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7c8bb36e-ffac-4544-9d43-c5f9dca0b097"
+          },
+          "created_time": "2026-12-24T07:14:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": " Cephalexin hầu như được hấp thu hoàn toàn ở đường tiêu hóa và đạt nồng độ đỉnh trong huyết tương vào khoảng 9 và 18 microgam/ml sau một giờ với liều uống tương ứng 250 và 500 mg; liều gấp đôi đạt nồng độ đỉnh gấp đôi. Uống cephalexin cùng với thức ăn có thể làm chậm khả năng hấp thu nhưng tổng lượng thuốc hấp thu không thay đổi. Có tới 15% liều cephalexin gắn kết với protein huyết tương. Nửa đời trong huyết tương ở người lớn có chức năng thận bình thường là 0,5 - 1,2 giờ, nhưng ở trẻ sơ sinh dài hơn (5 giờ); và tăng khi chức năng thận suy giảm. Cephalexin phân bố rộng khắp cơ thể, nhưng lượng trong dịch não tủy không đáng kể. Cephalexin qua được nhau thai và bài tiết vào sữa mẹ với nồng độ thấp. Cephalexin không bị chuyển hóa. Thể tích phân bố của cephalexin là 18 lít/1,78 m diện tích cơ thể. Khoảng 80% liều dùng thải trừ ra nước tiểu ở dạng không đổi trong 6 giờ đầu qua lọc cầu thận và bài tiết ở ống thận; với liều 500 mg cephalexin, nồng độ trong nước tiểu cao hơn 1 mg/ml. Probenecid làm chậm bài tiết cephalexin trong nước tiểu. Có thể tìm thấy cephalexin ở nồng độ có tác dụng trị liệu trong mật và một ít cephalexin có thể thải trừ qua đường này. Cephalexin được đào thải qua lọc máu và thẩm phân màng bụng (20% - 50%).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Cephalexin hầu như được hấp thu hoàn toàn ở đường tiêu hóa và đạt nồng độ đỉnh trong huyết tương vào khoảng 9 và 18 microgam/ml sau một giờ với liều uống tương ứng 250 và 500 mg; liều gấp đôi đạt nồng độ đỉnh gấp đôi. Uống cephalexin cùng với thức ăn có thể làm chậm khả năng hấp thu nhưng tổng lượng thuốc hấp thu không thay đổi. Có tới 15% liều cephalexin gắn kết với protein huyết tương. Nửa đời trong huyết tương ở người lớn có chức năng thận bình thường là 0,5 - 1,2 giờ, nhưng ở trẻ sơ sinh dài hơn (5 giờ); và tăng khi chức năng thận suy giảm. Cephalexin phân bố rộng khắp cơ thể, nhưng lượng trong dịch não tủy không đáng kể. Cephalexin qua được nhau thai và bài tiết vào sữa mẹ với nồng độ thấp. Cephalexin không bị chuyển hóa. Thể tích phân bố của cephalexin là 18 lít/1,78 m diện tích cơ thể. Khoảng 80% liều dùng thải trừ ra nước tiểu ở dạng không đổi trong 6 giờ đầu qua lọc cầu thận và bài tiết ở ống thận; với liều 500 mg cephalexin, nồng độ trong nước tiểu cao hơn 1 mg/ml. Probenecid làm chậm bài tiết cephalexin trong nước tiểu. Có thể tìm thấy cephalexin ở nồng độ có tác dụng trị liệu trong mật và một ít cephalexin có thể thải trừ qua đường này. Cephalexin được đào thải qua lọc máu và thẩm phân màng bụng (20% - 50%).",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "2487b506-270d-4002-8f32-a35202c97193",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUÁ LIỀU VÀ CÁCH XỬ TRÍ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8007-a523-f22143db1dcd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "2487b506-270d-4002-8f32-a35202c97193"
+          },
+          "created_time": "2026-12-24T07:14:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Triệu chứng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Triệu chứng:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Sau quá liều cấp tính, phần lớn chỉ gây buồn nôn, nôn và tiêu chảy, tuy nhiên có thể gây quá mẫn thần kinh cơ và cơn động kinh, đặc biệt ở người bệnh bị suy thận.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Sau quá liều cấp tính, phần lớn chỉ gây buồn nôn, nôn và tiêu chảy, tuy nhiên có thể gây quá mẫn thần kinh cơ và cơn động kinh, đặc biệt ở người bệnh bị suy thận.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "207d2e99-f84d-4858-b6da-e673e3717adf",
+          "parent": {
+            "type": "block_id",
+            "block_id": "2487b506-270d-4002-8f32-a35202c97193"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách xử trí:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách xử trí:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Xử trí quá liều cần xem xét đến khả năng quá liều của nhiều loại thuốc, sự tương tác thuốc và động học bất thường của người bệnh. Không cần phải rửa dạ dày, trừ khi đã uống cephalexin gấp 5 - 10 lần liều bình thường.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Xử trí quá liều cần xem xét đến khả năng quá liều của nhiều loại thuốc, sự tương tác thuốc và động học bất thường của người bệnh. Không cần phải rửa dạ dày, trừ khi đã uống cephalexin gấp 5 - 10 lần liều bình thường.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "e3f7ad74-b7fb-4d64-b1f8-366187b10b28",
+          "parent": {
+            "type": "block_id",
+            "block_id": "2487b506-270d-4002-8f32-a35202c97193"
+          },
+          "created_time": "2026-12-24T07:05:00.000Z",
+          "last_edited_time": "2026-12-24T07:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lọc máu có thể giúp đào thải thuốc khỏi máu, nhưng thường không cần. Bảo vệ đường hô hấp của người bệnh, hỗ trợ thông khí và truyền dịch. Cho uống than hoạt nhiều lần thay thế hoặc thêm vào việc rửa dạ dày. Cần bảo vệ đường hô hấp của người bệnh lúc đang rửa dạ dày hoặc đang dùng than hoạt.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lọc máu có thể giúp đào thải thuốc khỏi máu, nhưng thường không cần. Bảo vệ đường hô hấp của người bệnh, hỗ trợ thông khí và truyền dịch. Cho uống than hoạt nhiều lần thay thế hoặc thêm vào việc rửa dạ dày. Cần bảo vệ đường hô hấp của người bệnh lúc đang rửa dạ dày hoặc đang dùng than hoạt.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "440b2a47-4a9d-800e-ae0b-d681bce45b8b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:14:00.000Z",
+      "last_edited_time": "2026-12-24T07:15:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÔNG TIN THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÔNG TIN THUỐC",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80e7-93b3-db7157548b9f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-800e-ae0b-d681bce45b8b"
+          },
+          "created_time": "2026-12-24T07:14:00.000Z",
+          "last_edited_time": "2026-12-24T07:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "BẢO QUẢN:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "BẢO QUẢN:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nơi khô mát, nhiệt độ dưới 30°C, tránh ánh sáng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nơi khô mát, nhiệt độ dưới 30°C, tránh ánh sáng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-80b2-80e8-cee36720bc8b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-800e-ae0b-d681bce45b8b"
+          },
+          "created_time": "2026-12-24T07:15:00.000Z",
+          "last_edited_time": "2026-12-24T07:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "HẠN DÙNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "HẠN DÙNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 36 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 36 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-8022-b495-ff8ebadbb7a1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-800e-ae0b-d681bce45b8b"
+          },
+          "created_time": "2026-12-24T07:15:00.000Z",
+          "last_edited_time": "2026-12-24T07:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "TIÊU CHUẨN ÁP DỤNG:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "TIÊU CHUẨN ÁP DỤNG:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Tiêu chuẩn cơ sở",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Tiêu chuẩn cơ sở",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "440b2a47-4a9d-800c-b8f6-c338c00fe1ef",
+          "parent": {
+            "type": "block_id",
+            "block_id": "440b2a47-4a9d-800e-ae0b-d681bce45b8b"
+          },
+          "created_time": "2026-12-24T07:15:00.000Z",
+          "last_edited_time": "2026-12-24T07:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CỬU LONG",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CỬU LONG",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "\n150 đường 14/9 - Phường 5 - TP. Vĩnh Long - Tỉnh Vĩnh Long",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "\n150 đường 14/9 - Phường 5 - TP. Vĩnh Long - Tỉnh Vĩnh Long",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "65ed9591-d2ee-47cb-b0bc-d2947877f1b0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "440b2a47-4a9d-80ae-b308-d26136db197a"
+      },
+      "created_time": "2026-12-24T07:05:00.000Z",
+      "last_edited_time": "2026-12-24T07:16:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-24T14:44:38.004Z"
+}
