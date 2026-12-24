@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d800d98b2cf75a5e72a0a",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: Mixtard® 30 | Hoạt chất: 30% insulin hòa tan và 70% insulin isophane.",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d800d98b2cf75a5e72a0a",
+    "time": 1798108145235,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d8094ad52ea3765763b40",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: PARA-OPC 150 mg | Hoạt chất: Paracetamol",
@@ -389,14 +397,6 @@
     "body": "test",
     "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
     "time": 1796917488527,
-    "source": "manual"
-  },
-  {
-    "id": "manual_f42e8abb-1afb-4426-b302-ac34c8e9508e",
-    "title": "test",
-    "body": "test",
-    "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
-    "time": 1796917446873,
     "source": "manual"
   }
 ]
