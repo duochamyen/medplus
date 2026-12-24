@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d807297bafad0fa666bb8",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: CALDIHASAN | Hoạt chất: Calci carbonat + Vitamin D3",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d807297bafad0fa666bb8",
+    "time": 1798108145235,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d8055b3fcf554962d6b8b",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: DAPHAZYL | Hoạt chất: Spiramycin \nMetronidazol",
@@ -390,13 +398,5 @@
     "url": "https://duochy.io.vn/?hdsd=432b2a474a9d80188772e1031a964407",
     "time": 1796974471668,
     "source": "drug_update"
-  },
-  {
-    "id": "manual_f194fc02-b47e-4c2a-b523-2f63775f44ba",
-    "title": "Khoa dược có thuốc mới",
-    "body": "Khoa dược có thuốc mới",
-    "url": "https://www.duochy.io.vn/?hdsd=e46b2a474a9d8299814581b41fe4e0cc",
-    "time": 1796972047375,
-    "source": "manual"
   }
 ]
