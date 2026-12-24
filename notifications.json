@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d8094ad52ea3765763b40",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: PARA-OPC 150 mg | Hoạt chất: Paracetamol",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d8094ad52ea3765763b40",
+    "time": 1798107674627,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_43eb2a474a9d80f9abc7e7814d2246f8",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: THUỐC CAM HÀNG BẠC\nGIA TRUYỀN TÙNG LỘC | Hoạt chất: Nhân sâm 0,5g + Đảng sâm 1g +Bạch linh 0,7g+Bạch truật 0,6 g+Cam thảo 0,45g+Ý dĩ 0,50g +Hoài sơn 0,55g+Khiếm thực 0,30g\n+Liên nhục 1,2g+Mạch nha 0,5g +Sử quân tử 0,4g+Sơn tra 0,5g +Thần khúc 0,2g+Cốc tinh thảo 0,12g+Ô tặc cốt 0,17g+Bạch biển đậu 0,31g",
@@ -390,13 +398,5 @@
     "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
     "time": 1796917446873,
     "source": "manual"
-  },
-  {
-    "id": "drug_update_430b2a474a9d8009b11ff541358a897b",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: ANTIFACID | Hoạt chất: Famotidin",
-    "url": "https://duochy.io.vn/?hdsd=430b2a474a9d8009b11ff541358a897b",
-    "time": 1796900199427,
-    "source": "drug_update"
   }
 ]
