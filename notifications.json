@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d801eada9e0823dc3746b",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: SCHAAF | Hoạt chất: Doxazosin mesylat",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d801eada9e0823dc3746b",
+    "time": 1798108145235,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d80a4ac8fe5a56ce1df36",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: Cotrimoxazol 800/160 | Hoạt chất: Sulfamethoxazol + trimethoprim",
@@ -389,14 +397,6 @@
     "body": "khoa dược có thuốc mới",
     "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
     "time": 1797209391312,
-    "source": "manual"
-  },
-  {
-    "id": "manual_f031a1a0-c817-4dca-bdd1-35f8c9fa27f7",
-    "title": "khoa dược có thuốc mới",
-    "body": "khoa dược có thuốc mới",
-    "url": "https://www.duochy.io.vn/?hdsd=8e2b2a474a9d8202b1bb81d729b646e1",
-    "time": 1797209302268,
     "source": "manual"
   }
 ]
