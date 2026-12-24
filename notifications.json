@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_440b2a474a9d80aeb308d26136db197a",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: CEFACYL® 250 | Hoạt chất: Cephalexin",
+    "url": "https://duochy.io.vn/?hdsd=440b2a474a9d80aeb308d26136db197a",
+    "time": 1798108145235,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d800d98b2cf75a5e72a0a",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: Mixtard® 30 | Hoạt chất: 30% insulin hòa tan và 70% insulin isophane.",
@@ -390,13 +398,5 @@
     "url": "https://duochy.io.vn/?hdsd=432b2a474a9d8046b3fdffd7d32d5f8b",
     "time": 1796919671955,
     "source": "drug_update"
-  },
-  {
-    "id": "manual_f785bdb1-a3ff-4599-a052-22308b5681e2",
-    "title": "test",
-    "body": "test",
-    "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
-    "time": 1796917488527,
-    "source": "manual"
   }
 ]
