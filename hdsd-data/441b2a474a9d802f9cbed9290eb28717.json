@@ -1,0 +1,4005 @@
+{
+  "page": {
+    "object": "page",
+    "id": "441b2a47-4a9d-802f-9cbe-d9290eb28717",
+    "created_time": "2026-12-25T06:23:00.000Z",
+    "last_edited_time": "2026-12-25T06:24:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": {
+      "type": "emoji",
+      "emoji": "💉"
+    },
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": null
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN® - R",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN® - R",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/WOSULIN-R-441b2a474a9d802f9cbed9290eb28717",
+    "public_url": "https://coral-monday-f3f.notion.site/WOSULIN-R-441b2a474a9d802f9cbed9290eb28717",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "441b2a47-4a9d-8062-97b2-f91dddf41c94",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "external",
+        "external": {
+          "url": ""
+        }
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "008ef2a3-e853-4e85-917e-18f2e40b09af",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Rx",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Rx",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "73e7adbc-fe71-4310-b3de-b5de2876ed11",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_1",
+      "heading_1": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN® - R",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN® - R",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "fa7207c8-8cf5-4955-94a3-67e4350bba81",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "(Lề phải: WOCKHARDT)",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "(Lề phải: WOCKHARDT)",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "bad0735f-ab27-4dbd-a824-1d660f1f2877",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thuốc này chỉ dùng theo đơn thuốc",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thuốc này chỉ dùng theo đơn thuốc",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "760754d6-52b1-4149-b5d4-7b7629fbe07e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Để xa tầm tay trẻ em",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Để xa tầm tay trẻ em",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f6db9bbd-33f9-4a46-ad20-1eccedd6686d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đọc kĩ hướng dẫn sử dụng trước khi dùng",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đọc kĩ hướng dẫn sử dụng trước khi dùng",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f02bb935-8eae-4d40-9865-9dc369f02fa4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "THÀNH PHẦN, CÔNG THỨC THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "THÀNH PHẦN, CÔNG THỨC THUỐC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "460b3506-6118-477c-9733-5ee31be2587a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Mỗi ml thuốc tiêm Insulin chứa:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Mỗi ml thuốc tiêm Insulin chứa:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6db37b60-2a81-46c9-888b-19f9bc0410f7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hoạt chất:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hoạt chất:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Insulin người (Insulin thường) 40 IU",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Insulin người (Insulin thường) 40 IU",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a621d790-6eea-42ec-a714-55a1b20948b8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "bulleted_list_item",
+      "bulleted_list_item": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tá dược:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tá dược:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " acid citric monohydrat, glycerol, kẽm (dưới dạng kẽm oxid), m-cresol, trinatri citrat dihydrat, natri hydroxid, acid hydrochloric, nước cất pha tiêm.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " acid citric monohydrat, glycerol, kẽm (dưới dạng kẽm oxid), m-cresol, trinatri citrat dihydrat, natri hydroxid, acid hydrochloric, nước cất pha tiêm.",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6647553c-a2ed-4ec0-aa62-cf6816a6e901",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "DẠNG BÀO CHẾ:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "DẠNG BÀO CHẾ:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Dung dịch tiêm.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Dung dịch tiêm.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f944c4be-d69b-4353-ba34-e0b084367f73",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Mô tả: Dung dịch thuốc tiêm vô khuẩn, không màu hoặc gần như không màu.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Mô tả: Dung dịch thuốc tiêm vô khuẩn, không màu hoặc gần như không màu.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a989fc60-8aed-4e8b-8d4d-f40b5e458cd4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5f070ba7-ff83-4431-99d8-5698ebc26717",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R được chỉ định để điều trị bệnh đái tháo đường.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R được chỉ định để điều trị bệnh đái tháo đường.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e67bd112-eab2-409e-9fae-1892990df35f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CÁCH DÙNG, LIỀU DÙNG",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CÁCH DÙNG, LIỀU DÙNG",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "aecd2a25-430a-4ba9-a3ba-ee50dde2a8ab",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Liều dùng",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Liều dùng",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6a1f762e-dceb-4079-acba-13a39f3cf1ad",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Liều dùng của insulin người được biểu thị dưới dạng đơn vị quốc tế (IU).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Liều dùng của insulin người được biểu thị dưới dạng đơn vị quốc tế (IU).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e01a6f76-63d4-4f07-a175-8449e3a58367",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Liều dùng WOSULIN-R tùy thuộc vào từng cá nhân và được xác định theo nhu cầu của bệnh nhân. Thuốc có thể dùng đơn độc hoặc kết hợp với insulin tác dụng trung bình hoặc tác dụng kéo dài trước bữa ăn chính hoặc bữa ăn nhẹ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Liều dùng WOSULIN-R tùy thuộc vào từng cá nhân và được xác định theo nhu cầu của bệnh nhân. Thuốc có thể dùng đơn độc hoặc kết hợp với insulin tác dụng trung bình hoặc tác dụng kéo dài trước bữa ăn chính hoặc bữa ăn nhẹ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "556c09d4-5fb6-4bd0-b23b-a843e32ede2b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Nhu cầu insulin của mỗi bệnh nhân thường từ 0,3 – 1,0 IU/kg/ngày.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Nhu cầu insulin của mỗi bệnh nhân thường từ 0,3 – 1,0 IU/kg/ngày.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3d283643-20e7-407d-9a40-2ad14d86bfc6",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Cần chỉnh liều nếu bệnh nhân tăng hoạt động thể lực, thay đổi chế độ ăn thông thường hoặc có bệnh mắc kèm.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Cần chỉnh liều nếu bệnh nhân tăng hoạt động thể lực, thay đổi chế độ ăn thông thường hoặc có bệnh mắc kèm.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "18da76bf-4f9d-48ba-a54e-def4c0b0e02e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đối tượng đặc biệt:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đối tượng đặc biệt:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "416ef858-f1c7-4cf4-b606-15de666d8853",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Người cao tuổi (≥ 65 tuổi)",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Người cao tuổi (≥ 65 tuổi)",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "27d7be47-f758-418e-9330-bff90a1b57cb",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R có thể dùng ở người cao tuổi. Ở người cao tuổi, cần tăng cường theo dõi glucose và chỉnh liều insulin theo từng cá thể.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R có thể dùng ở người cao tuổi. Ở người cao tuổi, cần tăng cường theo dõi glucose và chỉnh liều insulin theo từng cá thể.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "68aab556-dc19-48e4-aad0-7f54894d2228",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Suy gan và suy thận",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Suy gan và suy thận",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "90f58b83-aa6a-42ae-9be0-7284732479f1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Suy gan hoặc suy thận có thể làm giảm nhu cầu insulin của bệnh nhân.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Suy gan hoặc suy thận có thể làm giảm nhu cầu insulin của bệnh nhân.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "0b289ff0-60d6-4861-aa20-a42ec09fe67c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ở bệnh nhân suy gan hoặc suy thận, cần tăng cường theo dõi glucose và chỉnh liều insulin người theo từng cá thể.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ở bệnh nhân suy gan hoặc suy thận, cần tăng cường theo dõi glucose và chỉnh liều insulin người theo từng cá thể.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "bbda2218-e2ca-4216-a1ca-b336a46164ac",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Trẻ em",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Trẻ em",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "26930502-e6f2-4a69-897f-d016a9ebeb80",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R có thể dùng được ở trẻ em và thanh thiếu niên.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R có thể dùng được ở trẻ em và thanh thiếu niên.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "84549ca4-4d9d-494e-8f45-c1399d635e9e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chuyển từ các dạng chế phẩm insulin khác",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chuyển từ các dạng chế phẩm insulin khác",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "320f21b7-7485-4b91-8bd3-ec23b784530c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Khi chuyển từ những dạng chế phẩm insulin khác, cần chỉnh liều WOSULIN-R và liều insulin nền.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Khi chuyển từ những dạng chế phẩm insulin khác, cần chỉnh liều WOSULIN-R và liều insulin nền.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "6135cc26-d3e0-46ff-8b88-1c206ed9eef4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Theo dõi chặt chẽ lượng đường huyết được khuyến cáo trong quá trình chuyển đổi dạng insulin và trong những tuần đầu tiên sau đó.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Theo dõi chặt chẽ lượng đường huyết được khuyến cáo trong quá trình chuyển đổi dạng insulin và trong những tuần đầu tiên sau đó.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a14d5248-b4b4-40e1-a253-9ab01aed025c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Cách dùng",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Cách dùng",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "59eb1d8b-0d64-497d-9ea0-2df5270fdd4f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R là một loại insulin tác dụng nhanh và có thể được dùng kết hợp với các sản phẩm insulin tác dụng trung bình hoặc tác dụng kéo dài.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R là một loại insulin tác dụng nhanh và có thể được dùng kết hợp với các sản phẩm insulin tác dụng trung bình hoặc tác dụng kéo dài.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "4263017b-501e-4203-ac39-11198fcdf771",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R được tiêm dưới da bằng cách tiêm vào thành bụng, cơ đùi, vùng cơ mông hoặc vùng cơ delta. Các vị trí tiêm phải luôn được luân chuyển trong cùng một vùng để giảm nguy cơ loạn dưỡng mỡ và các bệnh amyloidosis ở da. Tiêm vào nếp gấp da được véo lên giảm thiểu nguy cơ tiêm bắp không định trước.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R được tiêm dưới da bằng cách tiêm vào thành bụng, cơ đùi, vùng cơ mông hoặc vùng cơ delta. Các vị trí tiêm phải luôn được luân chuyển trong cùng một vùng để giảm nguy cơ loạn dưỡng mỡ và các bệnh amyloidosis ở da. Tiêm vào nếp gấp da được véo lên giảm thiểu nguy cơ tiêm bắp không định trước.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3c9379f7-6381-4578-abf7-d01615607cb3",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Nên giữ kim tiêm dưới da ít nhất 6 giây để đảm bảo toàn bộ liều insulin đã được tiêm. Tiêm dưới da vào thành bụng đảm bảo sự hấp thu nhanh hơn các vị trí tiêm khác. Thời gian tác dụng sẽ thay đổi tùy theo liều dùng, vị trí tiêm, lưu lượng máu, nhiệt độ và mức độ hoạt động thể chất.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Nên giữ kim tiêm dưới da ít nhất 6 giây để đảm bảo toàn bộ liều insulin đã được tiêm. Tiêm dưới da vào thành bụng đảm bảo sự hấp thu nhanh hơn các vị trí tiêm khác. Thời gian tác dụng sẽ thay đổi tùy theo liều dùng, vị trí tiêm, lưu lượng máu, nhiệt độ và mức độ hoạt động thể chất.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a717efb0-2607-4174-ac68-6d4ff1229d31",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Việc tiêm nên được thực hiện trong vòng 30 phút trước bữa ăn chính hoặc bữa ăn nhẹ chứa carbohydrate.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Việc tiêm nên được thực hiện trong vòng 30 phút trước bữa ăn chính hoặc bữa ăn nhẹ chứa carbohydrate.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ae42f05e-21da-4aa7-941f-91380e683c36",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Do nguy cơ kết tủa trong một số ống bơm insulin, không sử dụng WOSULIN-R trong bơm insulin để truyền insulin dưới da liên tục.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Do nguy cơ kết tủa trong một số ống bơm insulin, không sử dụng WOSULIN-R trong bơm insulin để truyền insulin dưới da liên tục.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "95a9850b-93cb-4ca9-9a4a-8b4407e0313a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tiêm tĩnh mạch:",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tiêm tĩnh mạch:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a33beccc-1fb9-477f-8107-933a103c1c7e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R có thể tiêm tĩnh mạch nếu cần thiết. Việc này cần được thực hiện bởi chuyên gia.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R có thể tiêm tĩnh mạch nếu cần thiết. Việc này cần được thực hiện bởi chuyên gia.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8d1a4aa8-46c2-4242-9e88-d40d5d1aba5d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R với nồng độ insulin người từ 0,05 IU/ml đến 1,0 IU/ml được tiêm truyền trong các loại dịch truyền 0,9% natri clorid, 5% dextrose và 10% dextrose với 40 mmol/l kali clorid đựng trong túi tiêm truyền bằng polypropylen, ổn định ở nhiệt độ phòng trong 24 giờ. Mặc dù ổn định theo thời gian, sẽ có một lượng insulin nào đó dần dần bị hấp thu bởi vật liệu túi dịch truyền. Cần theo dõi đường huyết trong khi tiêm truyền.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R với nồng độ insulin người từ 0,05 IU/ml đến 1,0 IU/ml được tiêm truyền trong các loại dịch truyền 0,9% natri clorid, 5% dextrose và 10% dextrose với 40 mmol/l kali clorid đựng trong túi tiêm truyền bằng polypropylen, ổn định ở nhiệt độ phòng trong 24 giờ. Mặc dù ổn định theo thời gian, sẽ có một lượng insulin nào đó dần dần bị hấp thu bởi vật liệu túi dịch truyền. Cần theo dõi đường huyết trong khi tiêm truyền.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "d7dcdb83-c4c3-4dd6-b06d-3d20e485585a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sử dụng với ống tiêm",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sử dụng với ống tiêm",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "1c4429da-4167-4295-a0d2-bb74778fc1c5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lọ WOSULIN-R được sử dụng với ống tiêm insulin có thang chia đơn vị tương ứng. Khi trộn hai loại insulin, luôn trộn các chế phẩm insulin theo cùng trình tự.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lọ WOSULIN-R được sử dụng với ống tiêm insulin có thang chia đơn vị tương ứng. Khi trộn hai loại insulin, luôn trộn các chế phẩm insulin theo cùng trình tự.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "855d5338-50f0-40aa-ad2c-b3c002efc2ce",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CHỐNG CHỈ ĐỊNH",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CHỐNG CHỈ ĐỊNH",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f0b3646b-2a3f-496a-b173-8ddf4fb23a78",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quá mẫn với hoạt chất hay bất kì tá dược nào của thuốc.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quá mẫn với hoạt chất hay bất kì tá dược nào của thuốc.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ef2abbe2-225a-4e23-8eca-0dfc2bb21003",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "CẢNH BÁO VÀ THẬN TRỌNG KHI DÙNG THUỐC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f2747731-f639-4662-8d60-b217142c5a55",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Trước khi di chuyển đến nơi có khác biệt về múi giờ, bệnh nhân nên tham khảo ý kiến của bác sĩ vì điều này có nghĩa là bệnh nhân phải tiêm insulin và các bữa ăn ở những thời điểm khác.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Trước khi di chuyển đến nơi có khác biệt về múi giờ, bệnh nhân nên tham khảo ý kiến của bác sĩ vì điều này có nghĩa là bệnh nhân phải tiêm insulin và các bữa ăn ở những thời điểm khác.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "2afca59d-1df8-4fa7-9518-a18a89f9b1e4",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tăng đường huyết",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tăng đường huyết",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5886110e-f09e-4034-b605-1e66e2ed97a7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Việc điều trị không đủ liều hoặc không liên tục, đặc biệt là ở bệnh đái tháo đường tuýp 1, có thể dẫn đến tăng đường huyết và nhiễm toan ceton do đái tháo đường. Thông thường, các triệu chứng đầu tiên của tăng đường huyết tăng dần trong khoảng vài giờ hoặc vài ngày. Các triệu chứng bao gồm: khát nước, tiểu nhiều lần, buồn nôn, nôn, buồn ngủ, da khô đỏ,",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Việc điều trị không đủ liều hoặc không liên tục, đặc biệt là ở bệnh đái tháo đường tuýp 1, có thể dẫn đến tăng đường huyết và nhiễm toan ceton do đái tháo đường. Thông thường, các triệu chứng đầu tiên của tăng đường huyết tăng dần trong khoảng vài giờ hoặc vài ngày. Các triệu chứng bao gồm: khát nước, tiểu nhiều lần, buồn nôn, nôn, buồn ngủ, da khô đỏ,",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "18bac394-8e26-465c-80b4-1692b636d3ba",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "divider",
+      "divider": {},
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "034efadb-c5d7-43d0-a947-8f5a756bae12",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC LỰC HỌC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "86be4314-87a3-4b7d-b629-6688ddfc4b25",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Nhóm dược lý: thuốc dùng cho bệnh đái tháo đường. Insulin và các thuốc tương tự insulin dạng tiêm, tác dụng nhanh, insulin (người).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Nhóm dược lý: thuốc dùng cho bệnh đái tháo đường. Insulin và các thuốc tương tự insulin dạng tiêm, tác dụng nhanh, insulin (người).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "282a60d8-63c9-4847-83d9-d1451df1730e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Mã ATC: A10AB01.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Mã ATC: A10AB01.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "7870ded1-b516-4feb-8ddb-99d7cc9cc30d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Cơ chế tác động và ảnh hưởng dược lực học",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Cơ chế tác động và ảnh hưởng dược lực học",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "7d11819d-738f-4100-ba0d-011b78aa99e1",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hiệu quả làm giảm glucose huyết của insulin là do sự hấp thu glucose dễ dàng sau khi insulin gắn vào thụ thể trên tế bào cơ và tế bào mỡ, đồng thời ức chế sản xuất glucose từ gan.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hiệu quả làm giảm glucose huyết của insulin là do sự hấp thu glucose dễ dàng sau khi insulin gắn vào thụ thể trên tế bào cơ và tế bào mỡ, đồng thời ức chế sản xuất glucose từ gan.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a4830488-79e9-4d0e-96a1-9119674b8310",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Một thử nghiệm lâm sàng tại một đơn vị chăm sóc tích cực điều trị tăng đường huyết (glucose huyết trên 10 mmol/L) ở 204 bệnh nhân đái tháo đường và 1344 bệnh nhân không bị đái tháo đường trải qua đại phẫu cho thấy đường huyết trở lại mức bình thường (glucose huyết 4,4 – 6,1 mmol/L) do tiêm tĩnh mạch WOSULIN-R đã làm giảm tỷ lệ tử vong 42% (8% so với 4,6%).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Một thử nghiệm lâm sàng tại một đơn vị chăm sóc tích cực điều trị tăng đường huyết (glucose huyết trên 10 mmol/L) ở 204 bệnh nhân đái tháo đường và 1344 bệnh nhân không bị đái tháo đường trải qua đại phẫu cho thấy đường huyết trở lại mức bình thường (glucose huyết 4,4 – 6,1 mmol/L) do tiêm tĩnh mạch WOSULIN-R đã làm giảm tỷ lệ tử vong 42% (8% so với 4,6%).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "f813acc2-137e-4204-ae1f-5293a7b97af7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R là insulin tác dụng nhanh.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R là insulin tác dụng nhanh.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3074bcc9-4050-40b8-9da8-00b94d5fcf25",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tác dụng bắt đầu trong vòng ½ giờ, đạt hiệu quả tối đa trong vòng 1,5-3,5 giờ và toàn bộ thời gian tác dụng khoảng 7-8 giờ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tác dụng bắt đầu trong vòng ½ giờ, đạt hiệu quả tối đa trong vòng 1,5-3,5 giờ và toàn bộ thời gian tác dụng khoảng 7-8 giờ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "7c9930f7-6d76-4fdd-8b0d-9a63e1f30b12",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐẶC TÍNH DƯỢC ĐỘNG HỌC",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5e657e9d-30ec-4562-a180-5c123f6a0a25",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Trong máu, insulin có thời gian bán hủy vài phút. Do đó dữ liệu về tác dụng theo thời gian của chế phẩm insulin được xác định duy nhất bởi đặc tính hấp thu của nó. Quá trình này bị ảnh hưởng bởi một vài yếu tố (như liều insulin, đường tiêm, vị trí tiêm, độ dày của lớp mỡ dưới da, loại đái tháo đường). Do đó, dược động học của insulin bị ảnh hưởng bởi sự thay đổi đáng kể trong từng bệnh nhân và giữa các bệnh nhân.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Trong máu, insulin có thời gian bán hủy vài phút. Do đó dữ liệu về tác dụng theo thời gian của chế phẩm insulin được xác định duy nhất bởi đặc tính hấp thu của nó. Quá trình này bị ảnh hưởng bởi một vài yếu tố (như liều insulin, đường tiêm, vị trí tiêm, độ dày của lớp mỡ dưới da, loại đái tháo đường). Do đó, dược động học của insulin bị ảnh hưởng bởi sự thay đổi đáng kể trong từng bệnh nhân và giữa các bệnh nhân.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "bdaf04f2-7ac8-4825-8062-25c2dda1f989",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Hấp thu",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Hấp thu",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "bd7a52fc-e7ae-4bc2-8fd9-94b580c3e39a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sau khi tiêm dưới da, nồng độ tối đa trong huyết tương đạt được trong vòng 1,5-2,5 giờ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sau khi tiêm dưới da, nồng độ tối đa trong huyết tương đạt được trong vòng 1,5-2,5 giờ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "576281a5-9424-4492-8f9b-7055d1ca45d0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Phân bố",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Phân bố",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "5a54b2b9-2420-4a44-9510-1070606f6231",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Không có sự gắn kết mạnh với protein huyết tương, ngoại trừ kháng thể kháng insulin trong tuần hoàn (nếu có) đã được quan sát.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Không có sự gắn kết mạnh với protein huyết tương, ngoại trừ kháng thể kháng insulin trong tuần hoàn (nếu có) đã được quan sát.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "1a1a88d8-4fc5-4d8e-ae0e-37a14846ac14",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chuyển hóa",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chuyển hóa",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "4902d0da-7145-4b63-91f5-ee381be67ba7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Insulin người được báo cáo bị thoái hóa bởi enzym insulin protease hoặc các enzym thoái hóa insulin và protein disulfide isomerase. Một số vị trí phân cắt (thủy phân) trên phân tử insulin đã được đề xuất; sau khi phân cắt không còn dạng chuyển hóa nào được hình thành còn hoạt động.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Insulin người được báo cáo bị thoái hóa bởi enzym insulin protease hoặc các enzym thoái hóa insulin và protein disulfide isomerase. Một số vị trí phân cắt (thủy phân) trên phân tử insulin đã được đề xuất; sau khi phân cắt không còn dạng chuyển hóa nào được hình thành còn hoạt động.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "89886f17-069f-4f91-9d62-d88b10c7df1c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thải trừ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thải trừ",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8b119407-5328-406b-bf62-0db990e9a930",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thời gian bán hủy được xác định bởi tốc độ hấp thu từ mô dưới da. Do đó, thời gian bán hủy (t ½) là thước đo sự hấp thu hơn là sự thải trừ trên mỗi giây của insulin từ huyết tương (insulin trong máu có t ½ vài phút). Các thử nghiệm cho thấy t ½ khoảng 2-5 giờ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thời gian bán hủy được xác định bởi tốc độ hấp thu từ mô dưới da. Do đó, thời gian bán hủy (t ½) là thước đo sự hấp thu hơn là sự thải trừ trên mỗi giây của insulin từ huyết tương (insulin trong máu có t ½ vài phút). Các thử nghiệm cho thấy t ½ khoảng 2-5 giờ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "2c24ef20-f259-47b0-97bf-8f74fbca83c5",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Trẻ em",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": true,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Trẻ em",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e93bacb1-a425-4d74-8b0c-6b6dd5c6d20c",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dữ liệu dược động học của WOSULIN-R đã được nghiên cứu trên một số lượng nhỏ (n=18) trẻ em (6-12 tuổi) và thanh thiếu niên (13-17 tuổi) bị đái tháo đường. Các dữ liệu còn hạn chế nhưng đã cho thấy dữ liệu động học ở trẻ em và thanh thiếu niên có thể tương tự như ở người lớn. Tuy nhiên, vẫn có sự khác nhau giữa các nhóm tuổi về Cₘₐₓ, nhấn mạnh sự quan trọng về chuẩn độ liều theo cá thể.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dữ liệu dược động học của WOSULIN-R đã được nghiên cứu trên một số lượng nhỏ (n=18) trẻ em (6-12 tuổi) và thanh thiếu niên (13-17 tuổi) bị đái tháo đường. Các dữ liệu còn hạn chế nhưng đã cho thấy dữ liệu động học ở trẻ em và thanh thiếu niên có thể tương tự như ở người lớn. Tuy nhiên, vẫn có sự khác nhau giữa các nhóm tuổi về Cₘₐₓ, nhấn mạnh sự quan trọng về chuẩn độ liều theo cá thể.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "7fd2cf5a-265d-448c-98c7-7c4481cc14bf",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "QUY CÁCH ĐÓNG GÓI:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "QUY CÁCH ĐÓNG GÓI:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " Hộp 1 lọ 10 ml.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " Hộp 1 lọ 10 ml.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "973f2183-f54f-445b-b394-149a1fea1ac7",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "ĐIỀU KIỆN BẢO QUẢN:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "ĐIỀU KIỆN BẢO QUẢN:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "e02d733b-fca6-422a-868f-6d0bfad286c0",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "WOSULIN-R phải được bảo quản trong tủ lạnh (2°C - 8°C) nhưng không được để đông lạnh. Khi sử dụng, lọ thuốc có thể được giữ ở nhiệt độ dưới 30°C đến 42 ngày.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOSULIN-R phải được bảo quản trong tủ lạnh (2°C - 8°C) nhưng không được để đông lạnh. Khi sử dụng, lọ thuốc có thể được giữ ở nhiệt độ dưới 30°C đến 42 ngày.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "8468ab4a-946c-41ce-a81f-5e05b711592f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Không để sản phẩm tiếp xúc với nhiệt độ cao hoặc ánh sáng trực tiếp.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Không để sản phẩm tiếp xúc với nhiệt độ cao hoặc ánh sáng trực tiếp.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "26f044c2-75d7-4fad-aedc-42d73cbdb872",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Không được sử dụng chế phẩm insulin đã đông lạnh. Không dùng dung dịch Wosulin-R nếu nó không trong suốt và không màu như nước.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Không được sử dụng chế phẩm insulin đã đông lạnh. Không dùng dung dịch Wosulin-R nếu nó không trong suốt và không màu như nước.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ae5e1657-bb30-4e2a-920a-6ac3d1e6fc8d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sau khi mở (khi nắp hoặc lớp niêm đã bị đâm thủng bằng kim), Wosulin-R được giữ ở nhiệt độ phòng. Insulin lạnh có thể gây kích ứng khi tiêm. Vì vậy, bệnh nhân được khuyên nên lăn lọ thuốc trong lòng bàn tay 10 lần trước khi rút thuốc vào ống tiêm (sau khi đã để lọ thuốc ở nhiệt độ phòng trong 30 phút, nếu lọ thuốc được bảo quản trong tủ lạnh trước đó).",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sau khi mở (khi nắp hoặc lớp niêm đã bị đâm thủng bằng kim), Wosulin-R được giữ ở nhiệt độ phòng. Insulin lạnh có thể gây kích ứng khi tiêm. Vì vậy, bệnh nhân được khuyên nên lăn lọ thuốc trong lòng bàn tay 10 lần trước khi rút thuốc vào ống tiêm (sau khi đã để lọ thuốc ở nhiệt độ phòng trong 30 phút, nếu lọ thuốc được bảo quản trong tủ lạnh trước đó).",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9f52c51d-1069-42ec-997f-fd7675905c5d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "HẠN DÙNG:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "HẠN DÙNG:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "674a747c-b36b-4854-90d0-1810f13afbc8",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lọ thuốc chưa mở: 24 tháng kể từ ngày sản xuất",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lọ thuốc chưa mở: 24 tháng kể từ ngày sản xuất",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3e1acac5-56cb-4dee-b094-babbec194015",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sau khi sử dụng lần đầu: 42 ngày",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sau khi sử dụng lần đầu: 42 ngày",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "a296cedf-2c66-470a-a8d1-21b40cfdbd01",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TIÊU CHUẨN CHẤT LƯỢNG CỦA THUỐC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TIÊU CHUẨN CHẤT LƯỢNG CỦA THUỐC:",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " USP.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " USP.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "4c3c222e-1aa0-43a7-b289-7b7c397bc852",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "890410092323",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "890410092323",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "be93c042-da13-46d7-9ff8-337fc3364eec",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "divider",
+      "divider": {},
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "3fce0966-e619-4f37-aaf1-5b366d7dd8b9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "TÊN, ĐỊA CHỈ CỦA CƠ SỞ SẢN XUẤT THUỐC:",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "TÊN, ĐỊA CHỈ CỦA CƠ SỞ SẢN XUẤT THUỐC:",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "971d1034-cdd1-44d4-bcc3-6e55d4dbc461",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sản xuất tại Ấn Độ, bởi: ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sản xuất tại Ấn Độ, bởi: ",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": "WOCKHARDT LIMITED",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "WOCKHARDT LIMITED",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "9cd7d9c8-f367-41e5-93a3-a21d1466bb1e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Địa chỉ: Biotech Park, H-14/2, MIDC Waluj Aurangabad 431136 Maharashtra State, Ấn Độ.",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Địa chỉ: Biotech Park, H-14/2, MIDC Waluj Aurangabad 431136 Maharashtra State, Ấn Độ.",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "46779db7-dc96-4e00-86df-95583f7b7098",
+      "parent": {
+        "type": "page_id",
+        "page_id": "441b2a47-4a9d-802f-9cbe-d9290eb28717"
+      },
+      "created_time": "2026-12-25T06:23:00.000Z",
+      "last_edited_time": "2026-12-25T06:23:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "paragraph",
+      "paragraph": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "® registered trademark of Wockhardt",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "® registered trademark of Wockhardt",
+            "href": null
+          }
+        ],
+        "icon": null,
+        "color": "default"
+      },
+      "archived": false
+    }
+  ],
+  "synced_at": "2026-12-25T07:58:46.803Z"
+}
