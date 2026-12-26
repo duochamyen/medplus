@@ -1,0 +1,5160 @@
+{
+  "page": {
+    "object": "page",
+    "id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d",
+    "created_time": "2026-12-26T14:04:00.000Z",
+    "last_edited_time": "2026-12-26T14:22:00.000Z",
+    "created_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "last_edited_by": {
+      "object": "user",
+      "id": "430d872b-594c-81c5-9384-00028979445f"
+    },
+    "cover": null,
+    "icon": null,
+    "parent": {
+      "type": "data_source_id",
+      "data_source_id": "464b2a47-4a9d-822c-b0ce-07a6e1b879d6",
+      "database_id": "4c9b2a47-4a9d-83bc-8609-8136f9e48984"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+      "HDSD 2": {
+        "id": "M%7CY%5E",
+        "type": "url",
+        "url": null
+      },
+      "Điều kiện thanh toán": {
+        "id": "X%7B%5BT",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Address": {
+        "id": "lV%5Bh",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "HDSD": {
+        "id": "nNwz",
+        "type": "url",
+        "url": "https://drive.google.com/file/d/1GFU9BtkteW9wxdoKmuTiwIX9pz4H0F9F/view?usp=sharing"
+      },
+      "Hoạt chất": {
+        "id": "njqp",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Monobasic natri phosphat: 21,41 g\nDibasic natri phosphat: 7,89 g",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Monobasic natri phosphat: 21,41 g\nDibasic natri phosphat: 7,89 g",
+            "href": null
+          }
+        ]
+      },
+      "Nồng độ, hàm lượng": {
+        "id": "oN%5CC",
+        "type": "rich_text",
+        "rich_text": []
+      },
+      "Dạng bào chế": {
+        "id": "wn%5BN",
+        "type": "rich_text",
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dung dịch",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dung dịch",
+            "href": null
+          }
+        ]
+      },
+      "Biệt dược": {
+        "id": "title",
+        "type": "title",
+        "title": [
+          {
+            "type": "text",
+            "text": {
+              "content": "GOLISTIN - ENEMA",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "GOLISTIN - ENEMA",
+            "href": null
+          }
+        ]
+      }
+    },
+    "url": "https://app.notion.com/p/GOLISTIN-ENEMA-442b2a474a9d809da46fc177a6a4ff4d",
+    "public_url": "https://coral-monday-f3f.notion.site/GOLISTIN-ENEMA-442b2a474a9d809da46fc177a6a4ff4d",
+    "archived": false
+  },
+  "blocks": [
+    {
+      "object": "block",
+      "id": "442b2a47-4a9d-80c2-b13b-f5789a72ea06",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:22:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "image",
+      "image": {
+        "caption": [],
+        "type": "file",
+        "file": {
+          "expiry_time": "2026-12-26T16:10:10.623Z"
+        },
+        "_proxy": true,
+        "_blockId": "442b2a47-4a9d-80c2-b13b-f5789a72ea06"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "ecacef87-6b36-4824-9015-edbb0733a39f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:05:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": false,
+      "in_trash": false,
+      "type": "heading_1",
+      "heading_1": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "GOLISTIN - ENEMA",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "GOLISTIN - ENEMA",
+            "href": null
+          }
+        ],
+        "is_toggleable": false,
+        "color": "default"
+      },
+      "archived": false
+    },
+    {
+      "object": "block",
+      "id": "442b2a47-4a9d-8077-a03a-e52217141b9b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:08:00.000Z",
+      "last_edited_time": "2026-12-26T14:15:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "callout",
+      "callout": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Lưu ý",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Lưu ý",
+            "href": null
+          }
+        ],
+        "icon": {
+          "type": "emoji",
+          "emoji": "💡"
+        },
+        "color": "gray_background"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80c7-9256-eccc874211d0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-8077-a03a-e52217141b9b"
+          },
+          "created_time": "2026-12-26T14:15:00.000Z",
+          "last_edited_time": "2026-12-26T14:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để xa tầm tay trẻ em",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để xa tầm tay trẻ em",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "ecbb585f-57e6-4b85-9cd1-a37f64a1356a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-8077-a03a-e52217141b9b"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đọc kỹ hướng dẫn sử dụng trước khi dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "88731a90-55b8-473c-b502-68c8e91fa9c2",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-8077-a03a-e52217141b9b"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:08:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu cần thêm thông tin xin hỏi ý kiến bác sĩ, dược sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu cần thêm thông tin xin hỏi ý kiến bác sĩ, dược sĩ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "5e86516c-33cc-4789-bb0d-7405abac3242",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:05:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thành phần",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thành phần",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80a9-bab2-e56eeba124eb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5e86516c-33cc-4789-bb0d-7405abac3242"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:05:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Mỗi 133 ml có chứa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Mỗi 133 ml có chứa:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80f9-92fa-d47b78f4e017",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5e86516c-33cc-4789-bb0d-7405abac3242"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:05:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Monobasic natri phosphat (dưới dạng monobasic natri phosphat. H₂O)......................21,41 g",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Monobasic natri phosphat (dưới dạng monobasic natri phosphat. H₂O)......................21,41 g",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8093-81a3-d11ef22e3fc7",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5e86516c-33cc-4789-bb0d-7405abac3242"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:05:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dibasic natri phosphat (dưới dạng dibasic natri phosphat. 7H₂O)............................7,89 g",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dibasic natri phosphat (dưới dạng dibasic natri phosphat. 7H₂O)............................7,89 g",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80f0-a389-fc8dfe9596c9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "5e86516c-33cc-4789-bb0d-7405abac3242"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:05:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tá dược: Dinatri edetat, benzalkonium clorid, nước tinh khiết vừa đủ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tá dược: Dinatri edetat, benzalkonium clorid, nước tinh khiết vừa đủ.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "da14029b-5a28-4854-a2f1-6e19e65221a9",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:09:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Dạng bào chế",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Dạng bào chế",
+            "href": null
+          },
+          {
+            "type": "text",
+            "text": {
+              "content": " ",
+              "link": null
+            },
+            "annotations": {
+              "bold": false,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": " ",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8089-9c23-fc4883ced16b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "da14029b-5a28-4854-a2f1-6e19e65221a9"
+          },
+          "created_time": "2026-12-26T14:09:00.000Z",
+          "last_edited_time": "2026-12-26T14:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dung dịch",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dung dịch",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "4750f1ec-2874-4a8c-8165-8ac7cf4aa294",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:09:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quy cách đóng gói",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quy cách đóng gói",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8058-ad1c-febcb07ae7cc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "4750f1ec-2874-4a8c-8165-8ac7cf4aa294"
+          },
+          "created_time": "2026-12-26T14:09:00.000Z",
+          "last_edited_time": "2026-12-26T14:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Lọ 133ml, 1 lọ/hộp",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Lọ 133ml, 1 lọ/hộp",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "d58c95d5-416d-4ac6-a7e3-933599754f86",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:09:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược lực học",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược lực học",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "ec3d5444-9b21-458e-a6ad-553062532707",
+          "parent": {
+            "type": "block_id",
+            "block_id": "d58c95d5-416d-4ac6-a7e3-933599754f86"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:09:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Các muối natri của phosphat là thuốc nhuận tràng thẩm thấu. Thuốc có tác dụng nhuận tràng do ảnh hưởng đến áp suất thẩm thấu trong ruột. Khi sử dụng các muối natri của phosphat theo đường trực tràng, các muối này sẽ kéo nước vào trong lòng ruột, làm mềm khối phân, tăng cường sự co bóp của nhu động ruột thúc đẩy sự đào thải phân do đó có tác dụng thụt tháo.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Các muối natri của phosphat là thuốc nhuận tràng thẩm thấu. Thuốc có tác dụng nhuận tràng do ảnh hưởng đến áp suất thẩm thấu trong ruột. Khi sử dụng các muối natri của phosphat theo đường trực tràng, các muối này sẽ kéo nước vào trong lòng ruột, làm mềm khối phân, tăng cường sự co bóp của nhu động ruột thúc đẩy sự đào thải phân do đó có tác dụng thụt tháo.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "46f68a07-5d12-47d5-a982-212098c6329a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:10:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Đặc tính dược động học",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Đặc tính dược động học",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "c9d1594a-fe2e-481f-8933-5c1a9849cf9d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "46f68a07-5d12-47d5-a982-212098c6329a"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc được sử dụng qua đường trực tràng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc được sử dụng qua đường trực tràng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "63182442-7183-414c-9f59-0040f9ce5211",
+          "parent": {
+            "type": "block_id",
+            "block_id": "46f68a07-5d12-47d5-a982-212098c6329a"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sự hấp thu của thuốc qua đường trực tràng rất thấp. Không xuất hiện hiện tượng tăng phospho máu lên 2-3 lần so với mức bình thường ở khoảng 25% cá nhân có chức năng thận bình thường sau khi uống thuốc nhuận tràng có chứa muối natri phosphat.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sự hấp thu của thuốc qua đường trực tràng rất thấp. Không xuất hiện hiện tượng tăng phospho máu lên 2-3 lần so với mức bình thường ở khoảng 25% cá nhân có chức năng thận bình thường sau khi uống thuốc nhuận tràng có chứa muối natri phosphat.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "6cc1b080-ba89-4df2-b38a-c99111090631",
+          "parent": {
+            "type": "block_id",
+            "block_id": "46f68a07-5d12-47d5-a982-212098c6329a"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dữ liệu nghiên cứu trên một nhóm nhỏ người tình nguyện sau khi sử dụng dung dịch nhuận tràng qua đường trực tràng với thể tích lớn 250 ml và thể tích 133 ml cho thấy có sự gia tăng thoáng qua nồng độ phosphat huyết thanh vượt mức giới hạn bình thường trong 30% đối tượng, mức phosphat trung bình giảm xuống sau 10 phút sử dụng. Ở điều kiện bình thường, hấp thu phosphat xảy ra chủ yếu ở ruột non, không thể xảy ra trường hợp này khi sử dụng qua đường trực tràng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dữ liệu nghiên cứu trên một nhóm nhỏ người tình nguyện sau khi sử dụng dung dịch nhuận tràng qua đường trực tràng với thể tích lớn 250 ml và thể tích 133 ml cho thấy có sự gia tăng thoáng qua nồng độ phosphat huyết thanh vượt mức giới hạn bình thường trong 30% đối tượng, mức phosphat trung bình giảm xuống sau 10 phút sử dụng. Ở điều kiện bình thường, hấp thu phosphat xảy ra chủ yếu ở ruột non, không thể xảy ra trường hợp này khi sử dụng qua đường trực tràng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "22630537-1b2f-4147-b312-4fcb3a65428f",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:11:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chỉ định",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chỉ định",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80bb-b7c0-f634697f17c1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc được chỉ định để:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc được chỉ định để:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8074-afdc-d3fdb677fd03",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị táo bón không thường xuyên.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị táo bón không thường xuyên.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-801e-81c2-e17c1477e233",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Làm sạch ruột trước khi phẫu thuật, chụp X-quang hoặc nội soi.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Làm sạch ruột trước khi phẫu thuật, chụp X-quang hoặc nội soi.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d7-b381-cae329a376d4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng và cách sử dụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng và cách sử dụng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d9-a102-e1f991b9078c",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc chỉ được dùng qua đường trực tràng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc chỉ được dùng qua đường trực tràng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8002-950c-c3dbde6ee293",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Liều dùng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Liều dùng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80f1-a355-f93038777193",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều trị táo bón không thường xuyên: sử dụng mỗi ngày 1 lần.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều trị táo bón không thường xuyên: sử dụng mỗi ngày 1 lần.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8026-acba-fb7f1d974110",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trẻ em:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trẻ em:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-8041-9af3-f18b1d5e53f1",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-8026-acba-fb7f1d974110"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Trẻ em dưới 2 tuổi: Không sử dụng",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Trẻ em dưới 2 tuổi: Không sử dụng",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-8027-98bc-f619bac09bb4",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-8026-acba-fb7f1d974110"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Trẻ 2-11 tuổi: Sử dụng Golistin - enema for children loại dành cho trẻ em.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Trẻ 2-11 tuổi: Sử dụng Golistin - enema for children loại dành cho trẻ em.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-80cc-a049-c6e736531c19",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-8026-acba-fb7f1d974110"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "bulleted_list_item",
+              "bulleted_list_item": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Người lớn và trẻ em từ 12 tuổi trở lên: 1 lọ Golistin-enema.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Người lớn và trẻ em từ 12 tuổi trở lên: 1 lọ Golistin-enema.",
+                    "href": null
+                  }
+                ],
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ef-8611-e84378788fa8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Làm sạch ruột trước khi phẫu thuật, chụp X-quang hoặc nội soi: sử dụng 1 lọ trước khi phẫu thuật hoặc xét nghiệm 3 – 5 giờ, hoặc theo chỉ định của bác sĩ. Không sử dụng nhiều hơn trừ khi có chỉ định của bác sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Làm sạch ruột trước khi phẫu thuật, chụp X-quang hoặc nội soi: sử dụng 1 lọ trước khi phẫu thuật hoặc xét nghiệm 3 – 5 giờ, hoặc theo chỉ định của bác sĩ. Không sử dụng nhiều hơn trừ khi có chỉ định của bác sĩ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-801d-8952-ffa7b636e78a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Điều chỉnh liều ở bệnh nhân suy thận và bệnh nhân suy gan",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Điều chỉnh liều ở bệnh nhân suy thận và bệnh nhân suy gan",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-8031-8932-fba49977d798",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-801d-8952-ffa7b636e78a"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Bệnh nhân suy thận: Không dùng cho bệnh nhân suy thận có biểu hiện lâm sàng rõ ràng. Cẩn thận trọng khi sử dụng ở bệnh nhân suy thận, cân nhắc lợi ích lớn hơn nguy cơ tăng phosphat kiếm.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Bệnh nhân suy thận: Không dùng cho bệnh nhân suy thận có biểu hiện lâm sàng rõ ràng. Cẩn thận trọng khi sử dụng ở bệnh nhân suy thận, cân nhắc lợi ích lớn hơn nguy cơ tăng phosphat kiếm.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-8034-9bea-fd6c255ac461",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-801d-8952-ffa7b636e78a"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Bệnh nhân suy gan: Không cần điều chỉnh liều ở bệnh nhân suy gan.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Bệnh nhân suy gan: Không cần điều chỉnh liều ở bệnh nhân suy gan.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            },
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-802c-98ce-fc30a7217656",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-801d-8952-ffa7b636e78a"
+              },
+              "created_time": "2026-12-26T14:10:00.000Z",
+              "last_edited_time": "2026-12-26T14:10:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Người cao tuổi: Không sử dụng Golistin-enema ở người từ 70 tuổi trở lên. Người từ 55 tuổi trở lên cần tham vấn bác sĩ trước khi sử dụng thuốc.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Người cao tuổi: Không sử dụng Golistin-enema ở người từ 70 tuổi trở lên. Người từ 55 tuổi trở lên cần tham vấn bác sĩ trước khi sử dụng thuốc.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80da-ae93-e1fbd419d8fe",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Kết hợp với một dung dịch dùng đường uống được đề nghị trong các trường hợp cần làm sạch ruột.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Kết hợp với một dung dịch dùng đường uống được đề nghị trong các trường hợp cần làm sạch ruột.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80fa-b6f4-f2970151a24f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:10:00.000Z",
+          "last_edited_time": "2026-12-26T14:10:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không nên sử dụng lặp lại và kéo dài Golistin-enema có thể gây quen thuốc. Sử dụng nhiều hơn 1 lọ dung dịch thụt trong 24 giờ có thể gây hại. Không nên sử dụng kéo dài hơn 1 tuần trừ khi có chỉ định của bác sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không nên sử dụng lặp lại và kéo dài Golistin-enema có thể gây quen thuốc. Sử dụng nhiều hơn 1 lọ dung dịch thụt trong 24 giờ có thể gây hại. Không nên sử dụng kéo dài hơn 1 tuần trừ khi có chỉ định của bác sĩ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8027-9adc-c30bb4977090",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không sử dụng nhiều hơn trừ khi có chỉ định của bác sĩ.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không sử dụng nhiều hơn trừ khi có chỉ định của bác sĩ.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ee-92f3-f8aab768c2f0",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách sử dụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách sử dụng",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d2-8492-df3f0a912880",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng với vị trí nghiêng bên trái:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng với vị trí nghiêng bên trái:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80bb-988d-e00e9995a85a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Để người nằm nghiêng bên trái, đầu gối quỳ và 2 tay để thoải mái.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Để người nằm nghiêng bên trái, đầu gối quỳ và 2 tay để thoải mái.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80e8-97ce-e217d72ba0bd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cách dùng với vị trí đầu gối - ngực:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cách dùng với vị trí đầu gối - ngực:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8054-9dff-d2ee1486f444",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quỳ, đầu cúi thấp và nhổm mông lên, mặt nghiêng sang phải, tay trái cuộn lại thoải mái dưới bụng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quỳ, đầu cúi thấp và nhổm mông lên, mặt nghiêng sang phải, tay trái cuộn lại thoải mái dưới bụng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8026-8982-c0bc721f55b3",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bỏ nắp lọ thuốc trước khi sử dụng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bỏ nắp lọ thuốc trước khi sử dụng.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-801b-9df3-f9914e0cd186",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Dùng lực nhẹ nhàng đưa đầu ống thụt qua hậu môn và đẩy vào từ từ, đầu ống hướng vào giữa trực tràng. Tuyệt đối không đẩy mạnh đầu ống vào trực tràng dễ sẽ gây tổn thương trực tràng. Việc đưa ống thuốc vào trực tràng sẽ dễ dàng hơn nếu thuốc được đưa vào ở tư thế dốc xuống do có sự di chuyển của ruột. Điều này giúp thư giãn các cơ xung quanh hậu môn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Dùng lực nhẹ nhàng đưa đầu ống thụt qua hậu môn và đẩy vào từ từ, đầu ống hướng vào giữa trực tràng. Tuyệt đối không đẩy mạnh đầu ống vào trực tràng dễ sẽ gây tổn thương trực tràng. Việc đưa ống thuốc vào trực tràng sẽ dễ dàng hơn nếu thuốc được đưa vào ở tư thế dốc xuống do có sự di chuyển của ruột. Điều này giúp thư giãn các cơ xung quanh hậu môn.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8039-97b1-c84582930c4f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bóp lọ thuốc cho đến khi hầu như toàn bộ chất lỏng trong lọ ra hết. Không cần thiết đẩy sạch hoàn toàn lượng chất lỏng trong lọ do lọ thuốc luôn chứa lượng thuốc nhiều hơn yêu cầu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bóp lọ thuốc cho đến khi hầu như toàn bộ chất lỏng trong lọ ra hết. Không cần thiết đẩy sạch hoàn toàn lượng chất lỏng trong lọ do lọ thuốc luôn chứa lượng thuốc nhiều hơn yêu cầu.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-805d-a3e5-e0e2ce1c56d6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "22630537-1b2f-4147-b312-4fcb3a65428f"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rút đầu ống thuốc ra khỏi trực tràng và giữ nguyên tư thế cho đến khi có cơn buồn đại tiện (thường khoảng 2-5 phút).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rút đầu ống thuốc ra khỏi trực tràng và giữ nguyên tư thế cho đến khi có cơn buồn đại tiện (thường khoảng 2-5 phút).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "0466b57e-d589-4527-8ede-76989242cd5b",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:11:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Chống chỉ định",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Chống chỉ định",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ba-bec1-e7778f98a838",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0466b57e-d589-4527-8ede-76989242cd5b"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không dùng thuốc cho bệnh nhân phì đại ruột kết bẩm sinh, bệnh nhân tắc nghẽn ruột, bệnh nhân không có hậu môn, hoặc bệnh nhân suy tim xung huyết.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không dùng thuốc cho bệnh nhân phì đại ruột kết bẩm sinh, bệnh nhân tắc nghẽn ruột, bệnh nhân không có hậu môn, hoặc bệnh nhân suy tim xung huyết.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80bf-b78d-d25e7b8bcfc9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0466b57e-d589-4527-8ede-76989242cd5b"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:11:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sử dụng thận trọng cho bệnh suy thận, bệnh nhân rối loạn điện giải trước đó hoặc bệnh nhân có hậu môn giả, hoặc bệnh nhân đang sử dụng thuốc lợi tiểu hoặc các thuốc khác có ảnh hưởng đến nồng độ các chất điện giải do có thể xảy ra giảm can-xi huyết, tăng phosphat huyết, tăng natri huyết hoặc nhiễm acid.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Sử dụng thận trọng cho bệnh suy thận, bệnh nhân rối loạn điện giải trước đó hoặc bệnh nhân có hậu môn giả, hoặc bệnh nhân đang sử dụng thuốc lợi tiểu hoặc các thuốc khác có ảnh hưởng đến nồng độ các chất điện giải do có thể xảy ra giảm can-xi huyết, tăng phosphat huyết, tăng natri huyết hoặc nhiễm acid.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "825886b7-21f1-4414-aab5-1a8285c12388",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thận trọng và cảnh báo",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thận trọng và cảnh báo",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80df-a7dd-c69067724378",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:11:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chỉ sử dụng thụt trực tràng, không dùng đường uống (hoặc các đường khác).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chỉ sử dụng thụt trực tràng, không dùng đường uống (hoặc các đường khác).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d4-b9d6-e06f7e427362",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nếu nuốt phải thuốc này cần ngay trợ giúp y tế hoặc liên lạc với trung tâm kiểm soát ngộ độc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nếu nuốt phải thuốc này cần ngay trợ giúp y tế hoặc liên lạc với trung tâm kiểm soát ngộ độc.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80e7-9951-c26bfbc1c1d1",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hỏi ý kiến bác sĩ trước khi sử dụng bất cứ thuốc xổ nào nếu bệnh nhân:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hỏi ý kiến bác sĩ trước khi sử dụng bất cứ thuốc xổ nào nếu bệnh nhân:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80eb-99f7-f7b484b05167",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Có bệnh về thận",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Có bệnh về thận",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80a8-8e5c-c1f055eda33b",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đang trong chế độ ăn kiêng muối nghiêm ngặt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đang trong chế độ ăn kiêng muối nghiêm ngặt",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8082-b324-db6db1c73024",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Buồn nôn, nôn hoặc đau bụng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Buồn nôn, nôn hoặc đau bụng",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8086-9662-ec5b89951687",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thay đổi thói quen đại tiện bất thường kéo dài hơn 2 tuần",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thay đổi thói quen đại tiện bất thường kéo dài hơn 2 tuần",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80db-b44c-ececd87a3128",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Đã sử dụng một thuốc xổ kéo dài hơn 1 tuần",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Đã sử dụng một thuốc xổ kéo dài hơn 1 tuần",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-804e-adc2-cd0c8c22ba8a",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng thuốc ở bệnh nhân đang hoặc có nguy cơ gặp phải tình trạng mất nước, bệnh nhân bị tổn thương cầu thận hoặc đang sử dụng các thuốc làm giảm tốc độ lọc cầu thận như thuốc lợi tiểu, thuốc ức chế men chuyển (enalapril, ramipril, lisinopril), thuốc chẹn thụ thể angiotensin (losartan, candesartan, eprosartan, irbesartan, olmesartan, telmisartan, valsartan) hay các thuốc chống viêm không steroid (NSAID).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng thuốc ở bệnh nhân đang hoặc có nguy cơ gặp phải tình trạng mất nước, bệnh nhân bị tổn thương cầu thận hoặc đang sử dụng các thuốc làm giảm tốc độ lọc cầu thận như thuốc lợi tiểu, thuốc ức chế men chuyển (enalapril, ramipril, lisinopril), thuốc chẹn thụ thể angiotensin (losartan, candesartan, eprosartan, irbesartan, olmesartan, telmisartan, valsartan) hay các thuốc chống viêm không steroid (NSAID).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-80f1-9d60-dfc0a22a85a7",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-804e-adc2-cd0c8c22ba8a"
+              },
+              "created_time": "2026-12-26T14:12:00.000Z",
+              "last_edited_time": "2026-12-26T14:12:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Cần bổ sung dịch đường uống với các liều làm sạch ruột để ngăn ngừa tình trạng mất nước.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Cần bổ sung dịch đường uống với các liều làm sạch ruột để ngăn ngừa tình trạng mất nước.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80b2-99fc-e8d9b0d2cd1e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng Golistin-enema ở bệnh nhân cao tuổi, suy thận, bệnh nhân tụt huyết áp, bệnh nhân tăng huyết áp động mạch không kiểm soát, cổ chướng, bệnh tim, thay đổi niêm mạc trực tràng (viêm loét, nứt niêm mạc), bệnh nhân phẫu thuật ruột đang được điều trị bằng thuốc lợi tiểu hoặc thuốc khác mà có thể ảnh hưởng đến điện giải, người đang dùng thuốc làm kéo dài khoảng QT (như amiodaron, asen trioxid, astemizol, azithromycin, erythromycin, clarithromycin, clopromazin, cisaprid, citalopram, domperidon, terfenadin, procainamid) hoặc có nguy cơ mất cân bằng điện giải như hạ calci máu, hạ kali máu, tăng phospho và tăng natri máu.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng Golistin-enema ở bệnh nhân cao tuổi, suy thận, bệnh nhân tụt huyết áp, bệnh nhân tăng huyết áp động mạch không kiểm soát, cổ chướng, bệnh tim, thay đổi niêm mạc trực tràng (viêm loét, nứt niêm mạc), bệnh nhân phẫu thuật ruột đang được điều trị bằng thuốc lợi tiểu hoặc thuốc khác mà có thể ảnh hưởng đến điện giải, người đang dùng thuốc làm kéo dài khoảng QT (như amiodaron, asen trioxid, astemizol, azithromycin, erythromycin, clarithromycin, clopromazin, cisaprid, citalopram, domperidon, terfenadin, procainamid) hoặc có nguy cơ mất cân bằng điện giải như hạ calci máu, hạ kali máu, tăng phospho và tăng natri máu.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ca-89a1-caf649d59e00",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thận trọng khi sử dụng thuốc ở các bệnh nhân bị giảm nhu động ruột như phình đại tràng, hoặc các tình trạng khác có thể làm lưu lại dịch trong ruột.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thận trọng khi sử dụng thuốc ở các bệnh nhân bị giảm nhu động ruột như phình đại tràng, hoặc các tình trạng khác có thể làm lưu lại dịch trong ruột.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-80b6-80df-e72af168868d",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-80ca-89a1-caf649d59e00"
+              },
+              "created_time": "2026-12-26T14:12:00.000Z",
+              "last_edited_time": "2026-12-26T14:12:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Cơn buồn đại tiện xuất hiện sau khoảng 5 phút từ khi sử dụng Golistin-enema. Do đó, thời gian lưu giữ thuốc trong đường tiêu hóa trên 5 phút không được khuyến cáo. Nếu cơn buồn đại tiện không xuất hiện sau khi dùng thuốc hoặc thời gian lưu giữ trong đường tiêu hóa kéo dài từ 10 phút trở lên, tác dụng không mong muốn nghiêm trọng có thể xảy ra. Ngừng sử dụng thuốc và tham vấn bác sĩ ngay để kiểm tra, thăm dò tình trạng rối loạn điện giải, và làm giảm nguy cơ tăng phospho máu nghiêm trọng.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Cơn buồn đại tiện xuất hiện sau khoảng 5 phút từ khi sử dụng Golistin-enema. Do đó, thời gian lưu giữ thuốc trong đường tiêu hóa trên 5 phút không được khuyến cáo. Nếu cơn buồn đại tiện không xuất hiện sau khi dùng thuốc hoặc thời gian lưu giữ trong đường tiêu hóa kéo dài từ 10 phút trở lên, tác dụng không mong muốn nghiêm trọng có thể xảy ra. Ngừng sử dụng thuốc và tham vấn bác sĩ ngay để kiểm tra, thăm dò tình trạng rối loạn điện giải, và làm giảm nguy cơ tăng phospho máu nghiêm trọng.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-807c-9afc-e9aaafd6b373",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cẩn thận trọng khi dùng thuốc vì thuốc có thể gây ra tình trạng rối loạn điện giải do tăng natri và phosphat. Golistin-enema có chứa natri và phosphat, do đó, có nguy cơ làm tăng nồng độ natri và phospho trong huyết thanh và giảm nồng độ calci và kali. Tình trạng tăng nồng độ natri và phosphat, giảm nồng độ calci và kali trong huyết thanh có thể xuất hiện với các biểu hiện như tetany và suy thận.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cẩn thận trọng khi dùng thuốc vì thuốc có thể gây ra tình trạng rối loạn điện giải do tăng natri và phosphat. Golistin-enema có chứa natri và phosphat, do đó, có nguy cơ làm tăng nồng độ natri và phospho trong huyết thanh và giảm nồng độ calci và kali. Tình trạng tăng nồng độ natri và phosphat, giảm nồng độ calci và kali trong huyết thanh có thể xuất hiện với các biểu hiện như tetany và suy thận.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-803c-87e1-c3828f45d1fa",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-807c-9afc-e9aaafd6b373"
+              },
+              "created_time": "2026-12-26T14:12:00.000Z",
+              "last_edited_time": "2026-12-26T14:12:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Sự theo dõi điện giải cần thiết ở các bệnh nhân nghi ngờ và đã từng bị tăng phospho máu.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Sự theo dõi điện giải cần thiết ở các bệnh nhân nghi ngờ và đã từng bị tăng phospho máu.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80f9-bae2-c3e49830800d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thuốc này chứa benzalkonium chlorid, là một chất kích ứng và gây ra phản ứng da.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thuốc này chứa benzalkonium chlorid, là một chất kích ứng và gây ra phản ứng da.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80b3-9a76-dd089143696d",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ngừng thuốc và hỏi ý kiến bác sĩ nếu bệnh nhân:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ngừng thuốc và hỏi ý kiến bác sĩ nếu bệnh nhân:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ba-b360-c8924c7aa8b9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Chảy máu trực tràng",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Chảy máu trực tràng",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d3-a548-e9a8ab34b3cd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "825886b7-21f1-4414-aab5-1a8285c12388"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": true,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không có sự di chuyển khối phân sau khi sử dụng thuốc thụt Golistin – enema",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không có sự di chuyển khối phân sau khi sử dụng thuốc thụt Golistin – enema",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "_children": [
+            {
+              "object": "block",
+              "id": "442b2a47-4a9d-8015-9474-e66b81412d33",
+              "parent": {
+                "type": "block_id",
+                "block_id": "442b2a47-4a9d-80d3-a548-e9a8ab34b3cd"
+              },
+              "created_time": "2026-12-26T14:12:00.000Z",
+              "last_edited_time": "2026-12-26T14:12:00.000Z",
+              "created_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "last_edited_by": {
+                "object": "user",
+                "id": "430d872b-594c-81c5-9384-00028979445f"
+              },
+              "has_children": false,
+              "in_trash": false,
+              "type": "paragraph",
+              "paragraph": {
+                "rich_text": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Các triệu chứng này có thể chỉ ra một tình trạng bệnh nghiêm trọng. Ngừng sử dụng thuốc và gặp bác sĩ ngay.",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Các triệu chứng này có thể chỉ ra một tình trạng bệnh nghiêm trọng. Ngừng sử dụng thuốc và gặp bác sĩ ngay.",
+                    "href": null
+                  }
+                ],
+                "icon": null,
+                "color": "default"
+              },
+              "archived": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:12:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tác dụng không mong muốn",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tác dụng không mong muốn",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-806b-90fa-e51164828162",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Golistin-enema dung nạp tốt khi sử dụng đúng theo chỉ định.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Golistin-enema dung nạp tốt khi sử dụng đúng theo chỉ định.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-804e-8803-c0b260fb4006",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Tuy nhiên, một số tác dụng không mong muốn do sử dụng Golistin-enema đã được báo cáo. Trong một số trường hợp, tác dụng không mong muốn có thể xuất hiện khi lạm dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Tuy nhiên, một số tác dụng không mong muốn do sử dụng Golistin-enema đã được báo cáo. Trong một số trường hợp, tác dụng không mong muốn có thể xuất hiện khi lạm dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80a1-bb18-f26cb23b662e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Các tác dụng không mong muốn có thể gặp phải là:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Các tác dụng không mong muốn có thể gặp phải là:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-805c-8fcf-d2d183c5adb6",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn hệ thống miễn dịch:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn hệ thống miễn dịch:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80a9-b609-da569b10e3ae",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm (tần suất <1 / 10.000): phản ứng quá mẫn ví dụ nổi mề đay.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm (tần suất <1 / 10.000): phản ứng quá mẫn ví dụ nổi mề đay.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8023-9a49-cc12c5b42211",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn da và mô dưới da:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn da và mô dưới da:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80a0-9042-cf2cd9742322",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm (tần suất <1 / 10.000): phồng rộp, ngứa, đau nhức.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm (tần suất <1 / 10.000): phồng rộp, ngứa, đau nhức.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80ac-ad65-fee32a6f1732",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn chuyển hóa và dinh dưỡng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn chuyển hóa và dinh dưỡng:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8088-84cb-f5633250058e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm (tần suất <1 / 10.000): mất nước, tăng phospho kiềm, hạ calci máu, hạ kali máu, tăng natri máu, nhiễm toan chuyển hóa.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm (tần suất <1 / 10.000): mất nước, tăng phospho kiềm, hạ calci máu, hạ kali máu, tăng natri máu, nhiễm toan chuyển hóa.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80c7-add5-df7099134fac",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn tiêu hóa:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn tiêu hóa:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8057-9473-e6a9d4f9699f",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm (tần suất <1 / 10.000): buồn nôn, nôn, đau bụng, đầy bụng, tiêu chảy, đau dạ dày, khó chịu hậu môn và đau hậu môn.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm (tần suất <1 / 10.000): buồn nôn, nôn, đau bụng, đầy bụng, tiêu chảy, đau dạ dày, khó chịu hậu môn và đau hậu môn.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8017-b2ba-d8039024f744",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rối loạn khác và rối loạn liên quan đến đường dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rối loạn khác và rối loạn liên quan đến đường dùng:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8085-8255-ca3b0e07f7de",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Rất hiếm (tần suất <1 / 10.000): kích ứng trực tràng, đau, nhức, ớn lạnh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Rất hiếm (tần suất <1 / 10.000): kích ứng trực tràng, đau, nhức, ớn lạnh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8087-bf68-f34c9e067dbc",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ấn đầu lọ thuốc quá mạnh có thể gây thủng và/ hoặc tổn thương trực tràng.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ấn đầu lọ thuốc quá mạnh có thể gây thủng và/ hoặc tổn thương trực tràng.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8032-9c34-c633f0ff7271",
+          "parent": {
+            "type": "block_id",
+            "block_id": "44b2cadd-9d4b-4b85-8a4a-7f7e21049120"
+          },
+          "created_time": "2026-12-26T14:12:00.000Z",
+          "last_edited_time": "2026-12-26T14:12:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Thông báo cho bác sĩ những tác dụng không mong muốn gặp phải khi sử dụng thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "73e14406-3f5f-4006-9819-362a8a28aabc",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Tương tác với thuốc khác",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Tương tác với thuốc khác",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8097-b84f-e4777360b562",
+          "parent": {
+            "type": "block_id",
+            "block_id": "73e14406-3f5f-4006-9819-362a8a28aabc"
+          },
+          "created_time": "2026-12-26T14:13:00.000Z",
+          "last_edited_time": "2026-12-26T14:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Không nên sử dụng đồng thời thuốc này với các thuốc khác có chứa natri phosphat bao gồm cả dạng dung dịch uống hoặc dạng viên. Rối loạn điện giải và giảm thể tích máu do các thuốc xổ có thể bị nghiêm trọng hơn do uống không đủ nước, nôn, chán ăn hoặc sử dụng các thuốc lợi tiểu, các thuốc ức chế men chuyển angiotensin, các thuốc chẹn thụ thể angiotensin, các thuốc chống viêm không steroid, và các thuốc chứa lithi hoặc các thuốc có ảnh hưởng đến nồng độ các chất điện giải, và có thể gây nhiễm acid chuyển hóa, co giật, suy thận, kéo dài thời gian QT và, trong nhiều trường hợp, suy đa tổ chức, loạn nhịp tim/ngừng tim và tử vong.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Không nên sử dụng đồng thời thuốc này với các thuốc khác có chứa natri phosphat bao gồm cả dạng dung dịch uống hoặc dạng viên. Rối loạn điện giải và giảm thể tích máu do các thuốc xổ có thể bị nghiêm trọng hơn do uống không đủ nước, nôn, chán ăn hoặc sử dụng các thuốc lợi tiểu, các thuốc ức chế men chuyển angiotensin, các thuốc chẹn thụ thể angiotensin, các thuốc chống viêm không steroid, và các thuốc chứa lithi hoặc các thuốc có ảnh hưởng đến nồng độ các chất điện giải, và có thể gây nhiễm acid chuyển hóa, co giật, suy thận, kéo dài thời gian QT và, trong nhiều trường hợp, suy đa tổ chức, loạn nhịp tim/ngừng tim và tử vong.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80e7-86ac-f58042529ed9",
+          "parent": {
+            "type": "block_id",
+            "block_id": "73e14406-3f5f-4006-9819-362a8a28aabc"
+          },
+          "created_time": "2026-12-26T14:13:00.000Z",
+          "last_edited_time": "2026-12-26T14:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Do tăng natri huyết liên quan đến nồng độ thấp lithi, sử dụng đồng thời Golistin – enema và lithi có thể dẫn đến giảm nồng độ lithi và giảm tác dụng của thuốc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Do tăng natri huyết liên quan đến nồng độ thấp lithi, sử dụng đồng thời Golistin – enema và lithi có thể dẫn đến giảm nồng độ lithi và giảm tác dụng của thuốc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "df093592-f02b-4a44-8b70-c445204fbe7e",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Sử dụng cho phụ nữ có thai và cho con bú",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Sử dụng cho phụ nữ có thai và cho con bú",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "9bedf249-eda8-4bb7-91a6-9852c5f0cad4",
+          "parent": {
+            "type": "block_id",
+            "block_id": "df093592-f02b-4a44-8b70-c445204fbe7e"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Phụ nữ có thai:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": true,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Phụ nữ có thai:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "94359a26-6760-43d1-a60b-cfa61c25a1ab",
+          "parent": {
+            "type": "block_id",
+            "block_id": "df093592-f02b-4a44-8b70-c445204fbe7e"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiện chưa có dữ liệu liên quan đến khả năng gây dị tật và các độc tính khác trên thai nhi khi mẹ sử dụng Golistin-enema. Do đó, Golistin-enema chỉ nên được sử dụng theo chỉ dẫn của bác sĩ tại thời điểm sinh con và sau khi sinh.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiện chưa có dữ liệu liên quan đến khả năng gây dị tật và các độc tính khác trên thai nhi khi mẹ sử dụng Golistin-enema. Do đó, Golistin-enema chỉ nên được sử dụng theo chỉ dẫn của bác sĩ tại thời điểm sinh con và sau khi sinh.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "3910a35a-18fa-4c4d-89a0-d82dea875d7d",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:13:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Phụ nữ cho con bú",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Phụ nữ cho con bú",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "1ece076a-5375-40bd-829d-65081262efa5",
+          "parent": {
+            "type": "block_id",
+            "block_id": "3910a35a-18fa-4c4d-89a0-d82dea875d7d"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:13:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Natri phosphat có thể đi qua vào sữa mẹ, nó được đào thải qua khỏi sữa mẹ ít nhất 24 giờ sau khi sử dụng Golistin-enema. Cẩn thận trọng khi sử dụng Golistin-enema cho người đang cho con bú.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Natri phosphat có thể đi qua vào sữa mẹ, nó được đào thải qua khỏi sữa mẹ ít nhất 24 giờ sau khi sử dụng Golistin-enema. Cẩn thận trọng khi sử dụng Golistin-enema cho người đang cho con bú.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "7ab7a048-48fd-4884-86fa-2d91d0445d59",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Ảnh hưởng đến khả năng lái xe và vận hành máy móc",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "22b0215e-e765-421e-819a-e47fae41f4ef",
+          "parent": {
+            "type": "block_id",
+            "block_id": "7ab7a048-48fd-4884-86fa-2d91d0445d59"
+          },
+          "created_time": "2026-12-26T14:05:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hiện chưa có dữ liệu ảnh hưởng của thuốc đến khả năng lái xe và vận hành máy móc.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hiện chưa có dữ liệu ảnh hưởng của thuốc đến khả năng lái xe và vận hành máy móc.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "0a9dea05-eff8-4496-af91-80d7e19b6e8a",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:05:00.000Z",
+      "last_edited_time": "2026-12-26T14:14:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Quá liều",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Quá liều",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80b0-9df6-fbfc8e34a01e",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0a9dea05-eff8-4496-af91-80d7e19b6e8a"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Trong trường hợp quá liều thuốc hoặc uống nhầm phải dung dịch, cần trợ giúp y tế hoặc liên hệ với trung tâm kiểm soát ngộ độc ngay lập tức.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Trong trường hợp quá liều thuốc hoặc uống nhầm phải dung dịch, cần trợ giúp y tế hoặc liên hệ với trung tâm kiểm soát ngộ độc ngay lập tức.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-80d7-a204-e0a5db810816",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0a9dea05-eff8-4496-af91-80d7e19b6e8a"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Quá liều thuốc (dùng hơn 1 lọ dung dịch thụt trong vòng 24 giờ) hoặc không có tác dụng xổ (không có sự di chuyển khối phân sau khi sử dụng thuốc) có thể dẫn đến rối loạn điện giải nghiêm trọng, bao gồm tăng natri máu, tăng phosphat máu, giảm calci máu và giảm kali máu cũng như mất nước và giảm thể tích máu đi kèm với các dấu hiệu và triệu chứng của các rối loạn này (như nhiễm acid chuyển hóa, suy thận và co giật). Kéo dài thời gian QT và /hoặc các trường hợp nặng hơn, suy đa tổ chức, loạn nhịp tim/ngừng tim và tử vong.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Quá liều thuốc (dùng hơn 1 lọ dung dịch thụt trong vòng 24 giờ) hoặc không có tác dụng xổ (không có sự di chuyển khối phân sau khi sử dụng thuốc) có thể dẫn đến rối loạn điện giải nghiêm trọng, bao gồm tăng natri máu, tăng phosphat máu, giảm calci máu và giảm kali máu cũng như mất nước và giảm thể tích máu đi kèm với các dấu hiệu và triệu chứng của các rối loạn này (như nhiễm acid chuyển hóa, suy thận và co giật). Kéo dài thời gian QT và /hoặc các trường hợp nặng hơn, suy đa tổ chức, loạn nhịp tim/ngừng tim và tử vong.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-800d-913d-c3c45d3e7acd",
+          "parent": {
+            "type": "block_id",
+            "block_id": "0a9dea05-eff8-4496-af91-80d7e19b6e8a"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bệnh nhân bị quá liều nên được theo dõi cẩn thận. Điều trị sự mất cân bằng điện giải cần áp dụng ngay lập tức với liệu pháp bù nước và điện giải thích hợp.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bệnh nhân bị quá liều nên được theo dõi cẩn thận. Điều trị sự mất cân bằng điện giải cần áp dụng ngay lập tức với liệu pháp bù nước và điện giải thích hợp.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    },
+    {
+      "object": "block",
+      "id": "442b2a47-4a9d-80c3-b0db-dc76e382b754",
+      "parent": {
+        "type": "page_id",
+        "page_id": "442b2a47-4a9d-809d-a46f-c177a6a4ff4d"
+      },
+      "created_time": "2026-12-26T14:14:00.000Z",
+      "last_edited_time": "2026-12-26T14:15:00.000Z",
+      "created_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "last_edited_by": {
+        "object": "user",
+        "id": "430d872b-594c-81c5-9384-00028979445f"
+      },
+      "has_children": true,
+      "in_trash": false,
+      "type": "toggle",
+      "toggle": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Thông tin thêm",
+              "link": null
+            },
+            "annotations": {
+              "bold": true,
+              "italic": false,
+              "strikethrough": false,
+              "underline": false,
+              "code": false,
+              "color": "default"
+            },
+            "plain_text": "Thông tin thêm",
+            "href": null
+          }
+        ],
+        "color": "default"
+      },
+      "archived": false,
+      "_children": [
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8038-baed-e8e618fc5172",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Bảo quản:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Bảo quản:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " Nơi khô ráo, thoáng mát, tránh ánh sáng, nhiệt độ dưới 30°C.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " Nơi khô ráo, thoáng mát, tránh ánh sáng, nhiệt độ dưới 30°C.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8021-8408-d6972d8b85fb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:14:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Hạn dùng:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Hạn dùng:",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " 60 tháng kể từ ngày sản xuất.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " 60 tháng kể từ ngày sản xuất.",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-800d-9024-d236c7cf93c8",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:14:00.000Z",
+          "last_edited_time": "2026-12-26T14:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Nhà sản xuất:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Nhà sản xuất:",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-806f-bab5-d69b58500543",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:15:00.000Z",
+          "last_edited_time": "2026-12-26T14:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-804b-81e4-ce3b3128e657",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:15:00.000Z",
+          "last_edited_time": "2026-12-26T14:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Cụm công nghiệp Hà Bình Phương, xã Văn Bình, huyện Thường Tín, Thành phố Hà Nội",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Cụm công nghiệp Hà Bình Phương, xã Văn Bình, huyện Thường Tín, Thành phố Hà Nội",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "442b2a47-4a9d-8086-a2d1-c0ef944262eb",
+          "parent": {
+            "type": "block_id",
+            "block_id": "442b2a47-4a9d-80c3-b0db-dc76e382b754"
+          },
+          "created_time": "2026-12-26T14:15:00.000Z",
+          "last_edited_time": "2026-12-26T14:15:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "430d872b-594c-81c5-9384-00028979445f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ngày xem xét sửa đổi cập nhật lại nội dung hướng dẫn sử dụng thuốc: 09/05/2022",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ngày xem xét sửa đổi cập nhật lại nội dung hướng dẫn sử dụng thuốc: 09/05/2022",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false
+        }
+      ]
+    }
+  ],
+  "synced_at": "2026-12-26T15:10:20.165Z"
+}
