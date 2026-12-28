@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d8083a2adfe72e0358415",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: VALSARTAN PLUS DWP 120 mg/12,5 mg | Hoạt chất: Valsartan\nHydroclorothiazid",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d8083a2adfe72e0358415",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_441b2a474a9d804db704f6eb64729e2b",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: Telfor 180 | Hoạt chất: Fexofenadin",
@@ -389,14 +397,6 @@
     "body": "Hệ thống vừa cập nhật thuốc: VICOXIB | Hoạt chất: Celecoxib",
     "url": "https://duochy.io.vn/?hdsd=438b2a474a9d8045bf7cd6e8a25f6151",
     "time": 1797392728529,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_438b2a474a9d80c4b329e06399324b93",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: CLOXACILLIN 1 g | Hoạt chất: Cloxacillin",
-    "url": "https://duochy.io.vn/?hdsd=438b2a474a9d80c4b329e06399324b93",
-    "time": 1797391494291,
     "source": "drug_update"
   }
 ]
