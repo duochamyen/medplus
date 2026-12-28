@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d809da46fc177a6a4ff4d",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: GOLISTIN - ENEMA | Hoạt chất: Monobasic natri phosphat: 21,41 g\nDibasic natri phosphat: 7,89 g",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d809da46fc177a6a4ff4d",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_442b2a474a9d80389308df14291f00a3",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: CARSIL® 90 mg | Hoạt chất: Silymarin",
@@ -388,14 +396,6 @@
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: ACID TRANEXAMIC 500mg | Hoạt chất: Acid tranexamic",
     "url": "https://duochy.io.vn/?hdsd=435b2a474a9d80218bd5e860fbbb42d2",
-    "time": 1797410749235,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_437b2a474a9d80eeb82ac101ab8eadf1",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: FULLGRAM | Hoạt chất: Clindamycin phosphat",
-    "url": "https://duochy.io.vn/?hdsd=437b2a474a9d80eeb82ac101ab8eadf1",
     "time": 1797410749235,
     "source": "drug_update"
   }
