@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d80d0a54efa8e9f645251",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: TENADOL 500 | Hoạt chất: Cefamandole",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d80d0a54efa8e9f645251",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_442b2a474a9d80f1b6dadd1cf05fc392",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: OXACILLINE PANPHARMA | Hoạt chất: Oxacillin",
@@ -389,14 +397,6 @@
     "body": "Hệ thống vừa cập nhật thuốc: DROTUSC | Hoạt chất: Drotaverin hydrochlorid",
     "url": "https://duochy.io.vn/?hdsd=438b2a474a9d801caa33d217042d52bd",
     "time": 1797413972567,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_438b2a474a9d80ec8551d473ac41f359",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: PARACETAMOL | Hoạt chất: Paracetamol",
-    "url": "https://duochy.io.vn/?hdsd=438b2a474a9d80ec8551d473ac41f359",
-    "time": 1797412805694,
     "source": "drug_update"
   }
 ]
