@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d80c1878de120a43f1a93",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: ATIGLUCINOL inj® | Hoạt chất: Phloroglucinol \nTrimethylphloroglucinol",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d80c1878de120a43f1a93",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_441b2a474a9d801a97d8d13e26b9032b",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: KOZEMIX | Hoạt chất: Perindopril erbumin + Indapamid",
@@ -388,14 +396,6 @@
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: FRENTINE | Hoạt chất: Bột Mã tiền chế + Bột kép hỗn hợp dược liệu",
     "url": "https://duochy.io.vn/?hdsd=437b2a474a9d8080b45af4309eb2c6d2",
-    "time": 1797410749235,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_435b2a474a9d808c9ed9c8f5d51ec7f9",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: ISOSORBID MONONITRAT DWP 20mg | Hoạt chất: Isosorbid mononitrat",
-    "url": "https://duochy.io.vn/?hdsd=435b2a474a9d808c9ed9c8f5d51ec7f9",
     "time": 1797410749235,
     "source": "drug_update"
   }
