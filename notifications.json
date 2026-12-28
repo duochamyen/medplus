@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_441b2a474a9d804db704f6eb64729e2b",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: Telfor 180 | Hoạt chất: Fexofenadin",
+    "url": "https://duochy.io.vn/?hdsd=441b2a474a9d804db704f6eb64729e2b",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_441b2a474a9d8014add6f9bc9c151c39",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: BISOPROLOL PLUS DWP 10/6,25mg | Hoạt chất: Bisoprolol fumarat\nHydroclorothiazid",
@@ -388,14 +396,6 @@
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: CLOXACILLIN 1 g | Hoạt chất: Cloxacillin",
     "url": "https://duochy.io.vn/?hdsd=438b2a474a9d80c4b329e06399324b93",
-    "time": 1797391494291,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_436b2a474a9d806cad92eb4abbfdea7a",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: TRABOGAN® | Hoạt chất: Cao khô Actisô",
-    "url": "https://duochy.io.vn/?hdsd=436b2a474a9d806cad92eb4abbfdea7a",
     "time": 1797391494291,
     "source": "drug_update"
   }
