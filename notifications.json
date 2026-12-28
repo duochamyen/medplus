@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d80389308df14291f00a3",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: CARSIL® 90 mg | Hoạt chất: Silymarin",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d80389308df14291f00a3",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_442b2a474a9d80c1878de120a43f1a93",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: ATIGLUCINOL inj® | Hoạt chất: Phloroglucinol \nTrimethylphloroglucinol",
@@ -388,14 +396,6 @@
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: FULLGRAM | Hoạt chất: Clindamycin phosphat",
     "url": "https://duochy.io.vn/?hdsd=437b2a474a9d80eeb82ac101ab8eadf1",
-    "time": 1797410749235,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_437b2a474a9d8080b45af4309eb2c6d2",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: FRENTINE | Hoạt chất: Bột Mã tiền chế + Bột kép hỗn hợp dược liệu",
-    "url": "https://duochy.io.vn/?hdsd=437b2a474a9d8080b45af4309eb2c6d2",
     "time": 1797410749235,
     "source": "drug_update"
   }
