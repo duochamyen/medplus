@@ -2,12 +2,27 @@
   {
     "id": "443b2a474a9d800b8822fad13cd56c47",
     "title": "pms-ROSUVASTATIN",
-    "last_edited_time": "2026-12-27T15:07:00.000Z"
+    "last_edited_time": "2026-12-28T07:49:00.000Z"
   },
   {
     "id": "443b2a474a9d805b9cd1dfeb86687220",
     "title": "NUPOVEL",
-    "last_edited_time": "2026-12-27T14:58:00.000Z"
+    "last_edited_time": "2026-12-28T07:14:00.000Z"
+  },
+  {
+    "id": "442b2a474a9d80f1b6dadd1cf05fc392",
+    "title": "OXACILLINE PANPHARMA",
+    "last_edited_time": "2026-12-28T06:45:00.000Z"
+  },
+  {
+    "id": "442b2a474a9d80b9a8d9da7efb5039d8",
+    "title": "DEXTROSE 10%",
+    "last_edited_time": "2026-12-28T06:34:00.000Z"
+  },
+  {
+    "id": "442b2a474a9d8080977dd0cebe3f3645",
+    "title": "BAKIDOL Extra 250/2",
+    "last_edited_time": "2026-12-28T06:33:00.000Z"
   },
   {
     "id": "442b2a474a9d8083a2adfe72e0358415",
@@ -25,28 +40,13 @@
     "last_edited_time": "2026-12-26T15:39:00.000Z"
   },
   {
-    "id": "442b2a474a9d80b9a8d9da7efb5039d8",
-    "title": "DEXTROSE 10%",
-    "last_edited_time": "2026-12-26T15:23:00.000Z"
-  },
-  {
     "id": "442b2a474a9d80389308df14291f00a3",
     "title": "CARSIL® 90 mg",
     "last_edited_time": "2026-12-26T14:46:00.000Z"
   },
   {
-    "id": "442b2a474a9d8080977dd0cebe3f3645",
-    "title": "BAKIDOL Extra 250/2",
-    "last_edited_time": "2026-12-26T14:40:00.000Z"
-  },
-  {
     "id": "442b2a474a9d80c1878de120a43f1a93",
     "title": "ATIGLUCINOL inj®",
-    "last_edited_time": "2026-12-26T14:38:00.000Z"
-  },
-  {
-    "id": "442b2a474a9d80f1b6dadd1cf05fc392",
-    "title": "OXACILLINE PANPHARMA",
     "last_edited_time": "2026-12-26T14:38:00.000Z"
   },
   {
@@ -78,11 +78,6 @@
     "id": "441b2a474a9d801a97d8d13e26b9032b",
     "title": "KOZEMIX",
     "last_edited_time": "2026-12-25T06:50:00.000Z"
-  },
-  {
-    "id": "441b2a474a9d802f9cbed9290eb28717",
-    "title": "WOSULIN® - R",
-    "last_edited_time": "2026-12-25T06:24:00.000Z"
   },
   {
     "id": "441b2a474a9d807f815cfdb385c34c6f",
