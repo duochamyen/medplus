@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_441b2a474a9d8014add6f9bc9c151c39",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: BISOPROLOL PLUS DWP 10/6,25mg | Hoạt chất: Bisoprolol fumarat\nHydroclorothiazid",
+    "url": "https://duochy.io.vn/?hdsd=441b2a474a9d8014add6f9bc9c151c39",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_442b2a474a9d80b9a8d9da7efb5039d8",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: DEXTROSE 10% | Hoạt chất: Dextrose (glucose) monohydrat",
@@ -390,13 +398,5 @@
     "url": "https://duochy.io.vn/?hdsd=436b2a474a9d806cad92eb4abbfdea7a",
     "time": 1797391494291,
     "source": "drug_update"
-  },
-  {
-    "id": "manual_761839a6-4d5a-4138-ab15-d546c77d6539",
-    "title": "Khoa dược có thuốc mới",
-    "body": "Khoa dược có thuốc mới",
-    "url": "https://www.duochy.io.vn/?hdsd=a74b2a474a9d83dda85681680c24f819",
-    "time": 1797209680018,
-    "source": "manual"
   }
 ]
