@@ -1,5 +1,13 @@
 [
   {
+    "id": "drug_update_442b2a474a9d80b9a8d9da7efb5039d8",
+    "title": "Khoa Dược có thuốc mới",
+    "body": "Hệ thống vừa cập nhật thuốc: DEXTROSE 10% | Hoạt chất: Dextrose (glucose) monohydrat",
+    "url": "https://duochy.io.vn/?hdsd=442b2a474a9d80b9a8d9da7efb5039d8",
+    "time": 1798448998525,
+    "source": "drug_update"
+  },
+  {
     "id": "drug_update_440b2a474a9d801eada9e0823dc3746b",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: SCHAAF | Hoạt chất: Doxazosin mesylat",
@@ -389,14 +397,6 @@
     "body": "Khoa dược có thuốc mới",
     "url": "https://www.duochy.io.vn/?hdsd=a74b2a474a9d83dda85681680c24f819",
     "time": 1797209680018,
-    "source": "manual"
-  },
-  {
-    "id": "manual_a00f1976-28cf-4df0-9edc-9c9f1c06a45f",
-    "title": "khoa dược có thuốc mới",
-    "body": "khoa dược có thuốc mới",
-    "url": "https://www.duochy.io.vn/?hdsd=a68b2a474a9d8200b0cd0127385adaef",
-    "time": 1797209391312,
     "source": "manual"
   }
 ]
