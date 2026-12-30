@@ -1,5 +1,13 @@
 [
   {
+    "id": "manual_1c712ed2-eff6-4f89-9675-7abe11832dce",
+    "title": "phác đồ điều trị",
+    "body": "hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://kcb.vn/upload/2005611/20261225/QD__Ban_hanh_Huong_dan_CD__va_DT_DTD_tip2_2026.12.22_final.signed_8290c.pdf",
+    "time": 1798599243265,
+    "source": "manual"
+  },
+  {
     "id": "drug_update_442b2a474a9d80d0a54efa8e9f645251",
     "title": "Khoa Dược có thuốc mới",
     "body": "Hệ thống vừa cập nhật thuốc: TENADOL 500 | Hoạt chất: Cefamandole",
@@ -389,14 +397,6 @@
     "body": "Hệ thống vừa cập nhật thuốc: SADAPRON | Hoạt chất: Allopurinol",
     "url": "https://duochy.io.vn/?hdsd=438b2a474a9d808eb5dee594bdf1ad10",
     "time": 1797415711426,
-    "source": "drug_update"
-  },
-  {
-    "id": "drug_update_438b2a474a9d801caa33d217042d52bd",
-    "title": "Khoa Dược có thuốc mới",
-    "body": "Hệ thống vừa cập nhật thuốc: DROTUSC | Hoạt chất: Drotaverin hydrochlorid",
-    "url": "https://duochy.io.vn/?hdsd=438b2a474a9d801caa33d217042d52bd",
-    "time": 1797413972567,
     "source": "drug_update"
   }
 ]
